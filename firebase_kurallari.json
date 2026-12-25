@@ -1,0 +1,108 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "ogretmenler": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid"
+      }
+    },
+    "siniflar": {
+      ".read": "auth != null && root.child('ogretmenler').child(auth.uid).exists()",
+      "$kod": {
+        ".read": "auth != null",
+        ".write": "auth != null && root.child('ogretmenler').child(auth.uid).exists()",
+        ".validate": "$kod.matches(/^[A-Z2-9]{6}$/) && newData.hasChildren(['ad','acik'])",
+        "ad": {
+          ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 40"
+        },
+        "acik": {
+          ".validate": "newData.isBoolean()"
+        },
+        "olus": {
+          ".validate": "newData.isNumber()"
+        },
+        "$baska": {
+          ".validate": false
+        }
+      }
+    },
+    "oturum": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid",
+        ".validate": "newData.hasChildren(['kod','oid','ph']) && newData.child('ph').isString() && newData.child('ph').val() === newData.parent().parent().child('sifre').child(newData.child('kod').val()).child(newData.child('oid').val()).val()",
+        "kod": {
+          ".validate": "newData.isString()"
+        },
+        "oid": {
+          ".validate": "newData.isString()"
+        },
+        "ph": {
+          ".validate": "newData.isString()"
+        },
+        "$baska": {
+          ".validate": false
+        }
+      }
+    },
+    "sifre": {
+      "$kod": {
+        ".read": "auth != null && root.child('ogretmenler').child(auth.uid).exists()",
+        ".write": "auth != null && root.child('ogretmenler').child(auth.uid).exists()",
+        "$oid": {
+          ".write": "auth != null && newData.exists() && ((!data.exists() && root.child('siniflar').child($kod).child('acik').val() === true) || (root.child('oturum').child(auth.uid).child('kod').val() === $kod && root.child('oturum').child(auth.uid).child('oid').val() === $oid && root.child('oturum').child(auth.uid).child('ph').val() === root.child('sifre').child($kod).child($oid).val()))",
+          ".validate": "newData.isString() && newData.val().length === 64 && newData.parent().parent().parent().child('liste').child($kod).child($oid).exists()"
+        }
+      }
+    },
+    "liste": {
+      "$kod": {
+        ".read": "auth != null && root.child('siniflar').child($kod).exists()",
+        ".write": "auth != null && root.child('ogretmenler').child(auth.uid).exists()",
+        "$oid": {
+          ".write": "auth != null && newData.exists() && newData.parent().parent().parent().child('oturum').child(auth.uid).child('kod').val() === $kod && newData.parent().parent().parent().child('oturum').child(auth.uid).child('oid').val() === $oid && newData.parent().parent().parent().child('oturum').child(auth.uid).child('ph').val() === newData.parent().parent().parent().child('sifre').child($kod).child($oid).val()",
+          ".validate": "newData.hasChildren(['av','p','s','t']) && $oid.length <= 15 && $oid.matches(/^[^<>&\\\"'`\\\\\\\\{}()=;:,]+$/) && newData.parent().parent().parent().child('sifre').child($kod).child($oid).exists()",
+          "av": {
+            ".validate": "newData.isString() && newData.val().length <= 16"
+          },
+          "p": {
+            ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 10000000"
+          },
+          "s": {
+            ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 5000"
+          },
+          "t": {
+            ".validate": "newData.val() === now"
+          },
+          "$baska": {
+            ".validate": false
+          }
+        }
+      }
+    },
+    "veri": {
+      "$kod": {
+        ".read": "auth != null && root.child('ogretmenler').child(auth.uid).exists()",
+        ".write": "auth != null && root.child('ogretmenler').child(auth.uid).exists()",
+        "$oid": {
+          ".read": "auth != null && root.child('oturum').child(auth.uid).child('kod').val() === $kod && root.child('oturum').child(auth.uid).child('oid').val() === $oid && root.child('oturum').child(auth.uid).child('ph').val() === root.child('sifre').child($kod).child($oid).val()",
+          ".write": "auth != null && newData.exists() && newData.parent().parent().parent().child('oturum').child(auth.uid).child('kod').val() === $kod && newData.parent().parent().parent().child('oturum').child(auth.uid).child('oid').val() === $oid && newData.parent().parent().parent().child('oturum').child(auth.uid).child('ph').val() === newData.parent().parent().parent().child('sifre').child($kod).child($oid).val()",
+          ".validate": "newData.hasChildren(['j','v','t']) && newData.parent().parent().parent().child('sifre').child($kod).child($oid).exists()",
+          "j": {
+            ".validate": "newData.isString() && newData.val().length <= 300000"
+          },
+          "v": {
+            ".validate": "newData.isNumber() && newData.val() === (data.exists() ? data.val() + 1 : 1)"
+          },
+          "t": {
+            ".validate": "newData.val() === now"
+          },
+          "$baska": {
+            ".validate": false
+          }
+        }
+      }
+    }
+  }
+}
