@@ -25,7 +25,7 @@ Firebase ekranı İngilizce olabilir; düğme adlarını o yüzden İngilizce ya
 
 ## 4. Öğretmen hesabını ekle
 1. Aynı yerde **Users** sekmesi > **Add user**.
-2. E-postanı ve güçlü bir şifre yaz (en az 10 karakter). Bu şifreyi kimseye gönderme.
+2. E-postanı ve güçlü bir şifre yaz (en az 10 karakter). Bu şifreyi kimseye gönderme, hiçbir dosyaya yazma.
 
 ## 5. Güvenlik kurallarını yapıştır
 **Kural nedir?** Kimin neyi okuyup yazabileceğini Firebase'e söyleyen metin. Öğrenci yalnız kendi kaydına, öğretmen bütün sınıflara erişir.
@@ -51,18 +51,18 @@ Bu iki bilgi gizli değildir; korumayı 5. adımdaki kurallar yapar. GitHub "API
 4. Sitenin adresinin sonuna `#kurulum` ekleyip aç. Denetim ekranı eksik adımı söyler; hepsi yeşil olmalı.
 
 ## 8. Kendini öğretmen listesine ekle
-1. Sitede **Öğretmen** düğmesi > 4. adımdaki e-posta ve şifreyle gir.
-2. Ekranda uzun bir kod çıkar, **Kodu kopyala**'ya bas.
+1. Sitede sağ üstteki **👩‍🏫 Öğretmen** düğmesi > 4. adımdaki e-posta ve şifreyle gir.
+2. Ekranda uzun bir kod çıkar, **📋 Kodu kopyala**'ya bas.
 3. Firebase: **Realtime Database > Data**. En üst satırın yanındaki **+** > anahtara `ogretmenler` yaz.
 4. O satırın yanındaki **+** > anahtara kodu yapıştır, değere `true` yaz, **Add**.
-5. Siteye dön, **Ekledim, tekrar dene**'ye bas.
+5. Siteye dön, **🔄 Ekledim, tekrar dene**'ye bas.
 
 Başka öğretmen eklemek için 4. ve 8. adımı onun için tekrarla. Eklediğin öğretmen bütün sınıfları görür.
 
 ## 9. Sınıf aç, kodu dağıt
-1. Sınıf adını yaz, **Sınıf aç**. 6 haneli kod çıkar.
-2. **Tahtada göster** ya da **Bağlantıyı kopyala** ile öğrencilere ver.
-3. Herkes kaydolunca **Yeni kaydı kapat**'a bas.
+1. Sınıf adını yaz, **Sınıfı aç**. Kod çıkar (örnek: KTB 482).
+2. **📺 Tahtada göster** ya da **🔗 Öğrenci bağlantısını kopyala** ile öğrencilere ver. Adları sen yazmak istersen: **Öğrenciler > ➕ Öğrenci ekle**.
+3. Herkes listeye girince **Sınıf kodu > 🔒 Yeni kaydı kapat**.
 
 ## Sorun çıkarsa
 
@@ -71,6 +71,6 @@ Başka öğretmen eklemek için 4. ve 8. adımı onun için tekrarla. Eklediğin
 | Ne yapacağını bilmiyorsan | Site adresinin sonuna `#kurulum` ekle; kırmızı satır hangi adıma döneceğini yazar |
 | Evde çalışıyor, kurumda çalışmıyor | Kurum ağı engelliyor olabilir. Bilgi işlemden şu adreslere izin iste: `*.firebasedatabase.app`, `identitytoolkit.googleapis.com`, `securetoken.googleapis.com` |
 | Yeni dosya yükledim, site eski | 2 dakika bekle, Ctrl+F5. Giriş ekranının altında sürüm numarası yazar |
-| Cevaplar ya da ses geç geliyor | README'deki "Hâlâ geç kalıyorsa" bölümü |
-| Öğretmen şifresini unuttum | Firebase > Authentication > Users > satırın sonundaki üç nokta > Reset password |
-| Öğrenci şifresini unuttu | Öğretmen paneli > 123'e sıfırla |
+| Cevaplar ya da ses geç geliyor | README'deki "Geç kalıyorsa" bölümü |
+| Öğretmen şifresini unuttum ya da değiştireceğim | Sitede öğretmen giriş ekranı > e-postanı yaz > **Şifremi unuttum ya da değiştireceğim**. E-postana gelen bağlantıdan yeni şifreni belirle |
+| Öğrenci şifresini unuttu | Öğrenciler > adına dokun > **🔑 Şifresini 123 yap** |

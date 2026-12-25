@@ -1,3 +1,139 @@
+# Sürüm 23 değişiklikleri (sade menüler, sınıf koduyla kolay giriş)
+
+| Dosya | Durum |
+|---|---|
+| `index.html` | Değişti |
+| `README.md`, `FIREBASE_KURULUM.md`, `DEGISIKLIKLER.md` | Güncellendi |
+| `MEB_KAPSAM.md` | Yalnız başlık |
+| `firebase_ayar.js`, `firebase_kurallari.json` | Aynı |
+
+Soru bankası, kelime kartları ve kayıt biçimi değişmedi. Seviyeler, elmaslar ve şifreler korunur.
+
+## Öğrenci
+
+- **Giriş üç adım:** sınıf, ad, şifre. Hangi adımda olunduğu üstte yazar.
+- **Sınıf kodu** altı kutuya yazılır, dolunca sınıf kendiliğinden açılır. Bilgisayar açtığı sınıfları hatırlar; sonraki derste kod gerekmez.
+- **Bütün sınıf tek listede.** Öğrenci adına dokunur. Kalabalık sınıfta arama kutusu çıkar.
+- **Kayıt:** takma ad (🎲 kendisi bulur) ve resim, sonra 4 rakamlı şifre. En sonda "defterine yaz" kartı çıkar.
+- **Rakam tuşları** ekranda. Fareyle, dokunarak ya da klavyeden girilir. Eski harfli şifreler de geçerli.
+- **Aynı menü her yerde:** Dersler, Profilim, Sıralama, Ses, Çıkış.
+- **▶️ Devam et:** ana ekranda kaldığı seviyeyi açar. Seviye sonunda sonraki seviye ya da sonraki konu düğmesi çıkar.
+- **Konu ekranı:** 1 konunu seç, 2 seviyeni seç. MEB kodları konu kartının altına alındı.
+- **Sayfa yenilenince şifre sorulmaz**, öğrenci kaldığı konuya döner. Çıkış yapılınca, sekme kapanınca ya da yarım saat boş kalınca sorulur.
+- **Tarayıcının ve telefonun geri tuşu** siteden çıkarmaz, bir önceki ekrana döner.
+
+## Öğretmen
+
+- **Sınıflarım** ekranı: her sınıfın kodu, öğrenci sayısı ve düğmeleri.
+- **Dört sekme:** Öğrenciler, Rapor, Sınıf kodu, Ayarlar. Yedek, puan sıfırlama ve sınıf silme Ayarlar'da.
+- **➕ Öğrenci ekle:** adları öğretmen yazar, öğrenci yalnız adına dokunup şifresini seçer.
+- **📺 Tahtada göster:** site adresi, kod ve karekod büyük yazılır.
+- **🎒 Öğrenci ekranı** yeni sekmede açılır; öğretmen oturumu öğrenciye geçmez.
+- **Şifremi unuttum:** Firebase, öğretmenin e-postasına yeni şifre bağlantısı gönderir.
+- Yeni sınıf kodları 3 harf + 3 rakam (KTB 482). Eski kodlar çalışmaya devam eder.
+- Sınıfın adı değiştirilebilir. Silme ve sıfırlama önce onay ister. Sayfa yenilenince aynı sınıf ve sekme açılır.
+
+## Düzeltilen hatalar
+
+- Kayıtta şifre sorulmuyor, sayfa yenilenince bilinmeyen bir şifre isteniyordu.
+- Dar telefonda şifre kutusundaki 👁️ düğmesi ekranın dışında kalıyordu.
+- Tarayıcı ortak bilgisayarda öğrenci şifresini kaydetmeyi önerebiliyordu.
+
+## Denetim
+
+- Öğretmen ve öğrenci akışı, sahte Firebase ile baştan sona 131 maddede denendi. Oturum, geri tuşu ve menüler için 73 madde daha geçti.
+- v21, v21.1, v22 ve v22.1 kayıtları v23'e kayıpsız geçti. 15 öğrencinin aynı anda kaydı, kopan internet, rastgele tıklama ve güvenlik kuralları denemeleri yeniden geçti.
+- 730 soru türü, Windows'taki Comic Sans ile aynı genişlikteki yazı tipiyle telefon ve bilgisayar boyunda ölçüldü.
+- Safari'nin motorunda (WebKit) da denendi. Gerçek iPhone, gerçek sınıf bilgisayarı ve gerçek ses denenmedi.
+
+# Sürüm 22.1 değişiklikleri (MEB'de olup oyunda eksik kalanlar)
+
+| Dosya | Durum |
+|---|---|
+| `index.html` | Değişti |
+| `MEB_KAPSAM.md` | Yeni |
+| `README.md`, `DEGISIKLIKLER.md` | Güncellendi |
+| `firebase_ayar.js`, `firebase_kurallari.json`, `FIREBASE_KURULUM.md` | Aynı |
+
+Oyun MEB programıyla madde madde karşılaştırıldı. v22'de atlanan şu konular eklendi:
+
+- **Matematik (13 soru türü):** toplanan, eksilen, çarpan, bölünen gibi işlem ögeleri; paylaştırınca kalan; çarpım tablosu; çarpmada yer değiştirme; çarpma ve bölmede zihinden işlem ve tahmin; verilmeyen eksilen ya da çıkan; üç sayıyı toplama; hafta içi ve hafta sonu; zaman ölçme araçları; olayların süresi; standart ölçüye ihtiyaç.
+- **Türkçe:** Dinlediğini anlama (40 yeni metin). Bilgisayarda Türkçe ses yoksa bu soru çıkmaz.
+- **Hayat Bilgisi:** belirli gün ve haftalar, özel günlerin tarihi, çekirdek ve geniş aile, karınca yuvasıyla yön bulma.
+- **İngilizce:** eksik 15 hedef sözcük (bayram adları, Smart Board, bookcase, wall gibi), günlük sözler, İngiliz alfabesi.
+- **Kelime Kartları:** 7 yeni sözcük. Toplam 378.
+
+## Düzeltmeler
+
+- **Soru sırası:** Oyun her öğrenciye listedeki ilk görülmemiş cümleyi veriyordu. Bu yüzden v22'de listelerin sonuna eklenen cümle ve sözcükler çok geç geliyordu, yan yana oturan öğrenciler de benzer sırayı görüyordu. Artık görülmemişler arasından rastgele seçiliyor.
+- **MEB kodları:** Hayat Bilgisi'nde iki konunun kodu eksik yazılmıştı. Doğrusu HB.2.2.1–4 ve HB.2.4.1–5.
+
+## Denetim
+
+- Yeni matematik sorularının cevapları ayrı bir programla yeniden hesaplandı, hepsi doğru çıktı.
+- 336 soru türü dört ekran boyunda çizildi, taşma yok.
+- v20, v21, v21.1 ve v22 kayıtları v22.1'e kayıpsız geçti. Bulut, yük, kopan internet ve güvenlik testleri yeniden geçti.
+- Dinleme sorusu gerçek sesle denenmedi, ses taklidiyle denendi.
+
+# Sürüm 22 değişiklikleri (MEB sırası, yeni sorular, öğretmen raporu)
+
+| Dosya | Durum |
+|---|---|
+| `index.html` | Değişti |
+| `README.md`, `DEGISIKLIKLER.md` | Güncellendi |
+| `firebase_ayar.js`, `firebase_kurallari.json`, `FIREBASE_KURULUM.md` | Aynı |
+
+## Konu sırası
+
+- **Matematik**, MEB ders kitabı sırasında: Nesnelerin Geometrisi (1), Sayılar ve Nicelikler (1), İşlemlerden Cebirsel Düşünmeye, Sayılar ve Nicelikler (2), Nesnelerin Geometrisi (2), Veriye Dayalı Araştırma.
+- MEB'de ayrı tema olmayan üç konu altta, **Ek çalışmalar** başlığında: Eşlik ve Benzerlik, Problemler, 10'luk Bozma ve Eldeli Toplama.
+- **İngilizce** altı MEB temasıyla: School Life, Classroom Life, Personal Life, Family Life, Homes & Houses & Neighbourhoods, Life in the City & the World.
+- Konunun altında ilgili MEB öğrenme çıktısının kodu yazıyor. Akıl-Zekâ MEB dersi olmadığı için orada kod yok.
+- Geçilen seviyeler kendi konusunda kaldı; yalnızca ekrandaki sıra değişti.
+
+## Yeni sorular
+
+| Ders | v21.1 soru türü | v22 soru türü |
+|---|---|---|
+| Türkçe | 12 | 26 |
+| Matematik | 93 | 158 |
+| Hayat Bilgisi | 11 | 25 |
+| İngilizce | 12 | 30 |
+| Akıl-Zekâ | 78 | 78 |
+| **Toplam** | **206** | **317** |
+
+- **Türkçe:** 550'den fazla yeni cümle, metin ve bilmece. Büyük harf, soru eki, noktalama, kısaltma, neden-sonuç, olay sırası, konu ve başlık bulma, mektup, tablo okuma, satır sonunda bölme.
+- **Hayat Bilgisi:** 300'den fazla yeni soru maddesi. 112'yi arama, trafik levhaları, Güneş'e göre yön bulma, afet çantası, planlı olma, internette güvenlik, tarihî yerler, bilim insanları.
+- **Matematik:** bütün-yarım-çeyrek, kuruş ve lira, dijital ve ibreli saat, yüzlük tablo, sayı okunuşu, simetri tamamlama, kroki, yön, çetele ve sıklık tablosu, şekil grafiği, sıvı ölçme.
+- **İngilizce:** sözcükler ve kalıp cümleler MEB programına göre baştan yazıldı. Yiyecekler eklendi. Harf dizme, resimli cümle, in/on, günler, yaş ve hava durumu soruları geldi.
+- **Kelime Kartları:** 6 yeni MEB ünitesi (132 sözcük). Eski 10 ünite **Ek kelimeler** başlığında duruyor. Toplam sözcük 371 olduğu için öğrencinin ilerleme yüzdesi düşük görünür; öğrendiği sözcükler silinmedi.
+- Konu kartları yeni konulara göre güncellendi.
+- Bir seviyede aynı tür soru daha az yineleniyor. Oyun son 1200 soruyu hatırlıyor, önceden 600'dü.
+
+## Matematikten çıkarılanlar (2. sınıf programında yok)
+
+- Koni, ayrıt, cisimlerde yüz ve köşe sayısı, beşgen, altıgen, tek ve çift sayı.
+- Sütun grafiği yerine şekil grafiği, "ağırlık" yerine "kütle".
+
+## Öğretmen raporu
+
+- Öğrenci raporu: konu konu geçilen seviye, çözülen soru, ilk denemede başarı yüzdesi, zorlandığı ve güçlü olduğu soru türleri.
+- Sınıf raporu: bütün öğrenciler tek tabloda, sınıfça zorlanılan soru türleri.
+- Yazdırma, PDF ve Excel tablosu.
+
+## Düzeltmeler
+
+- **Sesli okuma:** "14 ○ 17" sorusunda boşluk hiç söylenmiyordu, artık "14 boşluk 17" diye okunuyor. "? yerine" de "soru işareti yerine" oldu.
+- **Eş ve benzer şekiller:** resimler çok küçüktü, büyütüldü.
+- **Mantık sorusu:** elma-muz sorusunun şıklarında "muz" yoktu.
+- Windows 10'da görünmeyen üç simge değişti.
+
+## Denetim
+
+- **Denendi (Chromium tarayıcıyla, bilgisayar ortamında):** 317 soru türünün hepsi dört ekran boyunda çizildi. Matematikte 59 yeni türün cevabı ayrı bir programla yeniden hesaplandı, hepsi doğru çıktı. v20, v21 ve v21.1 kayıtları v22'ye kayıpsız geçti. 15 öğrencinin aynı anda oynaması, kopan internet ve güvenlik kuralları Firebase'in deneme sürümünde sınandı.
+- **Denenmedi:** gerçek sınıf bilgisayarı, gerçek telefon, gerçek ses, kurum ağı, Firefox ve Safari.
+- Soruları henüz bir sınıf öğretmeni okumadı.
+
 # Sürüm 21.1 değişiklikleri (hız, kararlılık, doğruluk)
 
 | Dosya | Durum |

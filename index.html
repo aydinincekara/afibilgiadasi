@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>afi Bilgi Adası</title>
-<!-- afi Bilgi Adası v22.1 · Eğitim projesi · Temel: github.com/aydinzeren/bilgiadasi (25 Aralık 2026) -->
+<!-- afi Bilgi Adası v23 · Eğitim projesi · Temel: github.com/aydinzeren/bilgiadasi (25 Aralık 2026) -->
 <style>
 :root{color-scheme:dark;--bg:#0f2438;--card:#1b3854;--card2:#214466;--ink:#eef7ff;--muted:#a9c7de;--main:#13808f;--main-hi:#1ca2b4;--main-dk:#0a535e;--sun:#ffc933;--ok:#1f9d55;--no:#d9534f;--bd:#2c5678}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -202,6 +202,33 @@ button:not([class*="fc-"])>svg{max-width:100%;height:auto}.grid>*,.grid3>*{min-w
 @media(max-width:380px){.op-tbl td{font-size:24px;padding:1px 6px}.op-tbl-box{flex:1 1 130px}.op-blocks{flex:1 1 180px}}
 #rozet{position:fixed;left:50%;bottom:10px;transform:translateX(-50%);max-width:94vw;background:#3b2a12;color:#ffe2ae;border:1.5px solid #ffc933;border-radius:999px;padding:6px 14px;font-size:14px;z-index:900;text-align:center;pointer-events:none}
 #rozet[hidden]{display:none}
+/* ===== v23: ORTAK ÜST ÇUBUK, ADIMLAR, RAKAM TUŞLARI, PANEL ===== */
+[hidden]{display:none!important}
+.ust{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 10px;min-height:50px}.ust-logo{font-size:30px;line-height:1;min-width:44px;text-align:left}.ust-ad{flex:1;min-width:0;font-size:18px;color:#fff;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ust-bos{min-width:44px}.ust .nav-btn{flex:none}
+.baslik{margin:4px 0 6px;font-size:clamp(22px,5vw,28px);line-height:1.2;color:#fff}
+.adim{gap:6px;margin:0 0 12px;flex-wrap:nowrap}.adim>*{display:flex;align-items:center;gap:5px;min-width:0;min-height:46px;padding:4px 12px;border-radius:999px;border:2px solid var(--bd);background:#0f2438;color:var(--muted);font-size:15px;box-shadow:none}.adim b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.adim .gecti{color:var(--ink);border-color:#2ab866}.adim .simdi{background:var(--sun);border-color:#d9a500;color:#173a5e}.adim .simdi,.adim span:last-child{flex:none}.adim small{font-size:12px;text-decoration:underline;flex:none}
+.sinif-l{display:grid;gap:10px;margin:12px 0}.sinif-l .big{margin:0;min-height:68px;font-size:22px}
+.yazi-b{background:none;border:0;box-shadow:none;color:#bfe9f0;text-decoration:underline;font-size:16px;min-height:46px;padding:6px 12px}.yazi-b:hover:not(:disabled){background:#ffffff12}
+.kod6{display:block;position:relative;max-width:400px;margin:14px auto 4px;cursor:text}.kod6 input{position:absolute;inset:0;width:100%;height:100%;margin:0;padding:0;opacity:0;font-size:24px;letter-spacing:30px;border:0}.kk{display:flex;justify-content:center;gap:7px;pointer-events:none}.kk u{width:10px}.kk i{flex:1;max-width:54px;height:66px;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:34px;font-weight:900;color:#fff;background:#0f2438;border:3px solid var(--bd);border-radius:14px}.kk i.im{border-color:var(--sun);box-shadow:0 0 0 3px #ffc93344}
+.b-sat{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}.b-sat .baslik{flex:1;min-width:190px}.yeni-b{background:var(--sun);color:#173a5e;border:3px solid #d9a500;box-shadow:0 4px 0 #a37b00;border-radius:18px;min-height:54px;font-size:18px;font-weight:800;padding:6px 16px}.yeni-b:hover:not(:disabled){background:#ffd659}
+.pgrid.isim{grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:9px;margin:8px 0}.isim .pcard{min-height:92px;padding:8px 4px}.isim .pnm{font-size:17px}.grup-b{margin:12px 2px 2px;text-align:left;font-size:15px;font-weight:700;color:var(--muted)}.surum{font-size:12px;opacity:.8}
+.sifre-k{display:grid;gap:8px;justify-items:center;grid-template-columns:minmax(0,1fr);grid-template-areas:"kim" "ek" "msg" "pad" "yar"}.sifre-k .kim{grid-area:kim;display:flex;align-items:center;justify-content:center;gap:12px;text-align:left}.kim .pav{font-size:52px}.kim .sub{margin:0}.pad-ek{grid-area:ek;display:flex;gap:8px;width:100%;max-width:300px}.pad-in.gizli{-webkit-text-security:disc}.pad-in{flex:1;min-width:0;margin:0;height:60px;text-align:center;font-size:32px;font-weight:800;letter-spacing:10px;padding:0 4px 0 14px}.sifre-k .msg-err{grid-area:msg;margin:0}.yar{grid-area:yar;width:100%}.yar .empty-box{margin:4px 0 0}
+.pad{grid-area:pad;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;width:100%;max-width:300px}.tus{min-height:56px;padding:0;font-size:26px;font-weight:800;border-radius:16px}.tus.sil{background:#0f2438;border-color:var(--bd)}.tus.tamam{background:var(--ok);border-color:#2ab866;color:#fff}#eye{min-width:56px;padding:0}
+@media(min-width:600px){.sifre-k{grid-template-columns:minmax(0,1fr) 270px;column-gap:22px;align-items:start;grid-template-areas:"kim pad" "ek pad" "msg pad" "yar pad";grid-template-rows:auto auto auto 1fr}.sifre-k .kim{justify-self:start}.sifre-k .pad{align-self:start}}
+.ad-sat{display:flex;gap:8px;margin:6px 0 10px}.ad-sat input{flex:1;min-width:0;margin:0}#zar{flex:none;padding:6px 14px;font-size:17px;font-weight:700}
+.hazir .pic{font-size:60px}.kimlik{display:grid;gap:8px;margin:12px 0}.kimlik>div{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 12px;background:#0f2438;border:2px dashed var(--sun);border-radius:16px;padding:8px 14px}.kimlik dt{color:var(--muted);font-size:16px}.kimlik dd{margin:0;font-size:22px;font-weight:800;color:#fff;overflow-wrap:anywhere}.kimlik .pin{font-size:32px;color:#ffe484;letter-spacing:2px}
+.menu{gap:6px;margin:0 0 12px;flex-wrap:nowrap}.menu button,.sekme button{flex:1;max-width:118px;min-width:0;min-height:60px;padding:5px 2px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;border-radius:16px;font-size:22px;line-height:1.15}.menu small,.sekme small{font-size:13px;font-weight:700;white-space:nowrap}.menu .sec,.sekme .sec{background:var(--sun);color:#173a5e;border-color:#d9a500}
+.konu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.mt{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:58px;padding:3px 6px;font-size:15.5px;line-height:1.15;border-width:2.5px;border-radius:14px}.mt small{font-size:12.5px;color:var(--muted);margin-top:2px}.mt.sel{font-weight:700}.mt.sel small{color:#173a5e}.no-b{display:flex;align-items:center;justify-content:center;gap:8px;margin:12px 0 8px;font-size:18px}.no-b i{font-style:normal;width:1.6em;height:1.6em;border-radius:50%;background:var(--sun);color:#173a5e;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:900}
+.mod{padding:6px}.mod .pic{font-size:52px;margin:2px}
+.devam{background:var(--ok);border-color:#2ab866;margin:4px 0 12px}.devam small{display:block;font-size:15px;font-weight:600;margin-top:2px}
+.sekme{gap:6px;margin:6px 0 12px;flex-wrap:nowrap;position:sticky;top:0;z-index:20;padding:6px 0;background:#10253a}.sekme button{max-width:none}
+.orta{justify-content:center}a.dug{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;color:var(--ink);background:var(--card2);border:2px solid var(--bd);border-radius:12px;min-height:44px;padding:4px 10px;font-size:15px}a.chip-btn.dug{border-radius:999px;background:#0f2438;min-height:42px;padding:4px 12px}.t-row .chip-btn{border-radius:999px}
+.sinif-k{text-align:left}.s-ad{font-size:23px}.sinif-k .sub{margin:2px 0 0}.sinif-k .t-row{justify-content:flex-start}.kod-k{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-around;gap:14px}.kod-b{margin:0;font-size:clamp(38px,11vw,56px);font-weight:900;letter-spacing:4px;white-space:nowrap}.qr{width:170px;height:170px;border-radius:12px;display:block}
+.ogr{padding:0;text-align:left;margin:8px 0;overflow:hidden}.ogr-b{display:flex;align-items:center;gap:12px;width:100%;min-height:62px;padding:8px 14px;background:none;border:0;border-radius:0;box-shadow:none;text-align:left}.ogr-b .pav{font-size:32px}.ogr-ad{flex:1;min-width:0;display:flex;flex-direction:column}.ogr-ad small{color:var(--muted);font-size:14px}.ogr-ok{font-size:18px;color:var(--muted)}.ogr-ic{padding:4px 14px 14px;border-top:1.5px solid var(--bd)}.ogr-ic .sub{margin:8px 0 0}.tek{white-space:nowrap}
+textarea{width:100%;font:inherit;font-size:18px;background:#0f2438;color:var(--ink);border:2.5px solid var(--main);border-radius:16px;padding:10px 12px;resize:vertical}
+.tahta{position:fixed;inset:0;z-index:950;overflow:auto;background:#fff;color:#0b2239;padding:18px 4vw;display:flex;flex-direction:column}.tahta .nav-btn{align-self:flex-end;background:#e8f1f7;color:#0b2239;border-color:#9fb9cc;box-shadow:none}.tahta h1{margin:0 0 1vh;font-size:clamp(28px,5vw,58px);color:#0b2239}.th-g{flex:1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-around;gap:3vw}.th-g ol{list-style:none;counter-reset:a;margin:0;padding:0;display:grid;gap:3vh;text-align:left}.th-g li{counter-increment:a;display:grid;grid-template-columns:auto 1fr;column-gap:18px;align-items:center;font-size:clamp(18px,2.4vw,32px)}.th-g li::before{content:counter(a);grid-row:span 2;width:1.9em;height:1.9em;border-radius:50%;background:#0e6d7c;color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center}.th-site{overflow-wrap:anywhere;color:#0e5e6b;font-weight:700}.th-kod{font-size:clamp(52px,11vw,150px);font-weight:900;letter-spacing:.04em;line-height:1;white-space:nowrap}.th-qr{text-align:center;font-size:clamp(15px,1.6vw,22px)}.th-qr .qr{width:min(34vw,360px);height:auto;min-width:200px;border:2px solid #c9d8e3}
+@media(max-width:560px){.konu{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:430px){.ust-ad{font-size:15px}.ust .nav-btn{padding:6px 10px;font-size:15px}.adim>*{padding:4px 9px;font-size:14px}.menu small,.sekme small{font-size:11.5px}.menu,.sekme,.adim{gap:4px}.kk{gap:5px}.yeni-b{flex:1 1 100%}.b-sat .baslik{flex:1 1 100%}.pgrid.isim{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.isim .pnm{font-size:15px}.kk i{height:58px;font-size:28px}.kim .pav{font-size:42px}.tus{min-height:52px}}
 .grup{display:inline-block;white-space:nowrap;border:2px dashed #6d92b0;border-radius:14px;padding:2px 8px;margin:4px;font-size:.72em}
 button.no{background:var(--no);color:#fff;border-color:#ea6e6a}
 </style>
@@ -225,7 +252,7 @@ const BULUT=BULUT_HAZIR&&kodOk(SINIF);
    Ayarlar KEY altında, her oyuncu kendi anahtarında (KEY|ad) durur. Bir cevap yalnızca oynayan oyuncunun
    kaydını yazar; sınıf kalabalıklaşınca oyun yavaşlamaz. Bulut açıksa kayıt ayrıca Firebase'e gönderilir. */
 /* SEEN_N: sorulmuş soruların listesi. Bankalar büyüdüğü için son 1200 soru hatırlanır, sorular geç tekrarlanır */
-const SEEN_N=1200,SURUM='22.1',KEY=BULUT?'afiBilgiAdasi_'+SINIF:'afiBilgiAdasi',ESKI_KEY='bilgiAdasi';
+const SEEN_N=1200,SURUM='23',KEY=BULUT?'afiBilgiAdasi_'+SINIF:'afiBilgiAdasi',ESKI_KEY='bilgiAdasi';
 const sha256=(()=>{const K=[],H=[];let n=2,i=0;const fr=x=>(x-Math.floor(x))*4294967296|0;
  for(;i<64;n++){let asal=true;for(let j=2;j*j<=n;j++)if(n%j==0){asal=false;break}if(asal){if(i<8)H[i]=fr(Math.pow(n,1/2));K[i++]=fr(Math.pow(n,1/3))}}
  const rr=(x,s)=>x>>>s|x<<(32-s);
@@ -265,6 +292,19 @@ const diskYaz=ad=>{const adlar=ad===undefined?Object.keys(db.users):db.users[ad]
    yazOk=false;return false}}};
 /* Öğretmenin başka sekmede yaptığı değişiklik (şifre, puan sıfırlama) öğrencinin kaydıyla ezilmesin */
 const ogretmenDegisikligi=(u,d)=>{if((d.trev||0)>(u.trev||0)){u.ph=d.ph||u.ph;u.trev=d.trev;if((d.rst||0)>(u.rst||0)){u.best={};u.gb={};u.rst=d.rst}}};
+/* ŞİFRE: büyük-küçük harf ve baştaki, sondaki boşluk fark etmez (Caps Lock açık kalınca öğrenci dışarıda kalmasın).
+   Yeni şifreler küçük harfle saklanır; girişte yazılan önce aynen, sonra küçük harfle denenir. */
+const sifreAday=(n,v)=>[...new Set([v,trLow(v)])].map(x=>sifreOz(n,x)),sifreDogru=(n,v)=>{const u=db.users[n];return!!u&&!!u.ph&&sifreAday(n,v).includes(u.ph)};
+const sifreHata=v=>/\s/.test(v)?'Şifrede boşluk olmasın.':v.length<3?'Şifre en az 3 karakter olsun.':'';
+/* OTURUM: sayfa yenilenince (F5) aynı sekmedeki oyuncu, bulunduğu konuya geri döner. Sekme kapanınca, siteye yeniden girilince,
+   "Oyuncu değiştir" denince ya da yarım saat hiç ekran değişmeyince şifre yine sorulur. Şifrenin kendisi değil, özeti tutulur. */
+const OTURUM='afiBilgiAdasi_oturum',OTURUM_MS=18e5;
+const oturumYaz=()=>{const u=me&&db.users[me];if(u&&u.ph)try{sessionStorage.setItem(OTURUM,JSON.stringify({n:me,s:SINIF,p:u.ph,y:AVIEW.yol||null,t:Date.now()}))}catch(e){}};
+const oturumSil=()=>{try{sessionStorage.removeItem(OTURUM)}catch(e){}};
+const yenilendi=()=>{const g=performance.getEntriesByType('navigation')[0];return document.wasDiscarded===true||(g?g.type==='reload':performance.navigation.type===1)};
+const oturumOku=()=>{let o=null;try{o=yenilendi()?JSON.parse(sessionStorage.getItem(OTURUM)):null}catch(e){}
+ if(!o||typeof o.n!='string'||o.s!==SINIF||!(Math.abs(Date.now()-o.t)<OTURUM_MS)||!Object.prototype.hasOwnProperty.call(db.users,o.n))return null;
+ const u=db.users[o.n];return!u.taslak&&u.ph&&u.ph===o.p?o:null};
 const oyuncuGitti=()=>{me=null;setTimeout(()=>login(false),0)};
 /* Başka sekmedeki değişiklikleri alır; değişmeyen kayıtlar yeniden okunmaz */
 function yenile(){const a=diskAna(),var_=new Set(diskAdlar());
@@ -703,7 +743,7 @@ MQ[0]=[
 {s:'yuzluk',t:'v',h:'Yüzlük tabloda sağa gidince 1 artar, aşağı inince 10 artar.',f:e=>{const r=R(0,u_(e,3,7)),c=R(0,7),g=R(0,8),n=(r+(g/3|0))*10+c+g%3+1;return V('Yüzlük tablonun bu parçasında ? yerine hangi sayı gelir?',yuzluk(r,c,g),String(n),mix([n+10,n-10,n+1,n-1].filter(x=>x>0&&x<=100)).slice(0,2).map(String))}},
 {s:'okunus',t:'m',h:'Önce onluğu, sonra birliği okuruz.',f:e=>{const b=R(1,9),L=[...new Set([R(1,9)*10+b,R(1,9)*10+R(0,9),R(1,9)*10+R(1,9),R(10,99)])].slice(0,3);while(L.length<3){const n=R(10,99);if(!L.includes(n))L.push(n)}return M('Sayıyı okunuşuyla eşleştir.','🔤',L.map(n=>[String(n),okunusu(n)]))}},
 {s:'okunus-sec',t:'c',h:'Önce onluğu, sonra birliği yaz.',f:e=>{const d=R(2,9),b=one([1,2,3,4,5,6,7,8,9].filter(x=>x!=d)),n=d*10+b;return C(`“${okunusu(n)}” hangi sayının okunuşudur?`,'🗣️',String(n),mix([b*10+d,d*10,n+10>99?n-10:n+10]).slice(0,2).map(String))}},
-{s:'sira-sayi',t:'v',h:'Bayrağa en yakın olan birincidir. Oradan başlayarak say.',f:e=>{const k=e<4?4:e<7?5:6,a=mix(AN).slice(0,k).map(x=>x[0]),i=R(1,k-1);return V(`Bayrağa en yakın hayvan birinci sıradadır. ${SIRA_AD[i][0].toLocaleUpperCase('tr')+SIRA_AD[i].slice(1)} sırada hangi hayvan var?`,`<span style="font-size:${k>5?30:36}px;white-space:nowrap">🏁 ${a.join(' ')}</span>`,a[i],mix(a.filter((_,j)=>j!=i)).slice(0,2))}},
+{s:'sira-sayi',t:'v',h:'Bayrağa en yakın olan birincidir. Oradan başlayarak say.',f:e=>{const k=e<4?4:e<7?5:6,a=mix(AN).slice(0,k).map(x=>x[0]),i=R(1,k-1);return V(`Bayrağa en yakın hayvan birinci sıradadır. ${SIRA_AD[i][0].toLocaleUpperCase('tr')+SIRA_AD[i].slice(1)} sırada hangi hayvan var?`,`<span style="font-size:min(${k>5?30:36}px,9vw);white-space:nowrap">🏁 ${a.join(' ')}</span>`,a[i],mix(a.filter((_,j)=>j!=i)).slice(0,2))}},
 {s:'nesne-tahmin',t:'v',h:'Sarı satırda 10 nokta var. Kaç satır dolduğuna bak.',f:e=>{const o=R(2,e<4?3:5),n=Math.min(50,o*10+R(-2,2)),y=[1,2,3,4,5].filter(x=>Math.abs(x-o)>1);return V('Saymadan tahmin et: Burada yaklaşık kaç nokta var?',noktalar(n),String(o*10),mix(y).slice(0,2).map(x=>String(x*10)))}},
 {s:'rakam-kur',t:'f',h:'En büyük sayı için büyük rakamı onlar basamağına yaz. En küçük sayı için küçük rakamı.',f:e=>{const[a,b]=mix([1,2,3,4,5,6,7,8,9]).slice(0,2),bk=R(0,1)==1;return F(`${a} ve ${b} rakamlarını birer kez kullanarak yazılabilecek en ${bk?'büyük':'küçük'} iki basamaklı sayı kaçtır?`,'🔢',bk?Math.max(a,b)*10+Math.min(a,b):Math.min(a,b)*10+Math.max(a,b))}},
 {s:'on-fazla',t:'f',h:'10 fazlasında onluk 1 artar, 10 eksiğinde onluk 1 azalır. Birlik değişmez.',f:e=>{const n=R(11,u_(e,40,89)),k=e<5?10:one([10,20]),f=R(0,1)==1||n<=k;return F(`${n} sayısının ${k} ${f&&n+k<=100?'fazlası':'eksiği'} kaçtır?`,'🔟',f&&n+k<=100?n+k:n-k)}},
@@ -2333,7 +2373,7 @@ function speakFinish(pass){
 const sonra=fn=>requestAnimationFrame(()=>setTimeout(fn,0));
 /* Bayat dokunuş koruması: yeni ekran görünmeden önce yapılmış dokunuş (çift tıklama, yavaş bilgisayarda biriken
    tıklama) yeni ekrandaki düğmeye basılmış sayılmaz. */
-let EKRAN_T=-1e9,EKRAN_S='';const ekranDegisti=(yalniz='')=>{EKRAN_S=yalniz;EKRAN_T=performance.now();sonra(()=>{EKRAN_T=performance.now()})};
+let EKRAN_T=-1e9,EKRAN_S='';const ekranDegisti=(yalniz='')=>{oturumYaz();EKRAN_S=yalniz;EKRAN_T=performance.now();sonra(()=>{EKRAN_T=performance.now()})};
 app.addEventListener('click',e=>{if(e.isTrusted&&e.timeStamp<EKRAN_T+180&&(!EKRAN_S||e.target.closest(EKRAN_S))){e.stopPropagation();e.preventDefault()}},true);
 /* Kutlama bilgisayarı zorluyorsa (saniyede 20 kareden az) bu oturumda azaltılır */
 let KUTLAMA=18;
@@ -2375,8 +2415,7 @@ const SHOP=[
  ['👑',2000,'Altın Taç']
 ];
 const SHOP_MAP=Object.fromEntries(SHOP.map(([a,p,nm])=>[a,{p,nm}]));
-const RECENT_MAX=6,SRCH_PREVIEW=12,PAGE_SZ=24,TPAGE_SZ=30;
-let AVIEW={screen:'',q:'',sort:'az',page:1,back:'login'};
+let AVIEW={screen:'',q:'',yol:null,ciz:null};
 const setWide=on=>app.classList.toggle('wide',!!on);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const trLow=s=>String(s??'').toLocaleLowerCase('tr').trim();
@@ -2390,10 +2429,6 @@ const sortRecent=entries=>[...entries].sort(([ia,a],[ib,b])=>{
  const ca=creTs(a),cb=creTs(b);if(cb!==ca)return cb-ca;
  const sa=score(a)+seviyeS(a)*10,sb=score(b)+seviyeS(b)*10;if(sb!==sa)return sb-sa;
  return uName(ia,a).localeCompare(uName(ib,b),'tr')||ia.localeCompare(ib,'tr')});
-const sortPlayers=(entries,mode)=>{
- if(mode=='recent')return sortRecent(entries);
- const dir=mode=='za'?-1:1;
- return[...entries].sort(([ia,a],[ib,b])=>{const d=uName(ia,a).localeCompare(uName(ib,b),'tr');return d!==0?d*dir:ia.localeCompare(ib,'tr')*dir})};
 const buildDupMap=()=>{
  const map={},out={};
  Object.entries(db.users).forEach(([id,u])=>{const k=trFold(uName(id,u));(map[k]=map[k]||[]).push(id)});
@@ -2423,139 +2458,155 @@ const filterPlayers=(q,kaynak=db.users)=>{
   else if(il.includes(qt))rank=4;
   if(rank<9)list.push([id,u,rank])}
  return list};
+/* ===== EKRAN İSKELETİ =====
+   Öğrenci yolu üç adımdır: sınıf → ad → şifre. Üst çubuk (solda geri, sağda öğretmen) ve adımlar her ekranda aynı yerdedir. */
+const ust=(geri,sag=1,logo=1)=>`<div class="ust">${geri?`<button type="button" class="nav-btn" id="geri">← ${geri}</button>`:`<span class="ust-logo" aria-hidden="true">${logo?'🏝️':''}</span>`}<b class="ust-ad">afi Bilgi Adası</b>${sag?'<button type="button" class="nav-btn" id="ogr-git">👩‍🏫 Öğretmen</button>':'<span class="ust-bos" aria-hidden="true"></span>'}</div>`;
+const ustBagla=geri=>{if($('#geri'))$('#geri').onclick=geri;if($('#ogr-git'))$('#ogr-git').onclick=ogretmeneGit;if($('#sd'))$('#sd').onclick=()=>sinifSor();geriKur(geri)};
+/* Tarayıcının ve telefonun geri tuşu siteden çıkarmaz, bir önceki ekrana döndürür: GERI o ekranın "geri" işlevidir.
+   Geçmişe numaralı bir adım eklenir; numara küçülürse geri, büyürse ileri gidilmiştir. İlk ekranda geri tuşu eskisi gibi siteden çıkar. */
+const gecmisNo=()=>(history.state&&+history.state.afi)||0;
+let GERI=null,GNO=gecmisNo(),SONHASH=location.hash;
+const geriKur=f=>{GERI=f||null;if(f&&!GNO)try{const n=Date.now();history.pushState({afi:n},'');GNO=n}catch(e){}};
+const hashYaz=h=>{SONHASH=h;try{history.replaceState(history.state,'',location.pathname+location.search+h)}catch(e){}};
+addEventListener('popstate',()=>{const n=gecmisNo(),geri=n<GNO;GNO=n;
+ /* Adresin sonuna elle #ogretmen ya da #kurulum yazıldı: onu yonlen() açar */
+ if(location.hash!==SONHASH&&/^#(ogretmen|kurulum)$/.test(location.hash))return;if(!geri)return;
+ const p=$('#sor-ov'),f=app.querySelector('[id^="fc-back-"]');
+ if(p)p.kapat();else if($('#shop-ov'))closeShopModal();else if(f)f.click();else if(GERI)GERI();
+ if(GERI&&!GNO)geriKur(GERI)});
+/* Onay penceresi: sor('🗑','Silinsin mi?','…','Sil').then(evet=>…) */
+function sor(ik,baslik,metin,evet,hayir='Vazgeç',tehlike=true){closeShopModal();if($('#sor-ov'))$('#sor-ov').kapat();return new Promise(r=>{const o=document.createElement('div'),once=document.activeElement;o.className='shop-ov';o.id='sor-ov';o.setAttribute('role','alertdialog');o.setAttribute('aria-modal','true');o.setAttribute('aria-labelledby','sor-b');
+ o.innerHTML=`<div class="shop-dlg"><div class="pic">${ik}</div><h3 id="sor-b">${baslik}</h3><p style="margin:4px 0 14px">${metin}</p><div class="shop-btns"><button type="button" id="sor-h">${hayir}</button><button type="button" class="${tehlike?'no':'ok'}" id="sor-e">${evet}</button></div></div>`;
+ const bit=v=>{removeEventListener('keydown',tus);o.remove();if(once&&once.isConnected)once.focus();r(v)},tus=e=>{if(e.key==='Escape')bit(false)};o.kapat=()=>bit(false);addEventListener('keydown',tus);document.body.append(o);
+ o.onclick=e=>{if(e.target===o)bit(false)};$('#sor-h').onclick=()=>bit(false);$('#sor-e').onclick=()=>bit(true);$('#sor-h').focus()})}
+/* Sınıf kodu ekranda iki parça yazılır: KTB 482 */
+const kodYaz=k=>k.slice(0,3)+' '+k.slice(3);
+const sinifAdi=()=>BULUT?(db.sinif&&db.sinif.ad)||kodYaz(SINIF):'Kodsuz oyun';
+/* Giriş adımları. Sınıf adımına dokununca sınıf değiştirilir. Dosya bilgisayardan açıldıysa sınıf adımı yoktur. */
+const girisAdim=(n,ad='')=>`<nav class="adim" aria-label="Giriş adımları">${BULUT_HAZIR?`<button type="button" class="gecti" id="sd">${BULUT?'🏫':'🏠'} <b id="sd-ad">${esc(sinifAdi())}</b><small>değiştir</small></button>`:''}<span class="${n==2?'simdi':'gecti'}"${n==2?' aria-current="step"':''}>🙂 <b>${n>2&&ad?esc(ad):'Adın'}</b></span><span${n==3?' class="simdi" aria-current="step"':''}>🔑 <b>Şifren</b></span></nav>`;
+
+/* ===== 1. ADIM: SINIF =====
+   Bu bilgisayarda açılmış sınıflar hatırlanır; öğrenci bir dahaki derste kod yazmaz, sınıfının adına dokunur. */
+const SINIFLAR_KEY='afiBilgiAdasi_siniflar';
+const siniflarOku=()=>{try{const L=JSON.parse(localStorage.getItem(SINIFLAR_KEY));return(Array.isArray(L)?L:[]).filter(x=>x&&typeof x.k=='string'&&kodOk(x.k)).map(x=>({k:x.k,ad:String(x.ad||kodYaz(x.k)).slice(0,40)}))}catch(e){return[]}};
+const sinifHatirla=(k,ad)=>{try{const L=siniflarOku().filter(x=>x.k!==k);if(ad!==null)L.unshift({k,ad:ad||kodYaz(k)});localStorage.setItem(SINIFLAR_KEY,JSON.stringify(L.slice(0,8)))}catch(e){}};
+function sinifSec(k){try{k?localStorage.setItem(SINIF_KEY,k):localStorage.removeItem(SINIF_KEY)}catch(e){}location.reload()}
+/* Sınıf değişmeden önce bekleyen ilerleme gönderilir (en çok 4 saniye beklenir) */
+const sinifGec=k=>{if(k===SINIF)return login(false);app.querySelectorAll('button,input').forEach(b=>b.disabled=true);Promise.race([gonderHepsi(),sureyle(4000)]).then(()=>sinifSec(k))};
+function sinifSor(not='',yaz=false){AVIEW.screen='sinif';setWide(false);me=null;oturumSil();
+ const L=siniflarOku(),var_=L.some(x=>x.k!==SINIF||not),sec=var_&&!yaz,geri=var_&&yaz?()=>sinifSor():SINIF&&!not?()=>login(true):null;
+ app.innerHTML=`${ust(geri?'Geri':'',1,0)}<header class="auth-head"><div class="auth-logo" aria-hidden="true">🏝️🦜</div></header>${not?`<p class="card no" id="gn">${esc(not)}</p>`:''}<section class="auth-card">${sec?
+  `<h1 class="baslik">🏫 Sınıfın hangisi?</h1><div class="sinif-l">${L.map(x=>`<button type="button" class="big" data-k="${x.k}">🏫 ${esc(x.ad)}</button>`).join('')}</div><button type="button" class="btn-sec" id="ky">➕ Başka sınıf (kod yaz)</button>`:
+  `<h1 class="baslik">🏫 Sınıf kodunu yaz</h1><p class="sub">Kod tahtada yazıyor. Bulamazsan öğretmenine sor.</p><label class="kod6" for="sk"><input id="sk" maxlength="12" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Sınıf kodu, 6 harf ve rakam"><span class="kk" aria-hidden="true"><i></i><i></i><i></i><u></u><i></i><i></i><i></i></span></label><p id="msg" class="msg-err" aria-live="polite"></p><button type="button" class="big" id="sg">Devam →</button>`}</section>
+  <button type="button" class="yazi-b" id="sy">🏠 Kodum yok, kodsuz oynayacağım</button><p class="st-pill surum">afi Bilgi Adası v${SURUM} · Bu bir eğitim projesidir, MEB’in resmî uygulaması değildir.</p>`;
+ ustBagla(geri);$('#sy').onclick=()=>sinifGec('YEREL');ekranDegisti();
+ if(sec){on('[data-k]',b=>sinifGec(b.dataset.k));$('#ky').onclick=()=>sinifSor('',true);return}
+ const g=$('#sk'),m=$('#msg'),kk=[...app.querySelectorAll('.kk i')];let bakiyor=false,denenen='';
+ const ciz=()=>{const v=g.value;kk.forEach((x,i)=>{x.textContent=v[i]||'';x.className=i===Math.min(v.length,5)&&document.activeElement===g?'im':''})};
+ const git=async()=>{const k=kodDuzelt(g.value);if(bakiyor)return;const uyar=k.length<6?k?`${6-k.length} harf ya da rakam daha yaz.`:'Tahtadaki kodu yaz.':kodOk(k)?'':'Kodda 0 ve 1 yoktur. Tahtaya bir daha bak.';if(uyar){m.textContent=uyar;return g.focus()}
+  bakiyor=true;denenen=k;$('#sg').disabled=true;m.textContent='🔎 Sınıf aranıyor…';let h;try{const r=await fb('GET','siniflar/'+k);if(r.ok&&r.v){if($('#sk')!==g)return;m.textContent=`✅ ${r.v.ad||'Sınıf'} bulundu, açılıyor…`;sinifHatirla(k,String(r.v.ad||''));return sinifGec(k)}h=r.ok?'Bu kodla sınıf yok. Tahtaya bir daha bak.':'Veritabanı izin vermedi. Öğretmenine haber ver.'}catch(e){h=hataMetni(e)}
+  bakiyor=false;if($('#sk')!==g)return;$('#sg').disabled=false;m.textContent=h;g.focus();ciz()};
+ g.oninput=()=>{const v=kodDuzelt(g.value);if(g.value!==v)g.value=v;ciz();if(v===denenen)return;m.textContent='';denenen='';if(v.length==6)git()};g.onfocus=g.onblur=ciz;g.onkeydown=e=>{if(e.key==='Enter')git()};$('#sg').onclick=git;g.focus();ciz()}
+
+/* ===== 2. ADIM: AD ===== */
+const LISTE_ARA=12,LISTE_MAX=80;
 function login(keepQ){
  if(BULUT_HAZIR&&!SINIF)return sinifSor();
- yenile();AVIEW.screen='login';AVIEW.back='login';
- if(keepQ!==true)AVIEW.q='';
- setWide(true);
- const total=Object.keys(db.users).length;
- app.innerHTML=`<header class="auth-head"><div class="auth-logo" aria-hidden="true">🏝️🦜</div><h1>afi Bilgi Adası</h1></header>${BULUT_HAZIR?`<div class="chips" style="margin:0 0 10px">${BULUT?`<span class="st-pill" style="margin:0">🏫 <b>${esc((db.sinif&&db.sinif.ad)||SINIF)}</b></span>`:''}<button type="button" class="chip-btn" id="sd">${BULUT?'Sınıf değiştir':'🏫 Sınıf koduyla gir'}</button></div>`:''}${BULUT&&B.not?`<p class="card no" id="gn">${esc(B.not)}</p>`:''}<section class="auth-card" aria-labelledby="ret-h"><h2 class="auth-title" id="ret-h">🎮 Kayıtlı Oyuncu Girişi</h2><p class="sub" id="rec-sub">Son oynayanlar · Dokun ve başla</p><div class="pgrid recent" id="recent-grid"></div><div class="srch-wrap"><span class="srch-ico" aria-hidden="true">🔍</span><input id="srch" class="srch-inp" type="search" enterkeyhint="search" spellcheck="false" placeholder="Oyuncu Ara (takma ad yaz)" autocomplete="off" value="${esc(AVIEW.q)}" aria-label="Oyuncu ara"><button type="button" class="srch-clr" id="srch-clr" aria-label="Aramayı temizle"${AVIEW.q?'':' hidden'}>✕</button></div><div id="srch-box" aria-live="polite"></div><button type="button" class="big" id="see-all">👥 Tüm Oyuncuları Gör (<span id="all-cnt">${total}</span>)</button></section><button type="button" class="btn-sec" id="new-open">➕ Yeni Oyuncu Oluştur</button><p class="st-pill" id="stt">${st()}</p><p class="st-pill">🔑 Varsayılan şifre <b>123</b>’tür. Profilinden değiştirebilirsin.</p><button type="button" class="chip-btn" id="ogr-git" style="margin-top:8px">👩‍🏫 Öğretmen</button><p class="st-pill" style="font-size:12px;opacity:.8">afi Bilgi Adası v${SURUM} · Bu bir eğitim projesidir, MEB’in resmî uygulaması değildir.</p>`;
- $('#ogr-git').onclick=ogretmeneGit;
- if($('#sd'))$('#sd').onclick=e=>{e.target.disabled=true;Promise.race([gonderHepsi(),new Promise(r=>setTimeout(r,4000))]).then(()=>sinifSec(''))};
- if(BULUT){if(bekleyen().length)planla(300);if(Date.now()-B.liste>5000){B.liste=Date.now();listeTazele(()=>{if(AVIEW.screen==='login'&&!me&&document.activeElement!==$('#srch')){login(true);ekranDegisti('[data-uid]')}})}}
- const bind=el=>{if(el)el.onclick=e=>{const b=e.target.closest('[data-uid]');if(b)pwAsk(b.dataset.uid,'login')}};
- const paint=()=>{
-  const grid=$('#recent-grid'),sbox=$('#srch-box'),rsub=$('#rec-sub'),cnt=$('#all-cnt'),stt=$('#stt'),clrB=$('#srch-clr');
-  if(!grid)return;
-  const entries=Object.entries(db.users),dup=buildDupMap(),q=AVIEW.q.trim();
-  if(cnt)cnt.textContent=entries.length;
-  if(stt)stt.textContent=st();
-  if(clrB)clrB.hidden=!q;
-  if(q){
-   grid.hidden=true;
-   const matches=filterPlayers(q).sort((a,b)=>a[2]-b[2]||uName(a[0],a[1]).localeCompare(uName(b[0],b[1]),'tr')||a[0].localeCompare(b[0],'tr'));
-   rsub.textContent=matches.length?`${matches.length} eşleşen oyuncu`:'Arama sonucu';
-   if(!matches.length){
-    sbox.innerHTML=`<div class="empty-box">“<b>${esc(q)}</b>” ile eşleşen oyuncu bulunamadı.<br><button type="button" class="chip-btn sel" id="srch-new" style="margin-top:8px">➕ Yeni Oyuncu Oluştur</button></div>`;
-    const sn=$('#srch-new');if(sn)sn.onclick=()=>newPlayer(q)
-   }else{
-    const shown=matches.slice(0,SRCH_PREVIEW);
-    sbox.innerHTML=`<div class="pgrid all" id="srch-grid">${shown.map(([id,u])=>playerCard(id,u,dup,matches.length>6)).join('')}</div>${matches.length>SRCH_PREVIEW?`<button type="button" class="chip-btn" id="see-match" style="margin:6px 0">Tüm eşleşenleri gör (${matches.length})</button>`:''}`;
-    bind($('#srch-grid'));
-    const sm=$('#see-match');if(sm)sm.onclick=()=>{AVIEW.page=1;allPlayers()}}}
-  else{
-   grid.hidden=false;sbox.innerHTML='';
-   const recent=sortRecent(entries).slice(0,RECENT_MAX);
-   grid.classList.toggle('n4',recent.length===4);
-   rsub.textContent=entries.length>RECENT_MAX?`Son oynayan ${recent.length} öğrenci · Dokun ve başla`:'Kayıtlı öğrenciler · Dokun ve başla';
-   grid.innerHTML=recent.length?recent.map(([id,u])=>playerCard(id,u,dup,false)).join(''):`<div class="empty-box">${BULUT&&!B.durum?'Sınıf listesi geliyor…':'Henüz kayıtlı oyuncu yok.'}</div>`;
-   bind(grid)}};
- paint();
- const inp=$('#srch');
- inp.oninput=()=>{AVIEW.q=inp.value;paint()};
- $('#srch-clr').onclick=()=>{AVIEW.q='';inp.value='';inp.focus();paint()};
- $('#see-all').onclick=()=>{AVIEW.page=1;allPlayers()};
- $('#new-open').onclick=()=>newPlayer('');
-}
-function allPlayers(){
- yenile();AVIEW.screen='all';AVIEW.back='all';
- setWide(true);
- app.innerHTML=`<div class="top-bar"><button type="button" class="nav-btn" id="all-back">← Geri</button><h2>👥 Tüm Oyuncular</h2><button type="button" class="nav-btn" id="all-ref" aria-label="Listeyi yenile">🔄</button></div><section class="auth-card"><div class="srch-wrap" style="margin-top:0"><span class="srch-ico" aria-hidden="true">🔍</span><input id="asrch" class="srch-inp" type="search" enterkeyhint="search" spellcheck="false" placeholder="Takma ad ara..." autocomplete="off" value="${esc(AVIEW.q)}" aria-label="Tüm oyuncularda ara"><button type="button" class="srch-clr" id="asrch-clr" aria-label="Aramayı temizle"${AVIEW.q?'':' hidden'}>✕</button></div><div class="chips" id="sort-chips" role="group" aria-label="Sıralama"></div><p class="sub" id="all-meta" style="margin:6px 0 8px"></p><div class="pgrid all" id="all-grid"></div><div class="pager" id="all-pager"></div></section><button type="button" class="btn-sec" id="all-new">➕ Yeni Oyuncu Oluştur</button><p class="st-pill" id="stt">${st()}</p>`;
- const renderChips=()=>{
-  const sc=$('#sort-chips');if(!sc)return;
-  const sBtn=(val,lbl)=>`<button type="button" class="chip-btn${AVIEW.sort===val?' sel':''}" data-sort="${val}">${lbl}</button>`;
-  sc.innerHTML=sBtn('az','A → Z')+sBtn('za','Z → A')+sBtn('recent','🕒 Son Oynayan')};
- const paint=()=>{
-  const grid=$('#all-grid'),meta=$('#all-meta'),pager=$('#all-pager'),stt=$('#stt'),clrB=$('#asrch-clr');
-  if(!grid)return;
-  if(stt)stt.textContent=st();
-  if(clrB)clrB.hidden=!AVIEW.q.trim();
-  const dup=buildDupMap(),total=Object.keys(db.users).length;
-  const raw=filterPlayers(AVIEW.q);
-  const sorted=AVIEW.q.trim()&&AVIEW.sort==='az'
-   ?raw.sort((a,b)=>a[2]-b[2]||uName(a[0],a[1]).localeCompare(uName(b[0],b[1]),'tr')||a[0].localeCompare(b[0],'tr'))
-   :sortPlayers(raw.map(x=>[x[0],x[1]]),AVIEW.sort);
-  const n=sorted.length,pages=Math.max(1,Math.ceil(n/PAGE_SZ));
-  if(AVIEW.page>pages)AVIEW.page=pages;
-  if(AVIEW.page<1)AVIEW.page=1;
-  const start=(AVIEW.page-1)*PAGE_SZ,slice=sorted.slice(start,start+PAGE_SZ);
-  meta.textContent=n?`${n} oyuncu${total>n?` (toplam ${total})`:''}${pages>1?` · Gösterilen: ${start+1}–${start+slice.length}`:''}`:'Eşleşen oyuncu yok';
-  if(!n){
-   grid.className='';
-   grid.innerHTML=`<div class="empty-box">Aradığın özellikte oyuncu bulunamadı.<br><button type="button" class="chip-btn sel" id="all-reset" style="margin-top:8px">Aramayı Temizle</button></div>`;
-   const rs=$('#all-reset');if(rs)rs.onclick=()=>{AVIEW.q='';AVIEW.page=1;$('#asrch').value='';renderChips();paint()};
-   pager.innerHTML='';return}
-  grid.className='pgrid all';
-  grid.innerHTML=slice.map(([id,u])=>playerCard(id,u,dup,true)).join('');
-  pager.innerHTML=pages>1?`<button type="button" data-pg="1"${AVIEW.page<=1?' disabled':''} aria-label="İlk sayfa">«</button><button type="button" data-pg="${AVIEW.page-1}"${AVIEW.page<=1?' disabled':''}>‹ Önceki</button><span class="pg-info">${AVIEW.page} / ${pages}</span><button type="button" data-pg="${AVIEW.page+1}"${AVIEW.page>=pages?' disabled':''}>Sonraki ›</button><button type="button" data-pg="${pages}"${AVIEW.page>=pages?' disabled':''} aria-label="Son sayfa">»</button>`:''};
- renderChips();paint();
- $('#sort-chips').onclick=e=>{const b=e.target.closest('[data-sort]');if(!b)return;AVIEW.sort=b.dataset.sort;AVIEW.page=1;renderChips();paint()};
- $('#all-grid').onclick=e=>{const b=e.target.closest('[data-uid]');if(b)pwAsk(b.dataset.uid,'all')};
- $('#all-pager').onclick=e=>{const b=e.target.closest('[data-pg]');if(!b||b.disabled)return;AVIEW.page=+b.dataset.pg;paint();const m=$('#all-meta');if(m)m.scrollIntoView({behavior:'smooth',block:'nearest'})};
- const inp=$('#asrch');
- inp.oninput=()=>{AVIEW.q=inp.value;AVIEW.page=1;paint()};
- $('#asrch-clr').onclick=()=>{AVIEW.q='';inp.value='';AVIEW.page=1;inp.focus();paint()};
- $('#all-back').onclick=()=>login(false);
- $('#all-new').onclick=()=>newPlayer(AVIEW.q.trim());
- $('#all-ref').onclick=()=>{yenile();renderChips();paint();listeTazele(()=>{if(AVIEW.screen==='all'){renderChips();paint()}})}}
-function newPlayer(prefill=''){
- AVIEW.screen='new';if(BULUT)B.not='';
- setWide(false);
- let av=AV[0];
- const pf=String(prefill||'').slice(0,15);
- app.innerHTML=`<div class="top-bar"><button type="button" class="nav-btn" id="np-back">← Geri</button><h2>➕ Yeni Oyuncu</h2><span style="width:52px" aria-hidden="true"></span></div><section class="auth-card"><label class="fld-lbl" for="n">Takma ad yaz <span class="muted">(gerçek adını yazma)</span></label><input id="n" maxlength="15" style="width:100%" spellcheck="false" placeholder="Ör. Yıldız, Aslan..." autocomplete="off" value="${esc(pf)}"><p class="fld-lbl" style="margin-top:12px">Başlangıç avatarını seç <span class="muted">(6 ücretsiz · profilde 25 özel avatar daha!)</span></p><div class="av-grid">${AV.map((a,i)=>`<button type="button" class="av${i===0?' sel':''}" aria-label="${esc(AV_NAMES[a]||('Avatar '+(i+1)))}">${a}</button>`).join('')}</div><button type="button" class="big" id="go" style="margin-top:16px">🚀 Başla</button><div id="msg" class="msg-err" aria-live="polite"></div></section><p class="st-pill">🔑 Varsayılan şifren <b>123</b>’tür. Giriş yaptıktan sonra Profil ayarlarından değiştirebilirsin. (Gerçek şifrelerini kullanma!)</p>`;
- $('#np-back').onclick=()=>AVIEW.back==='all'?allPlayers():login(true);
- on('.av',(b,i)=>{av=AV[i];app.querySelectorAll('.av').forEach(x=>x.classList.toggle('sel',x==b))});
- const freeSug=base=>{
-  const keys=new Set(Object.keys(db.users).map(k=>trLow(k)));
-  for(let k=2;k<100;k++){const c=`${base} ${k}`.slice(0,15).trim();if(/^[\p{L}\d ]{3,15}$/u.test(c)&&!keys.has(trLow(c)))return c}
-  return''};
- const submit=()=>{
-  const n=$('#n').value.trim().replace(/\s+/g,' '),msg=$('#msg');
-  if(!/^[\p{L}\d ]{3,15}$/u.test(n)){msg.textContent='3–15 harf veya rakam yaz.';return}
-  const exKey=Object.keys(db.users).find(k=>trLow(k)===trLow(n));
-  if(exKey){
-   const sug=freeSug(n);
-   msg.innerHTML=`“<b>${esc(n)}</b>” adıyla kayıtlı bir oyuncu var.<div class="chips" style="margin-top:8px"><button type="button" class="chip-btn sel" id="use-ex">${esc(db.users[exKey].av||'🐱')} ${esc(exKey)} olarak gir</button>${sug?`<button type="button" class="chip-btn" id="use-sug">“${esc(sug)}” kullan</button>`:''}</div>`;
-   $('#use-ex').onclick=()=>pwAsk(exKey,'new');
-   const us=$('#use-sug');if(us)us.onclick=()=>{$('#n').value=sug;msg.innerHTML='';$('#n').focus()};
-   return}
-  const now=new Date().toISOString(),obj={av,createdAt:now,lastPlayed:now};
-  if(BULUT){const b=$('#go');if(b.disabled)return;b.disabled=true;msg.textContent='Kaydediliyor…';bulutYeni(n,obj).then(h=>{if($('#go')!==b)return;b.disabled=false;if(h)return msg.textContent=h;me=n;setWide(false);home()});return}
-  db.users[n]=hazirla(n,obj);me=n;setWide(false);save();home()};
- $('#go').onclick=submit;
- $('#n').onkeydown=e=>{if(e.key==='Enter')submit()};
- if(!pf)$('#n').focus()}
-function pwAsk(n,from){
- const u=db.users[n];if(!u)return login();
- AVIEW.screen='pw';if(BULUT)B.not='';
- if(from&&from!=='new')AVIEW.back=from;
- setWide(false);
- const nm=uName(n,u),dup=buildDupMap(),isDup=!!dup[n];
- app.innerHTML=`<section class="auth-card" style="margin-top:16px"><div class="pic">${esc(u.av||'🐱')}</div><h2 style="margin:4px 0">${esc(nm)}</h2><div class="pmeta" style="margin-bottom:12px">${isDup?`<span class="badge dup">${esc(n!==nm?n:'#'+dup[n].idx)}</span>`:''}<span class="badge pts">⭐ ${score(u)} puan</span></div><div style="display:flex;gap:8px;align-items:center"><input id="pw" type="password" placeholder="Şifre" style="flex:1;margin:0" autocomplete="current-password"><button type="button" id="eye" aria-label="Göster veya gizle" style="min-width:56px;padding:8px">👁️</button></div><p id="msg" class="msg-err" aria-live="polite"></p><button type="button" class="big" id="in">Giriş</button><p class="st-pill" style="margin-top:12px">Şifreni unuttuysan öğretmeninden hatırlatmasını veya <b>123</b>’e sıfırlamasını iste.</p><button type="button" class="btn-sec" id="back" style="min-height:50px;margin-top:10px">← Geri</button></section>`;
- $('#eye').onclick=()=>{const p=$('#pw');p.type=p.type=='password'?'text':'password'};
- $('#back').onclick=()=>AVIEW.back==='all'?allPlayers():login(true);
- const go=()=>{const v=$('#pw').value;
-  if(BULUT){const b=$('#in');if(b.disabled)return;b.disabled=true;$('#msg').textContent='Giriliyor…';bulutGiris(n,v).then(h=>{if($('#in')!==b)return;b.disabled=false;if(h)return $('#msg').textContent=h;me=n;db.users[n].lastPlayed=new Date().toISOString();setWide(false);save();home()});return}
-  yenile();if(db.users[n]&&sifreOz(n,v)===db.users[n].ph){me=n;db.users[n].lastPlayed=new Date().toISOString();setWide(false);save();home()}else if($('#msg'))$('#msg').textContent='Şifre yanlış. Tekrar dene.'};
- $('#in').onclick=go;$('#pw').onkeydown=e=>{if(e.key=='Enter')go()};$('#pw').focus()}
-const bar=()=>(AVIEW.screen='oyun')&&`<nav><button id="h">🏠</button><button id="p">${esc(U().av)} Profil</button><button id="s">🏆 Sıralama</button><button id="m">${db.mute?'🔇':'🔊'}</button></nav>`;
-function wire(){$('#h').onclick=()=>{clr();stopMotivationVoice();home()};$('#p').onclick=()=>{clr();stopMotivationVoice();profile()};$('#s').onclick=()=>{clr();stopMotivationVoice();board()};$('#m').onclick=e=>{db.mute=!db.mute;e.target.textContent=db.mute?'🔇':'🔊';if(db.mute)stopMotivationVoice();save()}}
+ yenile();AVIEW.screen='login';AVIEW.yol=null;if(!me)oturumSil();if(keepQ!==true)AVIEW.q='';setWide(true);
+ app.innerHTML=`${ust('')}${girisAdim(2)}${BULUT&&B.not?`<p class="card no" id="gn">${esc(B.not)}</p>`:''}<section class="auth-card"><div class="b-sat"><h1 class="baslik" id="lb-b">👇 Adına dokun</h1><button type="button" class="yeni-b" id="new-open">➕ İlk kez oynuyorum</button></div><div class="srch-wrap" id="srch-k" hidden><span class="srch-ico" aria-hidden="true">🔍</span><input id="srch" class="srch-inp" type="search" enterkeyhint="search" spellcheck="false" placeholder="Adını yaz" autocomplete="off" value="${esc(AVIEW.q)}" aria-label="Ad ara"><button type="button" class="srch-clr" id="srch-clr" aria-label="Aramayı temizle">✕</button></div><div id="isimler"></div></section><p class="st-pill" id="stt">${st()}</p><p class="st-pill surum">afi Bilgi Adası v${SURUM} · Bu bir eğitim projesidir, MEB’in resmî uygulaması değildir.</p>`;
+ ustBagla(null);let onceki=null;const inp=$('#srch');
+ const ciz=tazele=>{const kap=$('#isimler');if(!kap)return;
+  const E=Object.entries(db.users),N=E.length,q=AVIEW.q.trim(),dup=buildDupMap(),acik=!BULUT||!db.sinif||db.sinif.acik!==false,az=(a,b)=>uName(a[0],a[1]).localeCompare(uName(b[0],b[1]),'tr')||a[0].localeCompare(b[0],'tr'),izgara=L=>`<div class="pgrid isim">${L.map(x=>playerCard(x[0],x[1],dup,false)).join('')}</div>`;let h;
+  if($('#sd-ad'))$('#sd-ad').textContent=sinifAdi();$('#stt').textContent=st();$('#srch-k').hidden=N<=LISTE_ARA;$('#srch-clr').hidden=!q;$('#new-open').hidden=!acik;$('#lb-b').textContent=N?'👇 Adına dokun':'👋 Hoş geldin!';
+  if(!N)h=`<div class="empty-box">${BULUT&&!B.durum?'⏳ Sınıf listesi geliyor…':BULUT&&B.durum=='yok'?'📴 İnternet yok, sınıf listesi gelmedi.':acik?'Burada henüz kimse yok. İlk sen ol!<br><b>➕ İlk kez oynuyorum</b> düğmesine dokun.':'Bu sınıfta henüz kimse yok.'}</div>`;
+  else if(q){const M=filterPlayers(q).sort((a,b)=>a[2]-b[2]||az(a,b)).slice(0,LISTE_MAX);h=M.length?izgara(M):`<div class="empty-box">“<b>${esc(q)}</b>” diye biri yok. Başka türlü yazmış olabilir misin?</div>`}
+  else{const son=N>LISTE_ARA?sortRecent(BULUT?E.filter(x=>!x[1].taslak):E).slice(0,innerWidth<560?3:6):[];h=(son.length?`<p class="grup-b">🕒 ${BULUT?'Bu bilgisayarda son oynayanlar':'Son oynayanlar'}</p>${izgara(son)}<p class="grup-b">👥 Herkes (${N})</p>`:'')+izgara([...E].sort(az).slice(0,LISTE_MAX))+(N>LISTE_MAX?'<p class="sub">Adını göremiyorsan yukarıdaki kutuya yaz.</p>':'')}
+  if(!acik)h+='<p class="sub" style="margin:10px 0 0">🔒 Öğretmenin yeni kaydı kapattı. Adın listede yoksa öğretmenine söyle.</p>';
+  if(h!==onceki){onceki=h;kap.innerHTML=h;if(tazele)ekranDegisti('[data-uid]')}};
+ ciz();ekranDegisti();AVIEW.ciz=ciz;
+ $('#isimler').onclick=e=>{const b=e.target.closest('[data-uid]');if(b)pwAsk(b.dataset.uid)};$('#new-open').onclick=()=>newPlayer();
+ inp.oninput=()=>{AVIEW.q=inp.value;ciz()};$('#srch-clr').onclick=()=>{AVIEW.q=inp.value='';inp.focus();ciz()};
+ if(BULUT){if(bekleyen().length)planla(300);if(Date.now()-B.liste>5000){B.liste=Date.now();listeTazele(()=>{if(AVIEW.screen==='login'&&!me)AVIEW.ciz(true)})}}}
+
+/* ===== 3. ADIM: ŞİFRE =====
+   Rakam tuşları fareyle, dokunarak ya da klavyeden kullanılır; tablette ekran klavyesi açılmaz (inputmode="none"). */
+const tuslar=ok=>`<div class="pad" role="group" aria-label="Rakam tuşları">${[1,2,3,4,5,6,7,8,9].map(x=>`<button type="button" class="tus" data-r="${x}">${x}</button>`).join('')}<button type="button" class="tus sil" data-r="s" aria-label="Son yazdığını sil">⌫</button><button type="button" class="tus" data-r="0">0</button><button type="button" class="tus tamam" id="${ok}" aria-label="Tamam">✔</button></div>`;
+const tusBagla=(id,ok,git)=>{const i=$('#'+id);app.querySelectorAll('.pad .tus').forEach(b=>{b.onmousedown=e=>e.preventDefault();if(b.dataset.r)b.onclick=()=>{i.value=b.dataset.r==='s'?i.value.slice(0,-1):(i.value+b.dataset.r).slice(0,i.maxLength);if($('#msg'))$('#msg').textContent=''}});
+ $('#'+ok).onclick=git;i.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();git()}});if($('#eye')){$('#eye').onmousedown=e=>e.preventDefault();$('#eye').onclick=()=>i.classList.toggle('gizli')}i.focus()};
+/* Kutu bilerek type="password" değildir: tarayıcı ortak bilgisayarda öğrenci şifresini kaydetmeyi ya da doldurmayı önermesin. Noktalar stille çizilir. */
+const sifreKutu=(id,gizli,ad)=>`<div class="pad-ek"><input id="${id}" class="pad-in${gizli?' gizli':''}" inputmode="none" maxlength="${gizli?20:4}" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="${ad}">${gizli?'<button type="button" id="eye" aria-label="Göster ya da gizle">👁️</button>':''}</div>`;
+const sifreKart=(av,baslik,alt,kutu,ok,yardim='')=>`<section class="auth-card sifre-k"><div class="kim"><span class="pav" aria-hidden="true">${av}</span><div><h1 class="baslik">${baslik}</h1><p class="sub">${alt}</p></div></div>${kutu}<p id="msg" class="msg-err" aria-live="polite"></p>${tuslar(ok)}<div class="yar">${yardim}</div></section>`;
+/* Oyuncu içeride. sec: 'yeni' ise ilk şifresini, 'eski' ise 123 yerine yeni bir şifre seçer. */
+const iceri=(n,sec)=>{me=n;db.users[n].lastPlayed=new Date().toISOString();save();oturumYaz();sec?sifreYeni(sec):home()};
+function pwAsk(n,sorulsun){
+ const u=db.users[n];if(!u)return login();const nm=uName(n,u),yeni=!sorulsun&&!score(u)&&!seviyeS(u);
+ if(!BULUT&&u.ph===sifreOz(n,'123')&&(yeni||n==='Misafir'))return iceri(n,n==='Misafir'?'':'yeni');
+ AVIEW.screen='pw';if(BULUT)B.not='';setWide(false);
+ /* Hiç oynamamış öğrenci: şifresi 123 ise (öğretmen eklediyse) şifre sorulmaz, doğrudan kendi şifresini seçer */
+ if(BULUT&&yeni){app.innerHTML=`${ust('Geri')}${girisAdim(3,nm)}<section class="auth-card" id="bekle"><div class="pic" aria-hidden="true">${esc(u.av||'🐱')}</div><h1 class="baslik">${esc(nm)}</h1><p class="sub" aria-live="polite">⏳ Açılıyor…</p></section>`;ustBagla(()=>login(true));
+  const k=$('#bekle');bulutGiris(n,'123').then(h=>{if($('#bekle')===k)h?pwAsk(n,true):iceri(n,'yeni')});return ekranDegisti()}
+ app.innerHTML=`${ust('Geri')}${girisAdim(3,nm)}${sifreKart(esc(u.av||'🐱'),esc(nm),'Şifreni gir, sonra ✔ tuşuna bas.',sifreKutu('pw',true,'Şifren'),'in',`<button type="button" class="yazi-b" id="bil" aria-expanded="false">❓ Şifremi bilmiyorum</button><div class="empty-box" id="bil-k" hidden>Hiç şifre seçmediysen <b>1 2 3</b> yaz, sonra ✔ tuşuna bas.<br>Yine olmazsa öğretmenine söyle, şifreni <b>123</b> yapsın.<br><button type="button" class="chip-btn" id="harf" style="margin-top:8px">⌨️ Şifremde harf var</button></div>`)}`;
+ ustBagla(()=>login(true));const p=$('#pw'),m=$('#msg'),b=$('#in'),yardim=a=>{$('#bil-k').hidden=!a;$('#bil').setAttribute('aria-expanded',a)};
+ $('#bil').onclick=()=>{yardim($('#bil-k').hidden);$('#bil-k').scrollIntoView({block:'nearest'})};$('#harf').onclick=()=>{p.setAttribute('inputmode','text');p.blur();p.focus();m.textContent='Şimdi klavyeden yazabilirsin.'};
+ const olmadi=h=>{m.textContent=h;p.value='';p.focus();if(/^Şifre yanlış/.test(h))yardim(true)};
+ const go=()=>{const v=p.value;if(b.disabled)return;if(!v)return m.textContent='Önce şifreni gir.';
+  if(BULUT){b.disabled=true;m.textContent='Giriliyor…';bulutGiris(n,v).then(h=>{if($('#in')!==b)return;b.disabled=false;h?olmadi(h):iceri(n,v.trim()==='123'?'eski':'')});return}
+  yenile();sifreDogru(n,v)?iceri(n,v.trim()==='123'?'eski':''):olmadi('Şifre yanlış. Bir daha dene.')};
+ tusBagla('pw','in',go);ekranDegisti()}
+/* Yeni şifre: 4 rakam. 'yeni': öğretmenin eklediği öğrenci ilk şifresini seçiyor. 'eski': 123 ile girdi, değiştirmesi isteniyor.
+   Boşsa profilden gelindi, önce şimdiki şifre sorulur. */
+const PIN=/^\d{4}$/,pinEksik=v=>v?`4 rakam olmalı. ${4-v.length} rakam daha seç.`:'4 rakama dokun.';
+const pinSuz=()=>{const i=$('#np');i.oninput=()=>{const v=i.value.replace(/\D/g,'');if(v!==i.value)i.value=v}};
+function sifreYeni(ilk){const n=me,u=U(),av=esc(u.av),don=()=>ilk?home():profile();setWide(false);AVIEW.screen='sifre';
+ const sec=()=>{app.innerHTML=`${ust(ilk?'':'Geri',0)}${sifreKart(av,ilk=='yeni'?'🔑 Kendine şifre seç':'🔑 Yeni şifreni seç',ilk=='eski'?'Şifren şimdi <b>123</b>, bunu herkes biliyor. 4 rakama dokun, sonra ✔ tuşuna bas.':'4 rakama dokun, sonra ✔ tuşuna bas.',sifreKutu('np',false,'Yeni şifren'),'go',ilk?`<button type="button" class="yazi-b" id="sonra"${ilk=='yeni'?' hidden':''}>Şimdi değil, oyuna geç</button>`:'')}`;
+  ustBagla(don);if($('#sonra'))$('#sonra').onclick=home;const m=$('#msg'),b=$('#go');pinSuz();
+  tusBagla('np','go',async()=>{const y=$('#np').value;if(b.disabled)return;if(!PIN.test(y))return m.textContent=pinEksik(y);b.disabled=true;let h='';if(BULUT){m.textContent='Kaydediliyor…';h=await bulutSifre(n,y)}else{u.ph=sifreOz(n,y);if(!save())h=st()}
+   if(me!==n||$('#go')!==b)return;b.disabled=false;if(h){if($('#sonra'))$('#sonra').hidden=false;return m.textContent=h}oturumYaz();hazir(y,ilk=='yeni'?`Hoş geldin, ${esc(uName(n,u))}!`:'✅ Şifren değişti!',don)});ekranDegisti()};
+ if(ilk)return sec();
+ app.innerHTML=`${ust('Geri',0)}${sifreKart(av,'🔑 Şimdiki şifren','Önce şimdiki şifreni gir, sonra ✔ tuşuna bas.',sifreKutu('pw',true,'Şimdiki şifren'),'in')}`;ustBagla(don);
+ tusBagla('pw','in',()=>{const v=$('#pw').value;if(sifreDogru(n,v))return sec();$('#msg').textContent=v?'Şifre yanlış. Bir daha dene.':'Önce şimdiki şifreni gir.';$('#pw').value='';$('#pw').focus()});ekranDegisti()}
+const siteAdi=()=>(location.host+location.pathname).replace(/index\.html$/,'').replace(/\/$/,'');
+/* Öğrencinin defterine yazacağı bilgiler */
+function hazir(pin,baslik,git){const u=U();AVIEW.screen='hazir';setWide(false);
+ app.innerHTML=`${ust('',0)}<section class="auth-card hazir"><div class="pic" aria-hidden="true">🎉</div><h1 class="baslik">${baslik}</h1><p class="sub">Bunları defterine yaz. Bir dahaki girişte lazım olacak.</p><dl class="kimlik">${BULUT?`<div><dt>🏫 Sınıf kodun</dt><dd>${kodYaz(SINIF)}</dd></div>`:''}<div><dt>🙂 Takma adın</dt><dd>${esc(u.av)} ${esc(uName(me,u))}</dd></div><div><dt>🔑 Şifren</dt><dd class="pin" id="pin">${pin.split('').join(' ')}</dd></div></dl>${BULUT?`<p class="sub" style="margin:0">🏡 Evde de oynayabilirsin: <b>${esc(siteAdi())}</b></p>`:''}<button type="button" class="big" id="basla">🚀 Oyuna başla</button></section>`;
+ $('#basla').onclick=git;geriKur(git);ekranDegisti();$('#basla').focus()}
+
+/* ===== İLK KEZ OYNAYAN: takma ad ve resim → şifre → hazır ===== */
+const SIFAT=['Hızlı','Cesur','Mutlu','Neşeli','Minik','Parlak','Süper','Akıllı','Sevimli','Uçan','Güçlü','Meraklı','Şanslı','Tatlı','Gülen','Renkli'];
+const adVar=n=>Object.keys(db.users).find(k=>trLow(k)===trLow(n));
+/* Resme uygun, sınıfta kullanılmayan bir takma ad: 🦊 Hızlı Tilki */
+const adBul=av=>{for(const s of mix(SIFAT)){const a=`${s} ${AV_NAMES[av]}`;if(!adVar(a))return a}for(let i=2;;i++){const a=`${AV_NAMES[av]} ${i}`;if(!adVar(a))return a}};
+let YENI={ad:'',av:AV[0]};
+function newPlayer(){YENI={ad:'',av:mix(AV)[0]};yeniAd()}
+function yeniAd(not=''){AVIEW.screen='new';if(BULUT)B.not='';setWide(false);
+ app.innerHTML=`${ust('Geri')}${girisAdim(2)}<section class="auth-card"><h1 class="baslik">🙂 Kendine takma ad seç</h1><p class="sub">Gerçek adını yazma. Eğlenceli bir ad bul!</p><div class="ad-sat"><input id="n" maxlength="15" spellcheck="false" placeholder="Takma adın" autocomplete="off" aria-label="Takma adın" value="${esc(YENI.ad)}"><button type="button" id="zar">🎲 Bana bul</button></div><p class="fld-lbl">Resmini seç</p><div class="av-grid">${AV.map(a=>`<button type="button" class="av${a===YENI.av?' sel':''}" aria-pressed="${a===YENI.av}" aria-label="${AV_NAMES[a]}">${a}</button>`).join('')}</div><div id="msg" class="msg-err" aria-live="polite">${esc(not)}</div><button type="button" class="big" id="ileri">Devam →</button></section>`;
+ ustBagla(()=>login(true));const g=$('#n'),m=$('#msg'),sec=a=>{YENI.av=a;app.querySelectorAll('.av').forEach((x,i)=>{x.classList.toggle('sel',AV[i]===a);x.setAttribute('aria-pressed',AV[i]===a)})};
+ on('.av',(b,i)=>sec(AV[i]));$('#zar').onclick=()=>{sec(mix(AV.filter(a=>a!==YENI.av))[0]);g.value=YENI.ad=adBul(YENI.av);m.textContent=''};
+ const git=()=>{const n=g.value.trim().replace(/\s+/g,' ');YENI.ad=n;if(!/^[\p{L}\d ]{3,15}$/u.test(n)){m.textContent=n?'Takma ad 3–15 harf ya da rakam olsun.':'Bir takma ad yaz ya da 🎲 düğmesine dokun.';return g.focus()}
+  const v=adVar(n);if(v){m.innerHTML=`Burada zaten bir <b>${esc(v)}</b> var. Sen misin?<div class="chips"><button type="button" class="chip-btn sel" id="use-ex">${esc(db.users[v].av||'🐱')} Evet, benim</button><button type="button" class="chip-btn" id="use-sug">Hayır, başka ad bul</button></div>`;$('#use-ex').onclick=()=>pwAsk(v);$('#use-sug').onclick=()=>{g.value=YENI.ad=adBul(YENI.av);m.textContent='';g.focus()};return}
+  yeniSifre()};
+ $('#ileri').onclick=git;g.onkeydown=e=>{if(e.key==='Enter')git()};ekranDegisti();if(!matchMedia('(pointer:coarse)').matches)g.focus()}
+function yeniSifre(){AVIEW.screen='new';const n=YENI.ad;
+ app.innerHTML=`${ust('Geri')}${girisAdim(3,n)}${sifreKart(YENI.av,'🔑 Kendine şifre seç','4 rakama dokun, sonra ✔ tuşuna bas.',sifreKutu('np',false,'Yeni şifren'),'go')}`;ustBagla(()=>yeniAd());const m=$('#msg'),b=$('#go');pinSuz();
+ tusBagla('np','go',async()=>{const sf=$('#np').value;if(b.disabled)return;if(!PIN.test(sf))return m.textContent=pinEksik(sf);
+  const t=new Date().toISOString(),o={av:YENI.av,createdAt:t,lastPlayed:t},don=()=>home();
+  if(BULUT){b.disabled=true;m.textContent='Kaydediliyor…';const h=await bulutYeni(n,o,sf);if($('#go')!==b)return;b.disabled=false;if(/ad az önce/.test(h))return yeniAd(h);if(h)return m.textContent=h}
+  else{if(adVar(n))return yeniAd('Bu ad alınmış. Başka bir ad seç.');db.users[n]=hazirla(n,{...o,ph:sifreOz(n,sf)});me=n;save()}
+  me=n;oturumYaz();hazir(sf,`Hoş geldin, ${esc(n)}!`,don)});ekranDegisti()}
+
+/* ===== OYUN İÇİ MENÜ ===== */
+const bar=(s='h')=>(AVIEW.screen='oyun')&&`<nav class="menu" aria-label="Menü">${[['h','🏠','Dersler'],['p',esc(U().av),'Profilim'],['s','🏆','Sıralama'],['m',db.mute?'🔇':'🔊','Ses'],['cx','🚪','Çıkış']].map(([i,k,a])=>`<button type="button" id="${i}"${i===s?' class="sec" aria-current="page"':''}><span aria-hidden="true">${k}</span><small>${a}</small></button>`).join('')}</nav>`;
+function wire(){const git=f=>()=>{clr();stopMotivationVoice();f()};$('#h').onclick=git(home);$('#p').onclick=git(()=>profile());$('#s').onclick=git(board);$('#cx').onclick=cikisSor;
+ $('#m').onclick=()=>{db.mute=!db.mute;$('#m span').textContent=db.mute?'🔇':'🔊';if(db.mute)stopMotivationVoice();save()}}
+function cikisSor(){return sor('🚪','Çıkmak istiyor musun?','İlerlemen saklandı. Şifrenle yeniden girebilirsin.','Evet, çık','Oyunda kal',false).then(e=>{if(e){clr();sesSus();me=null;login(false)}})}
+/* En son çalışılan konunun sıradaki seviyesi; konu bittiyse aynı dersin sonraki konusu. "Devam et" ve seviye sonu düğmeleri kullanır. */
+const kaldigi=u=>{const[k,t]=Array.isArray(u.son)?u.son:[];if(!Object.prototype.hasOwnProperty.call(D,k)||!D[k].T[t])return null;const L=[...temaSira(k).ana,...temaSira(k).ek].filter(i=>tOpen(k,i)),i0=Math.max(0,L.indexOf(t));
+ for(const i of[...L.slice(i0),...L.slice(0,i0)])for(let l=0;l<10;l++)if(!u.done[`${k}-t${i}-l${l}`])return{k,t:i,l};return null};
 function home(){
- setWide(false);
- app.innerHTML=bar()+`<h2>Merhaba ${esc(uName(me,U()))}!</h2><p>⭐ ${score(U())} puan · 💎 ${U().gem} elmas</p><div class="grid">${Object.entries(D).map(([k,d])=>`<button class="mod${k=='zeka'?' zk':''}"><div class="pic">${d.ik}</div>${d.ad}${k=='zeka'?'<br><small>BİLSEM tarzı akıl ve mantık oyunları</small>':''}</button>`).join('')}</div>`;
- AVIEW.screen='home';ekranDegisti();
- wire();on('.mod',(b,i)=>path(Object.keys(D)[i]))}
+ setWide(false);const u=U(),y=kaldigi(u);
+ app.innerHTML=bar('h')+`<h2 style="margin-bottom:0">Merhaba ${esc(uName(me,u))}!</h2><p style="margin:4px 0 10px">⭐ ${score(u)} puan · 💎 ${u.gem} elmas</p>${y?`<button type="button" class="big devam" id="dv">▶️ Devam et<small>${D[y.k].ikS||D[y.k].ik} ${D[y.k].ad} · ${D[y.k].T[y.t].n} · ${y.l+1}. seviye</small></button>`:''}<div class="grid">${Object.entries(D).map(([k,d])=>`<button class="mod${k=='zeka'?' zk':''}"><div class="pic">${d.ik}</div>${d.ad}${k=='zeka'?'<br><small>BİLSEM tarzı akıl ve mantık oyunları</small>':''}</button>`).join('')}</div>`;
+ AVIEW.screen='home';AVIEW.yol=null;ekranDegisti();geriKur(cikisSor);
+ wire();on('.mod',(b,i)=>path(Object.keys(D)[i]));if(y)$('#dv').onclick=()=>start(y.k,y.t,y.l)}
 /* Matematikte konular MEB ders kitabının sırasıyla gösterilir. İç numaralar (mat-t0, mat-t1…) hiç değişmez;
    böylece eski sürümde kazanılan seviyeler yerinde kalır. */
 const SIRA={mat:{ana:[3,0,2,1,4,6],ek:[5,7,8]}},temaSira=k=>SIRA[k]||{ana:D[k].T.map((_,i)=>i),ek:[]};
@@ -2564,11 +2615,11 @@ const CD={mat:CARD,tr:CARDTR,hb:CARDHB,en:CARDEN,zeka:CARDZ};
 function path(k,t){
  const d=D[k],u=U(),sr=temaSira(k),acik=[...sr.ana,...sr.ek].filter(i=>tOpen(k,i));
  if(t===undefined)t=acik.find(i=>lvDone(u,k,i)<10)??acik[acik.length-1]??0;
- const dug=(i,no)=>`<button class="mt ${i==t?'sel':''}" data-t="${i}" ${tOpen(k,i)?'':'disabled'}>${lvDone(u,k,i)==10?'✅ ':isOpen(k,d.T[i])?'':'🚧 '}${no?no+'. ':''}${d.T[i].n}</button>`,kod=(MEB_KOD[k]||[])[t];
- const fcP=k=='en'&&window.FC?window.FC.progress(u):null;
- app.innerHTML=bar()+`<h2>${d.ikS||d.ik} ${d.ad}</h2>${fcP?`<button class="big" id="fc-open" style="margin:6px 0 12px;background:linear-gradient(135deg,#0a7d8c,#2bb5c0)">🃏 Kelime Kartları</button>`:''}<nav>${sr.ana.map((i,n)=>dug(i,k=='zeka'?0:n+1)).join('')}</nav>${sr.ek.length?`<p class="ek-b">➕ Ek çalışmalar</p><nav>${sr.ek.map(i=>dug(i,0)).join('')}</nav>`:''}${kod?`<p class="sub meb">📗 İlgili MEB öğrenme çıktıları: ${kod}</p>`:''}${CD[k]?`<button id="kc">${k=='zeka'?'📘 Nasıl Çözülür?':'📘 Konu Kartı'}</button><div class="card" id="kcard" hidden>${CD[k][t]}</div>`:''}<div class="g5">${[...Array(10)].map((_,l)=>{const lock=l&&!u.done[`${k}-t${t}-l${l-1}`];return`<button class="lv" ${lock?'disabled':''}>${u.done[`${k}-t${t}-l${l}`]?'✅':lock?'🔒':l+1}</button>`}).join('')}</div><p style="font-size:17px">💎 Her seviyede ilk denemede doğru yaptığın soru sayısı kadar elmas kazanırsın. Seviyeyi geçmek için 10 sorudan en az 7'sini ilk denemede doğru yapmalısın.</p>`;
- AVIEW.screen='yol';AVIEW.yol=[k,t];ekranDegisti();
- wire();on('.mt',b=>path(k,+b.dataset.t));on('.lv',(b,l)=>start(k,t,l));if($('#kc'))$('#kc').onclick=()=>{$('#kcard').hidden=!$('#kcard').hidden};if($('#fc-open'))$('#fc-open').onclick=()=>window.FC.open()}
+ const dug=(i,no)=>{const n=lvDone(u,k,i);return`<button type="button" class="mt ${i==t?'sel':''}" data-t="${i}"${i==t?' aria-current="true"':''} ${tOpen(k,i)?'':'disabled'}><span>${no?no+'. ':''}${d.T[i].n}</span><small>${n==10?'✅ Bitti':isOpen(k,d.T[i])?n+'/10':'🚧'}</small></button>`},kod=(MEB_KOD[k]||[])[t];
+ const fc=k=='en'&&window.FC;
+ app.innerHTML=bar()+`<h2 style="margin:0 0 2px">${d.ikS||d.ik} ${d.ad}</h2><h3 class="no-b"><i>1</i>Konunu seç</h3><nav class="konu" aria-label="Konular">${sr.ana.map((i,n)=>dug(i,k=='zeka'?0:n+1)).join('')}</nav>${sr.ek.length?`<p class="ek-b">➕ Ek çalışmalar</p><nav class="konu" aria-label="Ek çalışmalar">${sr.ek.map(i=>dug(i,0)).join('')}</nav>`:''}<h3 class="no-b"><i>2</i>Seviyeni seç</h3><div class="g5" style="margin:0 0 12px">${[...Array(10)].map((_,l)=>{const lock=l&&!u.done[`${k}-t${t}-l${l-1}`];return`<button type="button" class="lv" aria-label="${l+1}. seviye${lock?', kilitli':''}" ${lock?'disabled':''}>${u.done[`${k}-t${t}-l${l}`]?'✅':lock?'🔒':l+1}</button>`}).join('')}</div><nav>${CD[k]?`<button type="button" id="kc" aria-expanded="false">${k=='zeka'?'📘 Nasıl Çözülür?':'📘 Konu Kartı'}</button>`:''}${fc?'<button type="button" id="fc-open">🃏 Kelime Kartları</button>':''}</nav>${CD[k]?`<div class="card" id="kcard" hidden>${CD[k][t]}${kod?`<p class="sub meb">📗 Öğretmene not: MEB öğrenme çıktıları ${kod}</p>`:''}</div>`:''}<p class="sub" style="margin-top:12px">10 sorudan 7’sini ilk denemede bilirsen seviyeyi geçersin. İlk denemede her doğru 1 💎.</p>`;
+ AVIEW.screen='yol';AVIEW.yol=[k,t];ekranDegisti();geriKur(home);
+ wire();on('.mt',b=>path(k,+b.dataset.t));on('.lv',(b,l)=>start(k,t,l));if($('#kc'))$('#kc').onclick=()=>{const c=$('#kcard');c.hidden=!c.hidden;$('#kc').setAttribute('aria-expanded',!c.hidden);if(!c.hidden)c.scrollIntoView({block:'nearest'})};if(fc)$('#fc-open').onclick=()=>window.FC.open()}
 const stemOf=x=>{if(x[5])return x[5];const s=x[1];if(x[0]=='o')return'siralama';if(x[0]=='m')return'eslestir';if(x[0]=='t')return'dogru-yanlis';if(/ne demek\?|demektir/.test(s))return'ne-demek';if(/doğru yazılmıştır/.test(s))return'imla';if(/^Hangisi/.test(s))return'hangisi';if(/ne yapar|ne yaparız|ne yapmalı/.test(s))return'davranis';if(/kaç hecelidir/.test(s))return'hece';if(/zıt|eş anlam/.test(s))return'anlam';if(/gideriz|nerede/.test(s))return'yer';return'genel-'+x[0]};
 function arrange(items,typeOf,stemOf2,prevT,prevS){
  let best=null,nodes=0;
@@ -2600,7 +2651,7 @@ function mathSet(t,l,need,carry){
  ch.forEach((x,i)=>{let q=x.f(l+(carry.length+i)/TQ,l);for(let n=0;n<6&&[...out,...carry].some(y=>qk(y)==qk(q));n++)q=x.f(l+(carry.length+i)/TQ,l);q[4]=q[4]||x.h;q[5]=x.s;out.push(q)});
  return out}
 function start(k,t,l){
- const tk=`${k}-t${t}`,u=U(),ss=new Set(),carry=(u.wrongQueue[tk]||[]).filter(w=>w.sourceLevel==l-1).map(w=>w.qData).filter(x=>{const m=x[5]||qk(x);return ss.has(m)?false:(ss.add(m),true)}),need=TQ-carry.length;let q;
+ const tk=`${k}-t${t}`,u=U();u.son=AVIEW.yol=[k,t];const ss=new Set(),carry=(u.wrongQueue[tk]||[]).filter(w=>w.sourceLevel==l-1).map(w=>w.qData).filter(x=>{const m=x[5]||qk(x);return ss.has(m)?false:(ss.add(m),true)}),need=TQ-carry.length;let q;
  if(k=='mat')q=mathSet(t,l,need,carry);
  else if(k=='zeka')q=zekaSet(t,l,need,carry);
  else if(k=='tr'||k=='hb'||k=='en')q=genSet(k,t,l,need,carry,u);
@@ -2654,7 +2705,7 @@ function fillUI(z,cfg){const N=cfg.rows*cfg.cols,vals=cfg.cells.slice();let sel=
 function ask(){try{soruCiz()}catch(e){console.error('Soru atlandı:',e);const i=S.i;S.q.splice(i,1);if(S.q.length)ask();else path(S.k,S.t)}}
 function soruCiz(){
  if(S.i>=S.q.length)return finish();
- clr();AVIEW.screen='soru';
+ clr();AVIEW.screen='soru';geriKur(()=>$('#x').click());
  const it=S.q[S.i],[t,text,pic,a]=it.x,en=S.k=='en',isViz=t=='subviz'||t=='addviz';
  app.innerHTML=`<nav><button id="x">✖ Çık</button><button id="r">🔊 Dinle</button></nav><progress value="${Math.min(S.i,TQ)}" max="${TQ}" style="width:100%"></progress>${it.again||it.carry?'<p>🔁 Tekrar Sorusu</p>':''}${isViz?'':`<div class="card">${pic?`<div class="${t=='d'?'pas':'pic'}" id="mp">${pic}</div>`:''}<p id="mt">${text}</p></div>`}<div id="z"></div><div id="f" aria-live="polite"></div>`;
  $('#x').onclick=()=>{clr();stopMotivationVoice();if(istYaz())save(true);path(S.k,S.t)};$('#r').onclick=()=>it.x[6]?say(it.x[6],S.k=='en'):say(t=='d'?`${String(pic).replace(/<[^>]*>/g,' ')} ${text}`:text,en&&!/[çğışöüÇĞİÖŞÜ]|demek|dersin|cevap|hangisi|Eşleştir|sırala/i.test(text));
@@ -2737,9 +2788,9 @@ function finish(){
  u.seen=[...u.seen.filter(x=>!S.keys.includes(x)),...S.keys].slice(-SEEN_N);
  u.lastPlayed=new Date().toISOString();istYaz();
  save(true);
- sonra(()=>{if(!$('#ok'))return;if(pass)party();speakFinish(pass)});AVIEW.screen='bitis';
- app.innerHTML=`<div class="pic">${pass?'🏆':'🌱'}</div><h2>${pass?'Seviyeyi geçtin!':'Biraz daha çalışalım!'}</h2><p>İlk denemede ${String(S.right).replace('.',',')}/${nS} doğru</p><p>+${gain} 💎 (ilk denemedeki doğru sayısı kadar elmas)</p>${pass?'':'<p>Geçmek için en az ${esik} doğru gerekir.</p>'}${pass&&lvDone(u,S.k,S.t)==10?'<p>🎉 Bu temayı bitirdin! İstediğin başka bir temayı seçebilirsin.</p>':''}${yazOk?'':`<p class="card no">${st()}</p>`}<button class="big" id="ok">Devam</button>${BULUT?'<p class="st-pill" id="bk">☁️ Kaydediliyor…</p>':''}`;
- $('#ok').onclick=()=>{sesSus();path(S.k,S.t)};ekranDegisti()}
+ sonra(()=>{if(!$('#ok'))return;if(pass)party();speakFinish(pass)});AVIEW.screen='bitis';const sn=pass?kaldigi(u):{k:S.k,t:S.t,l:S.l};
+ app.innerHTML=`<div class="pic">${pass?'🏆':'🌱'}</div><h2>${pass?'Seviyeyi geçtin!':'Biraz daha çalışalım!'}</h2><p>İlk denemede ${String(S.right).replace('.',',')}/${nS} doğru</p><p>+${gain} 💎 (ilk denemedeki doğru sayısı kadar elmas)</p>${pass?'':'<p>Geçmek için en az ${esik} doğru gerekir.</p>'}${pass&&lvDone(u,S.k,S.t)==10?'<p>🎉 Bu konuyu bitirdin!</p>':''}${yazOk?'':`<p class="card no">${st()}</p>`}${sn?`<button type="button" class="big devam" id="sn">${!pass?'🔁 Bir daha dene':sn.t===S.t?`▶️ Sonraki seviye: ${sn.l+1}`:`▶️ Sonraki konu: ${D[sn.k].T[sn.t].n}`}</button>`:''}<button type="button" class="btn-sec" id="ok">📋 Seviyelere dön</button>${BULUT?'<p class="st-pill" id="bk">☁️ Kaydediliyor…</p>':''}`;
+ const don=()=>{sesSus();path(S.k,S.t)};$('#ok').onclick=don;if(sn)$('#sn').onclick=()=>{sesSus();start(sn.k,sn.t,sn.l)};geriKur(don);ekranDegisti()}
 /* Tekrar bekleyen soruların toplamı 60 KB'ı aşarsa en eskiler bırakılır: kayıt küçük kalır, giriş ve kayıt hızlı olur */
 function kuyrukKis(u){const L=[];for(const k in u.wrongQueue)u.wrongQueue[k].forEach((w,i)=>L.push({k,w,z:w.z||0,i}));L.sort((a,b)=>b.z-a.z||b.i-a.i);let t=0;const kal=new Set();for(const x of L){t+=JSON.stringify(x.w).length;if(t>60000)break;kal.add(x.w)}
  if(kal.size<L.length)for(const k in u.wrongQueue){u.wrongQueue[k]=u.wrongQueue[k].filter(w=>kal.has(w));if(!u.wrongQueue[k].length)delete u.wrongQueue[k]}}
@@ -2782,7 +2833,8 @@ function raporVeri(u){const I=u.ist||{},r={ders:{}};
 const raporTarih=()=>new Date().toLocaleDateString('tr-TR',{day:'numeric',month:'long',year:'numeric'});
 const temaSirasi=k=>[...temaSira(k).ana,...temaSira(k).ek];
 const turSatir=x=>`<li>${D[x.k].ikS||D[x.k].ik} <b>${turAdi(x.k,x.s)}</b> <span class="muted">(${D[x.k].ad}${x.t<0?'':', '+D[x.k].T[x.t].n})</span>: ${x.n} sorudan ${x.d} doğru ${oranYaz(oran(x.d,x.n))}</li>`;
-const raporUst=(b,alt)=>`<div class="top-bar no-print"><button type="button" class="nav-btn" id="rg">← Geri</button><button type="button" class="nav-btn" id="ry">🖨️ Yazdır</button></div><h2 style="margin:6px 0 2px">${b}</h2><p class="sub">${alt}</p>`;
+/* ustu verilirse rapor, öğretmen panelinin sekmesi olarak çizilir */
+const raporUst=(b,alt,ustu)=>ustu?`${ustu.bas}<h2 class="only-print">${b}</h2><p class="sub">${alt}</p><div class="t-row orta no-print"><button type="button" id="ry">🖨️ Yazdır</button><button type="button" id="rc">⬇️ Tabloyu indir (Excel)</button></div>`:`<div class="top-bar no-print"><button type="button" class="nav-btn" id="rg">← Geri</button><button type="button" class="nav-btn" id="ry">🖨️ Yazdır</button></div><h2 style="margin:6px 0 2px">${b}</h2><p class="sub">${alt}</p>`;
 function raporEkrani(id,u,geri,sinif=''){setWide(true);AVIEW.screen='rapor';const r=raporVeri(u),p=window.FC?FC.progress(u):null,var_=Object.values(r.ders).some(x=>x.n);
  app.innerHTML=raporUst(`📊 ${esc(u.av)} ${esc(uName(id,u))}`,`${sinif?esc(sinif)+' · ':''}${raporTarih()} · afi Bilgi Adası v${SURUM}`)+
  `<div class="card" style="text-align:left;font-size:17px">⭐ ${score(u)} puan · 💎 ${u.gem} elmas · ✅ ${Object.keys(u.done).length}/${TOT} seviye · 🔁 ${wqn(u)} tekrar bekleyen soru${u.lastPlayed?` · Son oyun: ${esc(fmtDate(u.lastPlayed))}`:''}</div>
@@ -2792,15 +2844,14 @@ function raporEkrani(id,u,geri,sinif=''){setWide(true);AVIEW.screen='rapor';cons
  <div class="card rapor"><h3>🔎 Desteklenmesi gereken soru türleri</h3>${r.zor.length?`<ul class="rl">${r.zor.slice(0,12).map(turSatir).join('')}</ul>`:'<p class="sub">Yeterince çözülmüş ve başarısı %70’in altında kalan tür yok.</p>'}</div>
  <div class="card rapor"><h3>🌟 Güçlü olduğu soru türleri</h3>${r.iyi.length?`<ul class="rl">${r.iyi.slice(0,8).map(turSatir).join('')}</ul>`:'<p class="sub">Henüz yeterli soru yok.</p>'}</div>
  <p class="sub">Yalnız ilk denemeler sayılır. Tekrar soruları yüzdeye katılmaz.</p>`;
- $('#rg').onclick=geri;$('#ry').onclick=()=>print();ekranDegisti();scrollTo(0,0)}
-function sinifRaporu(users,ad,geri){setWide(true);AVIEW.screen='rapor';const L=Object.entries(users).sort((a,b)=>uName(...a).localeCompare(uName(...b),'tr')),K=Object.keys(D),V_=L.map(([n,u])=>[n,u,raporVeri(u)]),
+ $('#rg').onclick=geri;$('#ry').onclick=()=>print();geriKur(geri);ekranDegisti();scrollTo(0,0)}
+function sinifRaporu(users,ad,geri,ustu){setWide(true);AVIEW.screen='rapor';const L=Object.entries(users).sort((a,b)=>uName(...a).localeCompare(uName(...b),'tr')),K=Object.keys(D),V_=L.map(([n,u])=>[n,u,raporVeri(u)]),
   zor=turTopla(L.map(x=>x[1].ist)).filter(x=>x.n>=8&&x.o<.75).sort((a,b)=>a.o-b.o||b.n-a.n).slice(0,15);
- app.innerHTML=raporUst(`📊 ${esc(ad)}`,`${L.length} öğrenci · ${raporTarih()} · afi Bilgi Adası v${SURUM}`)+
+ app.innerHTML=raporUst(`📊 ${esc(ad)}`,`${L.length} öğrenci · ${raporTarih()} · afi Bilgi Adası v${SURUM}`,ustu)+
  `<div class="card rapor"><h3>Öğrenciler</h3>${L.length?`<div style="overflow-x:auto"><table class="tb rt"><tr><th>Ad</th>${K.map(k=>`<th title="${D[k].ad}">${D[k].ikS||D[k].ik}<br><small>${D[k].ad.split(' ')[0].replace(',','')}</small></th>`).join('')}<th>Son oyun</th></tr>${V_.map(([n,u,r],i)=>`<tr><td><button type="button" class="chip-btn no-print" data-ri="${i}">${esc(uName(n,u))}</button><span class="only-print">${esc(uName(n,u))}</span></td>${K.map(k=>{const x=r.ders[k];return`<td>${x.T.reduce((a,y)=>a+y.sv,0)}<br>${oranYaz(oran(x.d,x.n))}</td>`}).join('')}<td>${esc(fmtDate(u.lastPlayed))||'–'}</td></tr>`).join('')}</table></div><p class="sub" style="margin-top:8px">Üstte geçilen seviye sayısı, altta ilk denemedeki başarı yüzdesi yazar. Ayrıntı için ada dokun.</p>`:'<p class="sub">Bu listede henüz öğrenci yok.</p>'}</div>
- <div class="card rapor"><h3>🔎 Sınıfça zorlanılan soru türleri</h3>${zor.length?`<ul class="rl">${zor.map(x=>turSatir(x).replace('</li>',x.kisi?` <span class="muted">· ${x.kisi} öğrenci zorlanıyor</span></li>`:'</li>')).join('')}</ul>${zor.length==15?'<p class="sub" style="margin-top:8px">Başarısı en düşük 15 tür gösteriliyor.</p>':''}`:'<p class="sub">Henüz yeterli soru yok ya da başarı yüksek. Bir tür burada görünmek için sınıfça en az 8 kez çözülmüş olmalı.</p>'}</div>
- <div class="t-row no-print" style="justify-content:center"><button type="button" id="rc">⬇️ Tabloyu indir (Excel)</button></div>`;
- $('#rg').onclick=geri;$('#ry').onclick=()=>print();
- app.querySelectorAll('[data-ri]').forEach(b=>b.onclick=()=>{const[n,u]=V_[+b.dataset.ri];raporEkrani(n,u,()=>sinifRaporu(users,ad,geri),ad)});
+ <div class="card rapor"><h3>🔎 Sınıfça zorlanılan soru türleri</h3>${zor.length?`<ul class="rl">${zor.map(x=>turSatir(x).replace('</li>',x.kisi?` <span class="muted">· ${x.kisi} öğrenci zorlanıyor</span></li>`:'</li>')).join('')}</ul>${zor.length==15?'<p class="sub" style="margin-top:8px">Başarısı en düşük 15 tür gösteriliyor.</p>':''}`:'<p class="sub">Henüz yeterli soru yok ya da başarı yüksek. Bir tür burada görünmek için sınıfça en az 8 kez çözülmüş olmalı.</p>'}</div>`;
+ ustu.bagla();$('#ry').onclick=()=>print();
+ app.querySelectorAll('[data-ri]').forEach(b=>b.onclick=()=>{const[n,u]=V_[+b.dataset.ri];raporEkrani(n,u,geri,ad)});
  $('#rc').onclick=()=>{const s=[['Ad','Puan','Elmas','Geçilen seviye',...K.flatMap(k=>[D[k].ad+' seviye',D[k].ad+' başarı %']),'Tekrar bekleyen','Son oyun'],...V_.map(([n,u,r])=>[uName(n,u),score(u),u.gem,Object.keys(u.done).length,...K.flatMap(k=>{const x=r.ders[k];return[x.T.reduce((a,y)=>a+y.sv,0),oran(x.d,x.n)??'']}),wqn(u),fmtDate(u.lastPlayed)])],
   b=new Blob(['\ufeff'+s.map(x=>x.map(y=>`"${String(y).replace(/"/g,'""')}"`).join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=`afi_bilgi_adasi_rapor_${trFold(ad).replace(/[^a-z0-9]+/g,'_').replace(/^_|_$/g,'')||'sinif'}.csv`;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000)};
  ekranDegisti();scrollTo(0,0)}
@@ -2838,7 +2889,7 @@ function profile(sMsg='',sKind=''){
   const lock=(!own&&!isSel)?'<span class="av-lock" aria-hidden="true">🔒</span>':'';
   const aria=`${nm}, ${own?'açık':`${p} elmas`}${isSel?', seçili':(!own&&!can?', yetersiz elmas':'')}`;
   return`<button type="button" class="av-tile ${cls}" data-av="${esc(a)}" aria-label="${esc(aria)}">${lock}${badge}<span class="av-ico">${a}</span><span class="av-nm">${esc(nm)}</span></button>`}).join('');
- app.innerHTML=bar()+`<div class="pic">${esc(u.av)}</div><h2>${esc(uName(me,u))}</h2><p>⭐ ${score(u)} puan · 💎 ${u.gem} elmas</p><div class="card">${Object.entries(D).map(([k,d])=>`<div class="row"><span>${d.ikS||d.ik} ${d.ad}</span><span>${Object.keys(u.done).filter(x=>x.startsWith(k+'-')).length}/${d.T.filter(x=>isOpen(k,x)).length*10}</span></div>`).join('')}</div><div class="card"><button type="button" id="voice-tgl" class="voice-tgl${db.voice!==false?' on':''}" aria-pressed="${db.voice!==false?'true':'false'}">🗣️ Sesli geri bildirim: ${db.voice!==false?'Açık':'Kapalı'}</button></div><section class="shop-card" aria-labelledby="shop-h"><div class="shop-head"><h3 id="shop-h">🛍️ Avatar Mağazası</h3><div class="shop-stats"><span class="shop-pill gem">💎 ${u.gem}</span><span class="shop-pill own">${ownedCnt}/${SHOP.length} özel açık</span>${affordCnt?`<span class="shop-pill" style="border-color:var(--sun);color:#ffe484">${affordCnt} alınabilir</span>`:''}</div></div><div id="shop-msg" class="shop-msg${sKind?' '+sKind:''}" aria-live="polite">${esc(sMsg)}</div><div class="shop-sub"><span>Ücretsiz Avatarlar</span><span class="muted">${AV.length} adet</span></div><div class="shop-grid free">${freeHtml}</div><div class="shop-sub"><span>Özel Avatarlar</span><span class="muted">${SHOP.length} adet · 10–2000 💎</span></div><div class="shop-grid paid">${paidHtml}</div></section><div class="card"><h3>🔑 Şifre değiştir</h3><input id="p0" type="password" placeholder="Mevcut şifre" ${inp}><input id="p1" type="password" placeholder="Yeni şifre (en az 3 karakter)" ${inp}><input id="p2" type="password" placeholder="Yeni şifre (tekrar)" ${inp}><button class="big" id="pc">Şifreyi kaydet</button><p id="pm"></p></div><button class="big" id="out">Oyuncu değiştir</button>`;
+ app.innerHTML=bar('p')+`<div class="pic">${esc(u.av)}</div><h2>${esc(uName(me,u))}</h2><p>⭐ ${score(u)} puan · 💎 ${u.gem} elmas</p><div class="card">${Object.entries(D).map(([k,d])=>`<div class="row"><span>${d.ikS||d.ik} ${d.ad}</span><span>${Object.keys(u.done).filter(x=>x.startsWith(k+'-')).length}/${d.T.filter(x=>isOpen(k,x)).length*10}</span></div>`).join('')}</div><div class="card"><button type="button" id="voice-tgl" class="voice-tgl${db.voice!==false?' on':''}" aria-pressed="${db.voice!==false?'true':'false'}">🗣️ Sesli geri bildirim: ${db.voice!==false?'Açık':'Kapalı'}</button></div><section class="shop-card" aria-labelledby="shop-h"><div class="shop-head"><h3 id="shop-h">🛍️ Avatar Mağazası</h3><div class="shop-stats"><span class="shop-pill gem">💎 ${u.gem}</span><span class="shop-pill own">${ownedCnt}/${SHOP.length} özel açık</span>${affordCnt?`<span class="shop-pill" style="border-color:var(--sun);color:#ffe484">${affordCnt} alınabilir</span>`:''}</div></div><div id="shop-msg" class="shop-msg${sKind?' '+sKind:''}" aria-live="polite">${esc(sMsg)}</div><div class="shop-sub"><span>Ücretsiz Avatarlar</span><span class="muted">${AV.length} adet</span></div><div class="shop-grid free">${freeHtml}</div><div class="shop-sub"><span>Özel Avatarlar</span><span class="muted">${SHOP.length} adet · 10–2000 💎</span></div><div class="shop-grid paid">${paidHtml}</div></section>${!BULUT&&me==='Misafir'?'':'<button type="button" class="btn-sec" id="sfd">🔑 Şifremi değiştir</button>'}`;
  wire();
  $('#voice-tgl').onclick=e=>{
   db.voice=!(db.voice!==false);
@@ -2861,13 +2912,7 @@ function profile(sMsg='',sKind=''){
   if(u.av===a)return;
   u.av=a;save();beep(true);
   profile(`✅ ${a} ${it?it.nm:(AV_NAMES[a]||'')} avatarı seçildi!`,'ok')});
- $('#pc').onclick=()=>{const m=$('#pm');
-  if(sifreOz(me,$('#p0').value)!==u.ph)return m.textContent='Mevcut şifre yanlış.';
-  if($('#p1').value.length<3)return m.textContent='Yeni şifre en az 3 karakter olmalı.';
-  if($('#p1').value!==$('#p2').value)return m.textContent='Yeni şifreler aynı değil.';
-  if(BULUT){const b=$('#pc'),y=$('#p1').value;b.disabled=true;m.textContent='Değiştiriliyor…';bulutSifre(me,y).then(h=>{if($('#pc')!==b)return;b.disabled=false;$('#pm').textContent=h||'✅ Şifren değiştirildi.'});return}
-  u.ph=sifreOz(me,$('#p1').value);m.textContent=save()?'✅ Şifren değiştirildi.':st()};
- $('#out').onclick=()=>{me=null;login(false)}}
+ if($('#sfd'))$('#sfd').onclick=()=>sifreYeni(false);geriKur(home)}
 /* ===== YEDEK: İNDİR, YÜKLE, BİRLEŞTİR ===== */
 const TEHLIKELI='script,iframe,object,embed,link,style,img,video,audio,form,input,textarea,button,a,base,meta,foreignObject,use,image,animate,set';
 const temizHtml=s=>{if(!/[<&]/.test(s))return s;const d=new DOMParser().parseFromString('<body>'+s,'text/html');d.querySelectorAll(TEHLIKELI).forEach(x=>x.remove());
@@ -2880,7 +2925,7 @@ function temizOyuncu(id,ham){const u=hazirla(id,JSON.parse(JSON.stringify(ham)))
  for(const k in f.units||{})if(/^u\d{1,2}$/.test(k))birim[k]={modes:bayraklar(f.units[k]&&f.units[k].modes),ok:n(f.units[k]&&f.units[k].ok),no:n(f.units[k]&&f.units[k].no)};
  const wq={};for(const k in u.wrongQueue)if(/^\w+-t\d+$/.test(k))wq[k]=u.wrongQueue[k].map(w=>({key:String(w.key||''),sourceLevel:+w.sourceLevel||0,qData:temizVeri(w.qData),z:+w.z||0})).filter(w=>soruSaglam(w.qData));
  return hazirla(id,{av:AV.includes(u.av)||SHOP_MAP[u.av]?u.av:'🐱',gem:Math.floor(n(u.gem)),best:sayilar(u.best),done:sayilar(u.done),gb:sayilar(u.gb),wrong:[],wrongQueue:wq,seen:u.seen.filter(x=>typeof x=='string'&&x.length<60),own:u.own.filter(a=>SHOP_MAP[a]),
-  ist:istTemiz(u.ist),createdAt:tarihOk(u.createdAt),lastPlayed:tarihOk(u.lastPlayed),mv:2,ph:/^[0-9a-f]{64}$/.test(u.ph)?u.ph:'',trev:n(u.trev),rst:n(u.rst),
+  ist:istTemiz(u.ist),son:Array.isArray(u.son)&&/^\w{1,8}$/.test(u.son[0])&&Number.isInteger(u.son[1])?[u.son[0],u.son[1]]:undefined,createdAt:tarihOk(u.createdAt),lastPlayed:tarihOk(u.lastPlayed),mv:2,ph:/^[0-9a-f]{64}$/.test(u.ph)?u.ph:'',trev:n(u.trev),rst:n(u.rst),
   fc:{learned:bayraklar(f.learned),wrong:sayilar(f.wrong),stats:{ok:n(f.stats&&f.stats.ok),no:n(f.stats&&f.stats.no),pts:n(f.stats&&f.stats.pts)},units:birim,accent:f.accent=='en-GB'?'en-GB':'en-US'}})}
 const enCok=(a,b)=>{const r={...a};for(const k in b)r[k]=Math.max(r[k]||0,b[k]);return r};
 /* Aynı oyuncu iki yerde varsa hiçbir ilerleme kaybolmaz: her seviyede iyi olan sonuç kalır. Şifre bu cihazdaki şifredir. */
@@ -2898,67 +2943,92 @@ function yedekIndir(){yenile();yedekDosyasi(db.users);db.sonYedek=new Date().toI
 function yedekDosyasi(users,ad=''){const ek=trFold(ad).replace(/[^a-z0-9]+/g,'_').replace(/^_|_$/g,''),g=new Date(),t=`${g.getFullYear()}-${String(g.getMonth()+1).padStart(2,'0')}-${String(g.getDate()).padStart(2,'0')}`;
  const b=new Blob([JSON.stringify({uygulama:'afi-bilgi-adasi',surum:+SURUM,tarih:g.toISOString(),users},null,1)],{type:'application/json'}),a=document.createElement('a');
  a.href=URL.createObjectURL(b);a.download=`afi_bilgi_adasi_yedek_${ek?ek+'_':''}${t}.json`;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000)}
-/* ===== ÖĞRETMEN PANELİ ===== */
-function leave(){closeShopModal();ogrAcik=false;history.replaceState(null,'',location.pathname+location.search);me?profile():login()}
-let TV={q:'',page:1},ogrAcik=false,ogrYanlis=0,ogrBekle=0;
+/* ===== ÖĞRETMEN PANELİ =====
+   Buluttaki sınıf (bulutPanel) ile bu bilgisayardaki oyuncular (yerelPanel) aynı ekranı kullanır. K nesnesi verinin nereden
+   geldiğini ve düğmelerin ne yaptığını söyler. Sekmeler: Öğrenciler, Rapor, Sınıf kodu (yalnız bulutta), Ayarlar. */
+function leave(){closeShopModal();ogrAcik=false;hashYaz('');me?home():login()}
+let ogrAcik=false,ogrYanlis=0,ogrBekle=0;
 const ogrOz=(tuz,v)=>{let h=tuz+'|'+v;for(let i=0;i<1500;i++)h=sha256(h+tuz);return h};
 const ogrKur=v=>{const tuz=[...crypto.getRandomValues(new Uint8Array(12))].map(x=>x.toString(16).padStart(2,'0')).join('');db.ogr={s:tuz,h:ogrOz(tuz,v)}};
 /* Öğretmen şifresi unutulursa: F12 > Console'a  ogretmenSifresiniSil()  yazılır. Öğrenci kayıtları silinmez. */
 function ogretmenSifresiniSil(){yenile();db.ogr=null;diskYaz();return 'Öğretmen şifresi silindi. #ogretmen sayfasından yenisini belirleyin.'}
+const ogretmeneGit=()=>{hashYaz('#ogretmen');teacher()};
 function teacher(){BULUT_HAZIR?bulutOgretmen():yerelOgretmen()}
+/* PT: panelin o anki durumu (açık sekme, arama, açık öğrenci, gösterilecek not) */
+const PT={sekme:'ogr',q:'',acik:'',not:''},ptSifirla=(sekme='ogr')=>Object.assign(PT,{sekme,q:'',acik:'',not:''});
+const pNot=()=>{const n=PT.not;PT.not='';return n?`<p class="card no-print ${/^(⚠️|📴)/.test(n)?'no':'sel'}" id="pnot" role="status" style="font-weight:700">${esc(n)}</p>`:''};
+const pUst=(geri,cikis='🚪 Çıkış')=>`<div class="ust no-print">${geri?`<button type="button" class="nav-btn" id="geri">← ${geri}</button>`:'<span class="ust-logo" aria-hidden="true">👩‍🏫</span>'}<b class="ust-ad">Öğretmen paneli</b><button type="button" class="nav-btn" id="ck">${cikis}</button></div>`;
+const SEKME={ogr:['👥','Öğrenciler'],rapor:['📊','Rapor'],kod:['🔑','Sınıf kodu'],ayar:['⚙️','Ayarlar']};
+/* "Öğrenci ekle" kutusundaki satırlar: 2–15 harf ya da rakam; baştaki sıra numarası atılır, aynı ad iki kez alınmaz */
+const adlariAyikla=(t,V)=>{const var_=new Set(Object.keys(V).map(trLow)),iyi=[],kotu=[];for(const x of t.split(/[\n,;]+/)){const n=x.replace(/^\s*\d+\s*[.)-]\s*/,'').trim().replace(/\s+/g,' ');if(!n)continue;
+ if(n.length>15)kotu.push(`${n.slice(0,18)}… (15 harften uzun)`);else if(!/^[\p{L}\d ]{2,15}$/u.test(n))kotu.push(`${n} (yalnız harf ve rakam olur)`);else if(var_.has(trLow(n)))kotu.push(`${n} (zaten var)`);else{var_.add(trLow(n));iyi.push(n)}}return{iyi,kotu}};
+/* Bir öğrencinin satırı. Ada dokununca ayrıntılar ve düğmeler açılır. */
+const ogrSatir=(id,u,acik)=>{const son=fmtDate(u.lastPlayed),p=acik&&window.FC?FC.progress(u):null,s123=acik&&u.ph===sifreOz(id,'123');
+ return`<div class="card ogr" data-card="${esc(id)}"><button type="button" class="ogr-b" aria-expanded="${!!acik}"><span class="pav" aria-hidden="true">${esc(u.av)}</span><span class="ogr-ad"><b>${esc(uName(id,u))}</b><small>${son?`⭐ ${score(u)} puan · ✅ ${Object.keys(u.done).length} seviye · Son: ${esc(son)}`:'Henüz girmedi'}</small></span><span class="ogr-ok" aria-hidden="true">${acik?'▴':'▾'}</span></button>${acik?`<div class="ogr-ic"><p class="sub">✅ Geçtiği seviyeler: ${Object.keys(D).map(k=>`<span class="tek">${D[k].ikS||D[k].ik} ${D[k].ad} <b>${Object.keys(u.done).filter(x=>x.startsWith(k+'-')).length}</b></span>`).join(' · ')}</p><p class="sub">💎 ${u.gem} elmas · 🔁 ${wqn(u)} tekrar bekleyen soru${p?` · 🃏 ${p.learned}/${p.total} kelime`:''}</p><p class="sub">🔑 Şifresi: <b>${s123?'123 (kendi şifresini seçmemiş)':'kendi seçtiği şifre'}</b></p><div class="t-row"><button type="button" class="rp">📊 Ayrıntılı rapor</button>${s123?'':'<button type="button" class="r1">🔑 Şifresini 123 yap</button>'}<button type="button" class="del">🗑 Sil</button></div></div>`:''}</div>`};
+function panelCiz(K){
+ setWide(true);AVIEW.screen='panel';const V=K.users(),N=Object.keys(V).length,s=PT.sekme=K.sekmeler.includes(PT.sekme)?PT.sekme:'ogr';panelHatirla();
+ /* İşlem bitene kadar düğmeler kapanır, sonuç sayfanın üstünde yazar */
+ const yap=async f=>{app.querySelectorAll('button,input,textarea').forEach(b=>b.disabled=true);try{const m=await f();if(!K.hala())return;PT.not=m||''}catch(e){if(K.hala())K.hata(e);return}panelCiz(K)};
+ const bas=`${pUst(K.geriAd)}<h1 class="baslik no-print" id="p-ad">${K.kod?'🏫 ':'💻 '}${esc(K.ad)}</h1><nav class="sekme no-print" aria-label="Panel sekmeleri">${K.sekmeler.map(k=>`<button type="button" data-sk="${k}"${k===s?' class="sec" aria-current="page"':''}><span aria-hidden="true">${SEKME[k][0]}</span><small>${SEKME[k][1]}</small></button>`).join('')}</nav>${pNot()}`;
+ const bagla=()=>{$('#ck').onclick=K.cikis;if($('#geri'))$('#geri').onclick=K.geri;geriKur(K.geri||K.cikis);app.querySelectorAll('[data-sk]').forEach(b=>b.onclick=()=>{PT.sekme=b.dataset.sk;panelCiz(K);scrollTo(0,0)})};
+ if(s=='rapor')return sinifRaporu(V,K.ad,()=>panelCiz(K),{bas,bagla});
+ if(s=='kod'){const link=sinifLinki(K.kod);
+  app.innerHTML=bas+`<div class="card kod-k"><div><p class="sub">Sınıf kodu</p><p class="kod-b" id="kd">${kodYaz(K.kod)}</p></div>${kareKod(link)}</div><button type="button" class="big" id="by">📺 Tahtada göster</button><div class="t-row orta"><button type="button" id="bk">🔗 Öğrenci bağlantısını kopyala</button><a class="dug" id="oe" href="${esc(link)}" target="_blank" rel="noopener">🎒 Öğrenci ekranını aç</a></div>
+  <div class="card"><h3 style="margin:0 0 4px">${K.acik?'🔓 Yeni kayıt açık':'🔒 Yeni kayıt kapalı'}</h3><p class="sub">${K.acik?'Kodu bilen herkes bu sınıfa yeni oyuncu ekleyebilir. Herkes kaydolunca kapat.':'Yeni oyuncu eklenemiyor. Kayıtlı öğrenciler girebilir.'}</p><button type="button" class="chip-btn${K.acik?'':' sel'}" id="ak">${K.acik?'🔒 Yeni kaydı kapat':'🔓 Yeni kaydı aç'}</button></div>`;
+  bagla();$('#by').onclick=()=>tahta(K.kod,K.ad,()=>panelCiz(K));$('#bk').onclick=e=>kopyala(link,e.target);$('#ak').onclick=()=>yap(K.kayit);return ekranDegisti()}
+ if(s=='ayar'){const gun=db.sonYedek?Math.floor((Date.now()-Date.parse(db.sonYedek))/864e5):-1;let eski=null;if(!K.kod)try{eski=localStorage.getItem(ESKI_KEY)}catch(e){}
+  app.innerHTML=bas+`${K.adDegis?`<div class="card"><h3 style="margin:0 0 4px">✏️ Sınıfın adı</h3><div class="t-row orta"><input id="ad2" maxlength="40" value="${esc(K.ad)}" aria-label="Sınıfın adı" style="flex:1;min-width:150px"><button type="button" id="adk">Kaydet</button></div><p id="adm" class="msg-err" aria-live="polite"></p></div>`:''}
+  <div class="card"><h3 style="margin:0 0 4px">💾 Yedek</h3><p class="sub">${K.kod?'Kayıtlar Firebase’de durur. Yine de ayda bir yedek indir.':`Kayıtlar yalnızca bu tarayıcıda durur. Tarayıcı geçmişi silinirse kaybolur. ${gun<0?'<b>Henüz yedek alınmadı.</b>':gun==0?'Son yedek: bugün.':`Son yedek: ${gun} gün önce.`}`}</p><div class="t-row orta"><button type="button" id="yi">⬇️ Yedek indir</button><button type="button" id="yy">⬆️ Yedek yükle</button>${eski?'<button type="button" id="ye2">📥 Eski Bilgi Adası kayıtlarını al</button>':''}<input type="file" id="yf" accept=".json,application/json" hidden></div><div id="ym" aria-live="polite"></div></div>
+  ${K.kod?'':'<div class="card"><h3 style="margin:0 0 4px">🔑 Öğretmen şifresi</h3><div class="t-row orta"><input id="oy" type="password" autocomplete="new-password" placeholder="Yeni şifre (en az 6)" aria-label="Yeni öğretmen şifresi" style="flex:1;min-width:150px"><button type="button" id="ok2">Değiştir</button></div><p id="om" class="msg-err" aria-live="polite"></p></div>'}
+  <div class="card"><h3 style="margin:0 0 4px">↺ Puanları sıfırla</h3><p class="sub">Sıralamadaki puanlar sıfırlanır. Geçilen seviyeler ve elmaslar kalır.</p><button type="button" class="chip-btn" id="rs">Puanları sıfırla</button></div>
+  ${K.sinifSil?'<div class="card"><h3 style="margin:0 0 4px">🗑 Sınıfı sil</h3><p class="sub">Sınıf ve bütün öğrencileri silinir. Önce yedek indir.</p><button type="button" class="chip-btn" id="ss">Sınıfı sil</button></div>':''}`;
+  bagla();if($('#adk'))$('#adk').onclick=()=>{const a=$('#ad2').value.trim().replace(/\s+/g,' ');if(!a)return $('#adm').textContent='Sınıfa bir ad yaz.';yap(()=>K.adDegis(a))};
+  const teklif=(metin,ad)=>{const g=metin&&metin.length<2e7?yedekOku(metin):null,y=$('#ym');if(!g)return y.innerHTML='<p class="msg-err">Bu dosyada Bilgi Adası kaydı bulunamadı.</p>';const v=Object.keys(g),mev=v.filter(n=>Object.keys(V).some(k=>trLow(k)===trLow(n))).length;
+   y.innerHTML=`<p class="sub" style="margin-top:8px">${esc(ad)}: <b>${v.length}</b> oyuncu bulundu (${v.length-mev} yeni, ${mev} mevcut). Mevcut oyuncularda her seviyenin iyi olan sonucu kalır.</p><button type="button" class="chip-btn sel" id="yb">✅ Birleştir</button>`;$('#yb').onclick=()=>yap(()=>K.birlestir(g))};
+  $('#yi').onclick=()=>{K.yedek();$('#ym').innerHTML='<p class="sub" style="margin-top:8px">✅ Yedek dosyası indirildi. USB belleğe ya da güvenli bir klasöre koy.</p>'};$('#yy').onclick=()=>$('#yf').click();
+  $('#yf').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>teklif(String(r.result),f.name);r.onerror=()=>teklif('');r.readAsText(f);e.target.value=''};
+  if($('#ye2'))$('#ye2').onclick=()=>teklif(eski,'Bu tarayıcıdaki eski kayıt');
+  if($('#ok2'))$('#ok2').onclick=()=>{const v=$('#oy').value;if(v.length<6)return $('#om').textContent='Şifre en az 6 karakter olmalı.';ogrKur(v);diskYaz();PT.not='✅ Öğretmen şifresi değiştirildi.';panelCiz(K)};
+  $('#rs').onclick=()=>sor('↺','Puanlar sıfırlansın mı?',`${N} öğrencinin puanı sıfırlanır. Geçtikleri seviyeler ve elmasları kalır.`,'Sıfırla').then(e=>{if(e)yap(K.puan)});
+  if($('#ss'))$('#ss').onclick=()=>sor('🗑',`${esc(K.ad)} silinsin mi?`,`Sınıf ve ${N} öğrencinin bütün ilerlemesi silinir. Geri alınamaz.`,'Sil').then(e=>{if(e)yap(K.sinifSil)});return ekranDegisti()}
+ app.innerHTML=bas+`<div class="t-row orta"><button type="button" class="chip-btn sel" id="ek">➕ Öğrenci ekle</button>${K.kod?`<button type="button" class="chip-btn" id="by">📺 Kodu tahtada göster</button><a class="chip-btn dug" id="oe" href="${esc(sinifLinki(K.kod))}" target="_blank" rel="noopener">🎒 Öğrenci ekranı</a><button type="button" class="chip-btn" id="tz">🔄 Yenile</button>`:''}</div><div id="ek-k"></div>
+ <div class="srch-wrap"${N>10?'':' hidden'}><span class="srch-ico" aria-hidden="true">🔍</span><input id="tsrch" class="srch-inp" type="search" enterkeyhint="search" spellcheck="false" placeholder="Öğrenci ara" aria-label="Öğrenci ara" value="${esc(PT.q)}" autocomplete="off"></div><p class="sub" id="tmeta" style="margin:10px 0 4px"></p><div id="tlist"></div>`;
+ bagla();if(N<=10)PT.q='';
+ if(K.kod){$('#by').onclick=()=>tahta(K.kod,K.ad,()=>panelCiz(K));$('#tz').onclick=()=>yap(K.yenile)}
+ $('#ek').onclick=()=>{const k=$('#ek-k');if(k.innerHTML)return k.innerHTML='';
+  k.innerHTML=`<div class="card" style="text-align:left"><h3 style="margin:0 0 4px">➕ Öğrenci ekle</h3><p class="sub">Her satıra bir takma ad yaz (en çok 15 harf), soyadı yazma. Öğrenci listeden adına dokunur ve kendi şifresini seçer.</p><textarea id="ek-t" rows="5" spellcheck="false" aria-label="Öğrenci adları" placeholder="Hızlı Tilki&#10;Mutlu Panda&#10;Cesur Aslan"></textarea><p id="ek-m" class="msg-err" aria-live="polite"></p><div class="t-row"><button type="button" class="chip-btn sel" id="ek-e">Listeye ekle</button><button type="button" class="chip-btn" id="ek-v">Vazgeç</button></div></div>`;
+  $('#ek-t').focus();$('#ek-v').onclick=()=>{k.innerHTML=''};
+  $('#ek-e').onclick=()=>{const{iyi,kotu}=adlariAyikla($('#ek-t').value,V);if(!iyi.length)return $('#ek-m').textContent=kotu.length?'Eklenemedi: '+kotu.join(', '):'En az bir ad yaz.';if(iyi.length>60)return $('#ek-m').textContent='Bir seferde en çok 60 ad eklenir.';
+   yap(async()=>{await K.ekle(iyi);return`✅ ${iyi.length} öğrenci eklendi. Adlarına dokunup kendi şifrelerini seçecekler.${kotu.length?` Eklenmeyenler: ${kotu.join(', ')}.`:''}${K.kod&&K.acik?' Başka kayıt açılmasın istersen “Sınıf kodu” sekmesinden kapat.':''}`})}};
+ const paint=()=>{const L=filterPlayers(PT.q,V).sort((a,b)=>uName(a[0],a[1]).localeCompare(uName(b[0],b[1]),'tr')||a[0].localeCompare(b[0],'tr'));
+  $('#tmeta').textContent=N?`${PT.q?`${L.length} öğrenci bulundu (toplam ${N})`:`${N} öğrenci`} · İşlemler için ada dokun`:'';
+  $('#tlist').innerHTML=L.length?L.map(([id,u])=>ogrSatir(id,u,id===PT.acik)).join(''):`<div class="empty-box">${N?'Eşleşen öğrenci yok.':K.kod?'👋 Bu sınıfta henüz öğrenci yok. İki yol var:<br><b>📺 Kodu tahtada göster:</b> öğrenciler kendileri kaydolur.<br><b>➕ Öğrenci ekle:</b> adları sen yazarsın, öğrenci yalnız adına dokunur.':'Bu bilgisayarda henüz oyuncu yok.'}</div>`};paint();
+ $('#tsrch').oninput=e=>{PT.q=e.target.value;paint()};
+ $('#tlist').onclick=e=>{const b=e.target.closest('button'),c=b&&b.closest('[data-card]');if(!c)return;const id=c.dataset.card,u=V[id],ad=esc(id);if(!u)return;
+  if(b.classList.contains('ogr-b')){PT.acik=PT.acik===id?'':id;return paint()}
+  if(b.classList.contains('rp'))return raporEkrani(id,u,()=>panelCiz(K),K.ad);
+  if(b.classList.contains('r1'))return sor('🔑',`${ad} için şifre 123 yapılsın mı?`,'Öğrenci 123 ile girer, sonra kendine yeni bir şifre seçer. İlerlemesi silinmez.','123 yap','Vazgeç',false).then(e=>{if(e)yap(()=>K.sifre123(id))});
+  if(b.classList.contains('del'))sor('🗑',`${ad} silinsin mi?`,'Puanları ve bütün ilerlemesi silinir. Geri alınamaz.','Sil').then(e=>{if(e)yap(()=>K.sil(id))})};
+ ekranDegisti()}
+
+/* ===== ÖĞRETMEN: BU BİLGİSAYARDAKİ OYUNCULAR ===== */
 function yerelOgretmen(){
- yenile();setWide(false);AVIEW.screen='teacher';
- const ilk=!db.ogr;
- app.innerHTML=`<h2>👩‍🏫 ${ilk?'Öğretmen şifresi belirle':'Öğretmen girişi'}</h2>${ilk?'<p class="sub">Bu cihazda henüz öğretmen şifresi yok. Öğrenciler oynamadan önce sen belirle.</p>':''}<input id="pw" type="password" autocomplete="${ilk?'new-password':'current-password'}" placeholder="${ilk?'Yeni şifre (en az 6 karakter)':'Şifre'}" style="width:100%">${ilk?'<input id="pw2" type="password" autocomplete="new-password" placeholder="Yeni şifre (tekrar)" style="width:100%">':''}<p id="msg" class="msg-err" aria-live="polite"></p><button class="big" id="in">${ilk?'Kaydet ve gir':'Gir'}</button><button class="big" id="back">Geri</button>`;
- $('#back').onclick=leave;
+ yenile();setWide(false);AVIEW.screen='teacher';const ilk=!db.ogr;
+ app.innerHTML=`${ust('Geri',0)}<section class="auth-card"><h1 class="baslik">👩‍🏫 ${ilk?'Öğretmen şifresi belirle':'Öğretmen girişi'}</h1><p class="sub">${ilk?'Bu bilgisayarda henüz öğretmen şifresi yok. Öğrenciler oynamadan önce sen belirle.':'Bu bilgisayardaki oyuncuları yönetmek için şifreni yaz.'}</p><input id="pw" type="password" autocomplete="${ilk?'new-password':'current-password'}" placeholder="${ilk?'Yeni şifre (en az 6 karakter)':'Şifre'}" aria-label="Öğretmen şifresi" style="width:100%">${ilk?'<input id="pw2" type="password" autocomplete="new-password" placeholder="Yeni şifre (tekrar)" aria-label="Öğretmen şifresi, tekrar" style="width:100%">':''}<p id="msg" class="msg-err" aria-live="polite"></p><button type="button" class="big" id="in">${ilk?'Kaydet ve gir':'Giriş yap'}</button></section><p class="sub">Öğrenci misin? <b>← Geri</b> düğmesine dokun.</p>`;
+ ustBagla(leave);
  const gir=()=>{const m=$('#msg'),v=$('#pw').value;
   if(ilk){if(v.length<6)return m.textContent='Şifre en az 6 karakter olmalı.';if(v!==$('#pw2').value)return m.textContent='Şifreler aynı değil.';ogrKur(v);if(!diskYaz())return m.textContent=st()}
   else{const k=Math.ceil((ogrBekle-Date.now())/1000);if(k>0)return m.textContent=`Çok fazla yanlış deneme. ${k} saniye bekle.`;
    if(ogrOz(db.ogr.s,v)!==db.ogr.h){if(++ogrYanlis>=5){ogrYanlis=0;ogrBekle=Date.now()+30000}return m.textContent='Şifre yanlış.'}}
-  ogrYanlis=0;ogrAcik=true;TV={q:'',page:1};panel()};
+  ogrYanlis=0;ogrAcik=true;ptSifirla();panel()};
  $('#in').onclick=gir;app.querySelectorAll('input').forEach(i=>i.onkeydown=e=>{if(e.key=='Enter')gir()});$('#pw').focus()}
-const ogrKart=(id,u)=>{
-   const lp=fmtDate(u.lastPlayed);
-   return`<div class="card" data-card="${esc(id)}" style="text-align:left;font-size:17px"><b>${esc(u.av)} ${esc(uName(id,u))}</b>${lp?` <span class="muted">· Son: ${esc(lp)}</span>`:''}<br>⭐ ${score(u)} · 💎 ${u.gem} · Seviye: ${Object.keys(u.done).length}/${TOT}<br>${Object.keys(D).map(k=>`${D[k].ad}: ${Object.keys(u.done).filter(x=>x.startsWith(k+'-')).length}`).join(' · ')}<br>Tekrar bekleyen soru: ${wqn(u)}${window.FC?(()=>{const p=window.FC.progress(u);return`<br>🃏 Kelime Kartları: ${p.learned}/${p.total} (%${p.pct}) · ⭐ ${p.stars}/${p.maxStars} · Başarı %${p.acc} (${p.ok}/${p.ok+p.no})${p.wrongCount?` · Tekrar: ${p.wrongCount}`:''}`})():''}<div class="t-row"><button type="button" class="rp">📊 Rapor</button></div><div class="t-row"><span>Şifre: ${u.ph===sifreOz(id,'123')?'varsayılan (123)':'öğrenci değiştirmiş'}</span></div><div class="t-row"><input class="np" placeholder="Yeni şifre" style="flex:1;min-width:120px"><button type="button" class="sv">Kaydet</button><button type="button" class="r1">123'e sıfırla</button><button type="button" class="del">🗑 Sil</button></div></div>`};
-function panel(msg=''){
- if(!ogrAcik)return yerelOgretmen();
- setWide(true);AVIEW.screen='panel';
- const two=(b,fn)=>{if(b.dataset.s!='1'){b.dataset.s='1';return b.textContent='Emin misin? Tekrar dokun'}fn()};
- const gun=db.sonYedek?Math.floor((Date.now()-Date.parse(db.sonYedek))/864e5):-1;
- let eski=null;try{eski=localStorage.getItem(ESKI_KEY)}catch(e){}
- app.innerHTML=`<h2>Öğrenci ilerlemesi</h2>${msg?`<p class="card sel" style="font-weight:700">${esc(msg)}</p>`:''}${yazOk?'':`<p class="card no">${st()}</p>`}
- <div class="card"><h3 style="margin:0 0 4px">💾 Yedek</h3><p class="sub">Kayıtlar yalnızca bu tarayıcıda durur. Tarayıcı geçmişi silinirse kaybolur. ${gun<0?'<b>Henüz yedek alınmadı.</b>':gun==0?'Son yedek: bugün.':`Son yedek: ${gun} gün önce.`}</p><div class="t-row" style="justify-content:center"><button type="button" id="yi">⬇️ Yedek indir</button><button type="button" id="yy">⬆️ Yedek yükle</button>${eski?'<button type="button" id="ye">📥 Eski Bilgi Adası kayıtlarını al</button>':''}<input type="file" id="yf" accept=".json,application/json" hidden></div><div id="ym" aria-live="polite"></div></div>
- <div class="auth-card"><div class="srch-wrap" style="margin:0"><span class="srch-ico" aria-hidden="true">🔍</span><input id="tsrch" class="srch-inp" type="search" enterkeyhint="search" spellcheck="false" placeholder="Öğrenci ara..." value="${esc(TV.q)}" autocomplete="off"></div><p class="sub" id="tmeta" style="margin:8px 0 0"></p><button type="button" class="chip-btn sel" id="srp" style="margin-top:8px">📊 Sınıf raporu</button></div><div id="tlist"></div><div class="pager" id="tpager"></div>
- <div class="card"><h3 style="margin:0 0 4px">🔑 Öğretmen şifresi</h3><div class="t-row" style="justify-content:center"><input id="oy" type="password" autocomplete="new-password" placeholder="Yeni şifre (en az 6)" style="flex:1;min-width:150px"><button type="button" id="ok2">Değiştir</button></div><p id="om" class="msg-err" aria-live="polite"></p></div>
- <button class="big" id="rs">Puanları sıfırla</button><button class="big" id="back">Çıkış</button>`;
- const teklif=(metin,ad)=>{const g=metin&&metin.length<2e7?yedekOku(metin):null,y=$('#ym');if(!g)return y.innerHTML='<p class="msg-err">Bu dosyada Bilgi Adası kaydı bulunamadı.</p>';
-  const v=Object.keys(g),mev=v.filter(n=>Object.keys(db.users).some(k=>trLow(k)===trLow(n))).length;
-  y.innerHTML=`<p class="sub" style="margin-top:8px">${esc(ad)}: <b>${v.length}</b> oyuncu bulundu (${v.length-mev} yeni, ${mev} mevcut). Mevcut oyuncularda her seviyenin iyi olan sonucu kalır.</p><button type="button" class="chip-btn sel" id="yb">✅ Birleştir</button>`;
-  $('#yb').onclick=()=>{const r=yedekAl(g);panel(r.ok?`✅ ${r.yeni} oyuncu eklendi, ${r.ayni} oyuncu birleştirildi.`:st())}};
- $('#yi').onclick=()=>{yedekIndir();panel('✅ Yedek dosyası indirildi. USB belleğe ya da güvenli bir klasöre koy.')};
- $('#yy').onclick=()=>$('#yf').click();
- $('#yf').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>teklif(String(r.result),f.name);r.onerror=()=>teklif('');r.readAsText(f);e.target.value=''};
- if($('#ye'))$('#ye').onclick=()=>teklif(eski,'Bu tarayıcıdaki eski kayıt');
- $('#ok2').onclick=()=>{const v=$('#oy').value;if(v.length<6)return $('#om').textContent='Şifre en az 6 karakter olmalı.';ogrKur(v);diskYaz();panel('✅ Öğretmen şifresi değiştirildi.')};
- const paint=()=>{
-  const raw=filterPlayers(TV.q).map(x=>[x[0],x[1]]).sort(([ia,a],[ib,b])=>uName(ia,a).localeCompare(uName(ib,b),'tr')||ia.localeCompare(ib,'tr'));
-  const total=Object.keys(db.users).length,n=raw.length,pages=Math.max(1,Math.ceil(n/TPAGE_SZ));
-  if(TV.page>pages)TV.page=pages;if(TV.page<1)TV.page=1;
-  const start=(TV.page-1)*TPAGE_SZ,slice=raw.slice(start,start+TPAGE_SZ);
-  $('#tmeta').textContent=`${n} öğrenci gösteriliyor (toplam ${total})`;
-  $('#tlist').innerHTML=slice.length?slice.map(([id,u])=>ogrKart(id,u)).join(''):'<div class="empty-box">Eşleşen öğrenci yok.</div>';
-  $('#tpager').innerHTML=pages>1?`<button type="button" data-pg="${TV.page-1}"${TV.page<=1?' disabled':''}>‹ Önceki</button><span class="pg-info">${TV.page} / ${pages}</span><button type="button" data-pg="${TV.page+1}"${TV.page>=pages?' disabled':''}>Sonraki ›</button>`:'';
-  const listEl=$('#tlist'),kim=b=>b.closest('[data-card]').dataset.card,degis=(id,fn,m)=>{yenile();if(!db.users[id])return panel('Bu oyuncu artık yok.');fn(db.users[id]);panel(ogretmenYaz(id)?m:st())};
-  listEl.querySelectorAll('.rp').forEach(b=>b.onclick=()=>{const id=kim(b);if(db.users[id])raporEkrani(id,db.users[id],()=>panel())});
-  listEl.querySelectorAll('.sv').forEach(b=>b.onclick=()=>{const id=kim(b),v=b.closest('[data-card]').querySelector('.np').value;if(v.length<3)return panel('Şifre en az 3 karakter olmalı.');degis(id,u=>u.ph=sifreOz(id,v),`✅ ${id} için şifre değiştirildi.`)});
-  listEl.querySelectorAll('.r1').forEach(b=>b.onclick=()=>two(b,()=>{const id=kim(b);degis(id,u=>u.ph=sifreOz(id,'123'),`✅ ${id} için şifre 123 yapıldı.`)}));
-  listEl.querySelectorAll('.del').forEach(b=>b.onclick=()=>two(b,()=>{const id=kim(b);yenile();delete db.users[id];if(id==me)me=null;diskYaz();panel(`${id} profili silindi.`)}))};
- paint();
- $('#tsrch').oninput=e=>{TV.q=e.target.value;TV.page=1;paint()};
- $('#tpager').onclick=e=>{const b=e.target.closest('[data-pg]');if(!b||b.disabled)return;TV.page=+b.dataset.pg;paint()};
- $('#srp').onclick=()=>sinifRaporu(db.users,'Bu cihazdaki oyuncular',()=>panel());
- $('#back').onclick=leave;
- $('#rs').onclick=e=>two(e.target,()=>{yenile();const t=Date.now();Object.values(db.users).forEach(u=>{u.best={};u.gb={};u.trev=t;u.rst=t});diskYaz();panel('✅ Puanlar sıfırlandı.')})}
+const yerelPanel=()=>({ad:'Bu bilgisayardaki oyuncular',sekmeler:['ogr','rapor','ayar'],users:()=>db.users,cikis:leave,hala:()=>ogrAcik&&AVIEW.screen=='panel',hata:e=>{console.error(e);PT.not='⚠️ Beklenmeyen sorun: '+(e&&e.message);panel()},
+ sifre123(id){yenile();if(!db.users[id])return'⚠️ Bu oyuncu artık yok.';db.users[id].ph=sifreOz(id,'123');return ogretmenYaz(id)?`✅ ${id} için şifre 123 yapıldı.`:st()},
+ sil(id){yenile();delete db.users[id];if(id===me)me=null;diskYaz();return`✅ ${id} silindi.`},
+ ekle(L){yenile();const t=new Date().toISOString();for(const n of L)if(!adVar(n))db.users[n]=hazirla(n,{av:mix(AV)[0],createdAt:t,ph:sifreOz(n,'123')});if(!diskYaz())throw new Error(st())},
+ puan(){yenile();const t=Date.now();Object.values(db.users).forEach(u=>{u.best={};u.gb={};u.trev=t;u.rst=t});diskYaz();return'✅ Puanlar sıfırlandı.'},
+ birlestir(g){const r=yedekAl(g);return r.ok?`✅ ${r.yeni} oyuncu eklendi, ${r.ayni} oyuncu birleştirildi.`:st()},yedek:yedekIndir});
+function panel(){if(!ogrAcik)return yerelOgretmen();yenile();panelCiz(yerelPanel())}
 /* ===== BULUT: BAĞLANTI ===== */
 class AgHata extends Error{constructor(kod){super(kod||'ag');this.kod=kod||''}}
 const FB_URL=String(AYAR.databaseURL||'').trim().replace(/\/$/,''),FB_KEY=encodeURIComponent(String(AYAR.apiKey||'').trim()),SUNUCU={'.sv':'timestamp'};
@@ -2991,7 +3061,7 @@ async function fb(m,yol,govde,kim='ogr',arka){for(let i=0;;i++){const k=await je
  if(r.s==200||r.s==204)return{ok:true,v:r.j};
  if(r.s==401&&i==0&&/expired|invalid|parse/i.test(String(r.j&&r.j.error)))continue;
  if(r.s==401||r.s==403)return{ok:false};throw new AgHata('SUNUCU_'+r.s)}}
-const hataMetni=e=>({KURAL:'Firebase izin vermedi. Kurallar yapıştırılmamış ya da hesabın öğretmen listesinde değil (rehber 5. ve 8. adım).',baglanti:'İnternet bağlantısı yok ya da ağ Firebase’i engelliyor.',birakildi:'İşlem yarıda kaldı, tekrar dene.',TOO_MANY_ATTEMPTS_TRY_LATER:'Çok fazla deneme yapıldı. Biraz bekleyip tekrar dene.',OGRETMEN_GIRISI:'Öğretmen oturumu kapandı. Yeniden giriş yap.',INVALID_LOGIN_CREDENTIALS:'E-posta ya da şifre yanlış.',INVALID_PASSWORD:'E-posta ya da şifre yanlış.',EMAIL_NOT_FOUND:'E-posta ya da şifre yanlış.',INVALID_EMAIL:'E-posta adresi hatalı yazılmış.',USER_DISABLED:'Bu hesap Firebase’de kapatılmış.',
+const hataMetni=e=>({KURAL:'Firebase izin vermedi. Kurallar yapıştırılmamış ya da hesabın öğretmen listesinde değil (rehber 5. ve 8. adım).',baglanti:'İnternet bağlantısı yok ya da ağ Firebase’i engelliyor.',birakildi:'İşlem yarıda kaldı, tekrar dene.',TOO_MANY_ATTEMPTS_TRY_LATER:'Çok fazla deneme yapıldı. Biraz bekleyip tekrar dene.',OGRETMEN_GIRISI:'Öğretmen oturumu kapandı. Yeniden giriş yap.',INVALID_LOGIN_CREDENTIALS:'E-posta ya da şifre yanlış.',INVALID_PASSWORD:'E-posta ya da şifre yanlış.',EMAIL_NOT_FOUND:'E-posta ya da şifre yanlış.',RESET_PASSWORD_EXCEED_LIMIT:'Çok fazla deneme yapıldı. Biraz bekleyip tekrar dene.',INVALID_EMAIL:'E-posta adresi hatalı yazılmış.',USER_DISABLED:'Bu hesap Firebase’de kapatılmış.',
  OPERATION_NOT_ALLOWED:'Bu giriş türü Firebase’de kapalı (rehber 3. adım).',PASSWORD_LOGIN_DISABLED:'E-posta/şifre girişi Firebase’de kapalı (rehber 3. adım).',ADMIN_ONLY_OPERATION:'Anonymous (adsız) giriş Firebase’de kapalı (rehber 3. adım).',CONFIGURATION_NOT_FOUND:'Firebase’de Authentication henüz açılmamış (rehber 3. adım).',API:'apiKey yanlış kopyalanmış (rehber 6. adım).',INVALID_API_KEY:'apiKey yanlış kopyalanmış (rehber 6. adım).',SUNUCU_404:'databaseURL yanlış ya da veritabanı açılmamış (rehber 2. ve 6. adım).'}[e&&e.kod]||'Beklenmeyen sorun: '+(e&&(e.kod||e.message)));
 
 /* ===== BULUT: ÖĞRENCİ KAYDI =====
@@ -3005,7 +3075,7 @@ const seviyeS=u=>ozetli(u)?u.oz.s:Object.keys(u.done||{}).length;
 /* Kayıtta son 40 yazmanın kimliği (yzh) durur. Yanıtı kaybolmuş bir yazma, araya başka bilgisayar girmiş olsa bile
    buradan tanınır; böylece o seviyenin elması iki kez sayılmaz. */
 const gecmis=h=>(Array.isArray(h.yzh)?h.yzh:h.yz?[h.yz]:[]).filter(x=>typeof x=='string'&&/^[a-z0-9]{4,30}$/i.test(x)).slice(-40);
-function paket(u,yz){const o=yz?{yz}:{};o.yzh=[...(u.yzh||[]),...(yz?[yz]:[])].slice(-40);for(const k of['av','gem','best','done','gb','wrongQueue','seen','own','fc','createdAt','lastPlayed','rst','mv','ist'])o[k]=u[k];let s=JSON.stringify(o);if(s.length>250000)s=JSON.stringify({...o,wrongQueue:{}});return s}
+function paket(u,yz){const o=yz?{yz}:{};o.yzh=[...(u.yzh||[]),...(yz?[yz]:[])].slice(-40);for(const k of['av','gem','best','done','gb','wrongQueue','seen','own','fc','createdAt','lastPlayed','rst','mv','ist','son'])o[k]=u[k];let s=JSON.stringify(o);if(s.length>250000)s=JSON.stringify({...o,wrongQueue:{}});return s}
 const ozet=u=>({av:u.av,p:Math.min(1e7,Math.round(Object.values(u.best).reduce((a,b)=>a+b,0))),s:Object.keys(u.done).length,t:SUNUCU});
 async function oturumAc(n,ph,arka){const k=await jeton('ogr'),r=await fb('PUT','oturum/'+k.u,{kod:SINIF,oid:n,ph},'ogr',arka);B.oturum=r.ok?n:'';return r.ok}
 function uzagiAl(n,uz){const ham=JSON.parse(uz.j),L=db.users[n],G=gecmis(ham);
@@ -3047,19 +3117,19 @@ function durum(d){B.durum=d;const s=$('#stt');if(s&&BULUT)s.textContent=st();con
 /* Sınıf listesi: herkesin yalnızca adı, avatarı, puanı ve seviye sayısı gelir; ayrıntılı kayıt gelmez */
 async function listeCek(){const[s,l]=await Promise.all([fb('GET','siniflar/'+SINIF),fb('GET','liste/'+SINIF)]);if(!s.ok)throw new AgHata('KURAL');
  if(!s.v){B.sinifYok=true;return false}B.sinifYok=false;if(!l.ok)throw new AgHata('KURAL');
- yenile();db.sinif={ad:String(s.v.ad||''),acik:s.v.acik!==false};const L=l.v||{};
+ yenile();db.sinif={ad:String(s.v.ad||''),acik:s.v.acik!==false};sinifHatirla(SINIF,db.sinif.ad);const L=l.v||{};
  for(const n of Object.keys(db.users))if(!L[n]&&n!==me)delete db.users[n];
  for(const n in L){const x=L[n];if(!oyuncuAdi(n)||!x||typeof x!='object')continue;const av=AV.includes(x.av)||SHOP_MAP[x.av]?x.av:'🐱',oz={p:+x.p||0,s:+x.s||0},t=new Date(+x.t||0).toISOString(),u=db.users[n];
   if(!u)db.users[n]=Object.assign(hazirla(n,{av,lastPlayed:t}),{taslak:1,oz});else{u.oz=oz;if(!u.kirli&&n!==me){u.av=av;u.lastPlayed=t}}}
  B.liste=Date.now();diskYaz();if(!B.dene)durum('tamam');return true}
-function listeTazele(sonra){if(!BULUT)return;clearTimeout(B.lz);const bekler=()=>!me&&['login','all'].includes(AVIEW.screen);
- listeCek().then(v=>{B.ldene=0;if(!v&&!me)return sinifSor('Bu sınıf artık yok ya da kod yanlış. Öğretmeninden kodu iste.');sonra&&sonra()})
+function listeTazele(sonra){if(!BULUT)return;clearTimeout(B.lz);const bekler=()=>!me&&AVIEW.screen=='login';
+ listeCek().then(v=>{B.ldene=0;if(!v){sinifHatirla(SINIF,null);if(!me)return sinifSor('Bu sınıf artık yok ya da kod yanlış. Öğretmeninden kodu iste.')}sonra&&sonra()})
  .catch(e=>{if(!(e instanceof AgHata))console.error(e);if(e.kod=='baglanti')durum('yok');else{const s=$('#stt');if(s)s.textContent='⚠️ '+hataMetni(e)}
   if(e.kod!='KURAL'&&bekler()){B.ldene=(B.ldene||0)+1;B.lz=setTimeout(()=>{if(bekler())listeTazele(sonra)},Math.min(30000,1500*2**B.ldene))}})}
 /* Giriş: öğrenci bu bilgisayarda daha önce oynadıysa sunucu en çok 1,2 saniye beklenir, sonra cihazdaki kayıtla
    hemen başlanır; buluttaki yenilikler gelince üstüne eklenir. Dönen: '' (girdi) ya da hata metni. */
-async function bulutGiris(n,v){const ph=sifreOz(n,v),L=db.users[n],yerel=!!L&&!L.taslak&&!!L.ph&&L.ph===ph;arkayiBirak();
- const sunucu=sirayla(async()=>{if(!(await oturumAc(n,ph,true)))return{m:'Şifre yanlış. Tekrar dene.',sifre:1};const o=await fb('GET',yolV(n),undefined,'ogr',true);if(!o.ok||!o.v)return{m:'Kayıt okunamadı. Öğretmenine haber ver.'};
+async function bulutGiris(n,v,oz){const L=db.users[n],A=oz?[oz]:sifreAday(n,v),yerel=!!L&&!L.taslak&&!!L.ph&&A.includes(L.ph);if(yerel)A.sort((a,b)=>(b===L.ph)-(a===L.ph));arkayiBirak();
+ const sunucu=sirayla(async()=>{let ph='';for(const x of A)if(await oturumAc(n,x,true)){ph=x;break}if(!ph)return{m:'Şifre yanlış. Tekrar dene.',sifre:1};const o=await fb('GET',yolV(n),undefined,'ogr',true);if(!o.ok||!o.v)return{m:'Kayıt okunamadı. Öğretmenine haber ver.'};
    uzagiAl(n,o.v);db.users[n].ph=ph;diskYaz(n);B.dene=0;durum('tamam');if(db.users[n].kirli)planla(300);return{m:''}})
   .catch(e=>{if(!(e instanceof AgHata)){console.error(e);return{m:'Kayıt okunamadı. Öğretmenine haber ver.'}}return{ag:e}});
  if(yerel){const r=await Promise.race([sunucu,sureyle(1200)]);const yok=r=>{if(r.ag.kod!='birakildi')durum('yok');if(db.users[n]&&db.users[n].kirli)planla(5000)};if(r&&!r.ag)return r.m;if(r)yok(r);
@@ -3068,9 +3138,9 @@ async function bulutGiris(n,v){const ph=sifreOz(n,v),L=db.users[n],yerel=!!L&&!L
  return hataMetni(r.ag)+' Bu oyuncu bu bilgisayarda daha önce oynamadığı için şimdi giremiyor.'}
 /* Buluttan yeni ilerleme gelince ana ekran ya da seviye listesi yenilenir; soru ekranına dokunulmaz */
 const ekranTazele=()=>{if(AVIEW.screen=='home')home();else if(AVIEW.screen=='yol')path(...AVIEW.yol)};
-async function bulutYeni(n,ham){arkayiBirak();try{if(!(await listeCek()))return'Bu sınıf artık yok.';if(Object.keys(db.users).some(k=>trLow(k)===trLow(n)))return'Bu ad az önce alındı. Başka bir ad seç.';
+async function bulutYeni(n,ham,sf){arkayiBirak();try{if(!(await listeCek()))return'Bu sınıf artık yok.';if(Object.keys(db.users).some(k=>trLow(k)===trLow(n)))return'Bu ad az önce alındı. Başka bir ad seç.';
   if(!db.sinif.acik)return'Öğretmenin bu sınıfta yeni kaydı kapatmış. Ondan açmasını iste.';
-  const u=hazirla(n,ham),ph=sifreOz(n,'123'),yz='ilk'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+  const u=hazirla(n,ham),ph=sifreOz(n,sf),yz='ilk'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
   /* Yanıt kaybolursa aynı istek yinelenir; kayıt aslında açılmışsa oturum açılabildiğinden anlaşılır */
   const r=await sirayla(async()=>{const k=await jeton('ogr'),is=()=>fb('PATCH','',{[yolS(n)]:ph,[yolL(n)]:ozet(u),[yolV(n)]:{j:paket(u,yz),v:1,t:SUNUCU},['oturum/'+k.u]:{kod:SINIF,oid:n,ph}});
    try{return await is()}catch(e){if(!(e instanceof AgHata)||e.kod!='baglanti')throw e;const y=await is();if(y.ok)return y;const o=await fb('GET',yolV(n));return{ok:!!(o.ok&&o.v&&JSON.parse(o.v.j).yz===yz)}}});
@@ -3078,73 +3148,102 @@ async function bulutYeni(n,ham){arkayiBirak();try{if(!(await listeCek()))return'
   B.oturum=n;db.users[n]=Object.assign(u,{ph,bv:1,syz:yz,yzh:[yz],gemB:0,kirli:0});diskYaz(n);return''}catch(e){return hataMetni(e)+' Yeni oyuncu açmak için bağlantı gerekir.'}}
 async function bulutSifre(n,yeni){arkayiBirak();try{return await sirayla(async()=>{const ph=sifreOz(n,yeni),k=await jeton('ogr');if(B.oturum!==n&&!(await oturumAc(n,db.users[n].ph)))return'Şifre değiştirilemedi. Çıkıp yeniden gir.';
   const r=await fb('PATCH','',{[yolS(n)]:ph,['oturum/'+k.u]:{kod:SINIF,oid:n,ph}});if(!r.ok){B.oturum='';return'Şifre değiştirilemedi. Çıkıp yeniden gir.'}db.users[n].ph=ph;diskYaz(n);return''})}catch(e){return hataMetni(e)}}
-function sinifSec(k){try{k?localStorage.setItem(SINIF_KEY,k):localStorage.removeItem(SINIF_KEY)}catch(e){}location.reload()}
-function sinifSor(not=''){AVIEW.screen='sinif';setWide(false);me=null;
- app.innerHTML=`<header class="auth-head"><div class="auth-logo" aria-hidden="true">🏝️🦜</div><h1>afi Bilgi Adası</h1></header>${not?`<p class="card no">${esc(not)}</p>`:''}<section class="auth-card"><h2 class="auth-title">🏫 Sınıf kodunu yaz</h2><p class="sub">Kodu öğretmenin verir. 6 harf ve rakamdan oluşur.</p><input id="sk" maxlength="8" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="K7M4P2" aria-label="Sınıf kodu" style="width:100%;text-align:center;font-size:30px;letter-spacing:6px;text-transform:uppercase"><p id="msg" class="msg-err" aria-live="polite"></p><button type="button" class="big" id="sg">🚀 Sınıfa gir</button></section><button type="button" class="btn-sec" id="sy">🏠 Kodum yok, bu cihazda oynayacağım</button><button type="button" class="chip-btn" id="ogr-git" style="margin-top:12px">👩‍🏫 Öğretmen</button><p class="st-pill" style="font-size:12px;opacity:.8">afi Bilgi Adası v${SURUM} · Bu bir eğitim projesidir, MEB’in resmî uygulaması değildir.</p>`;
- const git=async()=>{const k=kodDuzelt($('#sk').value),m=$('#msg');if(!kodOk(k))return m.textContent='Kod 6 harf ve rakamdan oluşur. 0 ve 1 kullanılmaz.';$('#sg').disabled=true;m.textContent='Sınıf aranıyor…';
-  try{const r=await fb('GET','siniflar/'+k);if(r.ok&&r.v)return sinifSec(k);m.textContent=r.ok?'Bu kodla sınıf bulunamadı. Harfleri kontrol et.':'Veritabanı izin vermedi. Öğretmen: kuralları kontrol et (#kurulum).'}catch(e){m.textContent=hataMetni(e)}if($('#sg'))$('#sg').disabled=false};
- $('#sg').onclick=git;$('#sk').onkeydown=e=>{if(e.key=='Enter')git()};$('#sy').onclick=()=>sinifSec('YEREL');$('#ogr-git').onclick=ogretmeneGit}
-const ogretmeneGit=()=>{if(location.hash=='#ogretmen')teacher();else location.hash='#ogretmen'};
-
-/* ===== BULUT: ÖĞRETMEN ===== */
-const P={kod:'',siniflar:{},users:{},q:'',not:''};
-const pfb=(m,y,g)=>fb(m,y,g,'ogrt'),emin=(b,fn)=>{if(b.dataset.s!='1'){b.dataset.s='1';b.textContent='Emin misin? Tekrar dokun';return}fn()};
+/* ===== ÖĞRETMEN: BULUTTAKİ SINIFLAR ===== */
+const P={kod:'',siniflar:{},users:{}},PANEL_KEY='afiBilgiAdasi_panel';
+/* Sayfa yenilenince öğretmen aynı sınıfa ve sekmeye döner. Sekme kapanınca ya da çıkışta silinir. */
+const panelHatirla=()=>{if(BULUT_HAZIR&&KIMLIK.ogrt)try{sessionStorage.setItem(PANEL_KEY,JSON.stringify({k:P.kod,s:PT.sekme}))}catch(e){}};
+const pfb=(m,y,g)=>fb(m,y,g,'ogrt'),pYaz=async(m,y,g)=>{if(!(await pfb(m,y,g)).ok)throw new AgHata('KURAL')};
 const kopyala=async(m,b)=>{let ok=false;try{await navigator.clipboard.writeText(m);ok=true}catch(e){const t=document.createElement('textarea');t.value=m;document.body.append(t);t.select();try{ok=document.execCommand('copy')}catch(x){}t.remove()}if(b){const e=b.textContent;b.textContent=ok?'✅ Kopyalandı':'Kopyalanamadı';setTimeout(()=>b.textContent=e,1800)}};
-function bulutOgretmen(not=''){setWide(false);AVIEW.screen='teacher';P.kod='';
- app.innerHTML=`<h2>👩‍🏫 Öğretmen girişi</h2><p class="sub">Firebase’de eklediğin öğretmen hesabıyla gir.</p><input id="em" type="email" autocomplete="username" placeholder="E-posta" style="width:100%"><input id="pw" type="password" autocomplete="current-password" placeholder="Şifre" style="width:100%"><p id="msg" class="msg-err" aria-live="polite">${esc(not)}</p><button class="big" id="in">Gir</button><button class="big" id="back">Geri</button><div class="chips" style="margin-top:12px"><button type="button" class="chip-btn" id="kr">🔌 Bağlantı denetimi</button>${SINIF=='YEREL'?'<button type="button" class="chip-btn" id="yr">💾 Bu cihazdaki kayıtlar</button>':''}</div>`;
- $('#back').onclick=leave;$('#kr').onclick=()=>location.hash='#kurulum';if($('#yr'))$('#yr').onclick=()=>yerelOgretmen();
- const gir=async()=>{const m=$('#msg'),em=$('#em').value.trim(),pw=$('#pw').value;if(!em||!pw)return m.textContent='E-posta ve şifreyi yaz.';$('#in').disabled=true;m.textContent='Giriliyor…';
+const ogrtCikis=()=>{kimlikSil('ogrt');try{sessionStorage.removeItem(PANEL_KEY)}catch(e){}P.kod='';P.siniflar={};P.users={};leave()};
+function bulutOgretmen(not=''){setWide(false);AVIEW.screen='teacher';P.kod='';let v=null;try{v=!not&&sessionStorage.getItem('afiBilgiAdasi_kimlik_ogrt')}catch(e){}
+ if(v){app.innerHTML=`${ust('Geri',0)}<div class="empty-box">⏳ Panel açılıyor…</div>`;ustBagla(leave);return void ogretmenAc().catch(e=>{if(AVIEW.screen=='teacher')bulutOgretmen(hataMetni(e))})}
+ app.innerHTML=`${ust('Geri',0)}<form class="auth-card" id="gf" novalidate><h1 class="baslik">👩‍🏫 Öğretmen girişi</h1><p class="sub">Firebase’de eklediğin öğretmen hesabıyla gir.</p><input id="em" type="email" autocomplete="username" placeholder="E-posta" aria-label="E-posta" style="width:100%"><input id="pw" type="password" autocomplete="current-password" placeholder="Şifre" aria-label="Şifre" style="width:100%"><p id="msg" class="msg-err" aria-live="polite">${esc(not)}</p><button type="submit" class="big" id="in">Giriş yap</button><button type="button" class="yazi-b" id="su">Şifremi unuttum ya da değiştireceğim</button></form><p class="sub">Öğrenci misin? <b>← Geri</b> düğmesine dokun.</p><div class="chips"><button type="button" class="chip-btn" id="kr">🔌 Bağlantı denetimi</button>${SINIF=='YEREL'?'<button type="button" class="chip-btn" id="yr">💻 Bu bilgisayardaki kodsuz oyuncular</button>':''}</div>`;
+ ustBagla(leave);$('#kr').onclick=()=>kurulum(()=>bulutOgretmen());if($('#yr'))$('#yr').onclick=()=>yerelOgretmen();const m=$('#msg');
+ $('#gf').onsubmit=async e=>{e.preventDefault();const em=$('#em').value.trim(),pw=$('#pw').value,b=$('#in');if(b.disabled)return;if(!em||!pw)return m.textContent='E-posta ve şifreyi yaz.';b.disabled=true;m.textContent='Giriliyor…';
   try{const r=await fbHam('https://identitytoolkit.googleapis.com/v1/accounts:signInWithPassword?key='+FB_KEY,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email:em,password:pw,returnSecureToken:true})});if(r.s!=200)throw new AgHata(hataAdi(r));
-   kimlikKoy('ogrt',r.j.idToken,r.j.refreshToken,r.j.localId,+r.j.expiresIn||3600);await ogretmenAc()}catch(e){if($('#in')){$('#in').disabled=false;$('#msg').textContent=hataMetni(e)}}};
- $('#in').onclick=gir;app.querySelectorAll('input').forEach(i=>i.onkeydown=e=>{if(e.key=='Enter')gir()});$('#em').focus();
- if(!not){let v=null;try{v=sessionStorage.getItem('afiBilgiAdasi_kimlik_ogrt')}catch(e){}if(v)ogretmenAc().catch(e=>{if($('#msg'))$('#msg').textContent=hataMetni(e)})}}
+   kimlikKoy('ogrt',r.j.idToken,r.j.refreshToken,r.j.localId,+r.j.expiresIn||3600);await ogretmenAc()}catch(x){if($('#in')===b){b.disabled=false;m.textContent=hataMetni(x)}}};
+ /* Firebase, öğretmenin e-postasına yeni şifre bağlantısı gönderir */
+ $('#su').onclick=async e=>{const em=$('#em').value.trim(),b=e.target;if(!/^\S+@\S+\.\S+$/.test(em)){m.textContent='Önce yukarıya e-posta adresini yaz, sonra buna yeniden dokun.';return $('#em').focus()}b.disabled=true;m.textContent='Gönderiliyor…';
+  try{const r=await fbHam('https://identitytoolkit.googleapis.com/v1/accounts:sendOobCode?key='+FB_KEY,{method:'POST',headers:{'content-type':'application/json','X-Firebase-Locale':'tr'},body:JSON.stringify({requestType:'PASSWORD_RESET',email:em})});if(r.s!=200)throw new AgHata(hataAdi(r));m.textContent='✅ Bağlantı gönderildi. E-postanı aç, yeni şifreni oradan belirle. Gelmezse adresi ve gereksiz (spam) klasörünü kontrol et.'}catch(x){m.textContent=x.kod=='EMAIL_NOT_FOUND'?'Bu e-postayla kayıtlı öğretmen yok.':hataMetni(x)}b.disabled=false};
+ $('#em').focus()}
 async function ogretmenAc(){const k=await jeton('ogrt'),r=await pfb('GET','ogretmenler/'+k.u);if(!r.ok)throw new AgHata('KURAL');
- if(r.v===null||r.v===undefined)return ogretmenDegil(k.u);await sinifListesi()}
-function ogretmenDegil(uid){setWide(false);app.innerHTML=`<h2>🔑 Son bir adım kaldı</h2><div class="card" style="text-align:left"><p>Hesabın doğru, ama henüz öğretmen listesinde değil. Bunu yalnızca sen, Firebase ekranından ekleyebilirsin:</p><ol style="padding-left:22px;line-height:1.6"><li>Firebase’de <b>Realtime Database &gt; Data</b> sekmesini aç.</li><li>En üstteki satırın yanındaki <b>+</b> işaretine bas, anahtara <b>ogretmenler</b> yaz.</li><li>O satırın yanındaki <b>+</b> işaretine bas. Anahtara aşağıdaki kodu yapıştır, değere <b>true</b> yaz, ekle.</li></ol><p style="word-break:break-all;font-family:monospace;font-size:18px;text-align:center" id="uid">${esc(uid)}</p></div><button class="big" id="kp">📋 Kodu kopyala</button><button class="big" id="td">🔄 Ekledim, tekrar dene</button><button class="big" id="ck">Çıkış</button><p id="msg" class="msg-err" aria-live="polite"></p>`;
- $('#kp').onclick=e=>kopyala(uid,e.target);$('#ck').onclick=()=>{kimlikSil('ogrt');leave()};$('#td').onclick=()=>{$('#msg').textContent='Bakılıyor…';ogretmenAc().then(()=>{if($('#uid'))$('#msg').textContent='Henüz listede görünmüyor. Kodu ve “ogretmenler” yazımını kontrol et.'}).catch(e=>$('#msg').textContent=hataMetni(e))}}
-const ogrtHata=e=>{if(e&&e.kod=='OGRETMEN_GIRISI')return bulutOgretmen(hataMetni(e));P.not='⚠️ '+hataMetni(e);P.kod?sinifPaneli():sinifListesiCiz()};
-async function sinifListesi(){const r=await pfb('GET','siniflar');if(!r.ok)throw new AgHata('KURAL');P.siniflar=r.v||{};P.kod='';sinifListesiCiz()}
-function pNot(){const n=P.not;P.not='';return n?`<p class="card sel" style="font-weight:700">${esc(n)}</p>`:''}
-function sinifListesiCiz(){setWide(true);AVIEW.screen='panel';const L=Object.entries(P.siniflar).sort((a,b)=>String(a[1].ad).localeCompare(String(b[1].ad),'tr'));
- app.innerHTML=`<h2>🏫 Sınıflarım</h2>${pNot()}<div id="sl">${L.length?L.map(([k,s])=>`<div class="card row" style="align-items:center;gap:10px"><span style="text-align:left"><b>${esc(s.ad)}</b><br><span class="muted">Kod: <b style="letter-spacing:2px">${esc(k)}</b>${s.acik===false?' · 🔒 yeni kayıt kapalı':''}</span></span><button type="button" class="chip-btn sel" data-ac="${esc(k)}">Aç</button></div>`).join(''):'<div class="empty-box">Henüz sınıf yok. İlk sınıfını aşağıdan aç.</div>'}</div><div class="card"><h3 style="margin:0 0 4px">➕ Yeni sınıf</h3><div class="t-row" style="justify-content:center"><input id="ya" maxlength="40" placeholder="Ör. Cumartesi Sabah" style="flex:1;min-width:150px"><button type="button" id="ye">Sınıf aç</button></div><p id="msg" class="msg-err" aria-live="polite"></p></div><div class="chips"><button type="button" class="chip-btn" id="kr">🔌 Bağlantı denetimi</button></div><button class="big" id="ck">Öğretmen çıkışı</button>`;
- app.querySelectorAll('[data-ac]').forEach(b=>b.onclick=()=>{b.disabled=true;sinifAc(b.dataset.ac).catch(ogrtHata)});
- $('#ye').onclick=async()=>{const ad=$('#ya').value.trim().replace(/\s+/g,' ');if(!ad)return $('#msg').textContent='Sınıfa bir ad yaz.';$('#ye').disabled=true;
-  try{for(let i=0;i<6;i++){const k=[...crypto.getRandomValues(new Uint32Array(6))].map(x=>KOD_ABC[x%KOD_ABC.length]).join('');if(P.siniflar[k])continue;const r=await pfb('PUT','siniflar/'+k,{ad,acik:true,olus:SUNUCU});if(!r.ok)throw new AgHata('KURAL');P.siniflar[k]={ad,acik:true};return await sinifAc(k)}}catch(e){ogrtHata(e)}};
- $('#kr').onclick=()=>location.hash='#kurulum';$('#ck').onclick=()=>{kimlikSil('ogrt');leave()}}
-async function sinifAc(k){const[v,s]=await Promise.all([pfb('GET','veri/'+k),pfb('GET','sifre/'+k)]);if(!v.ok||!s.ok)throw new AgHata('KURAL');P.kod=k;P.users={};
- for(const n in v.v||{})if(oyuncuAdi(n))try{const u=temizOyuncu(n,JSON.parse(v.v[n].j));u.ph=String((s.v||{})[n]||'');P.users[n]=u}catch(e){console.error('Kayıt okunamadı:',n,e)}
- sinifPaneli()}
+ if(r.v===null||r.v===undefined)return ogretmenDegil(k.u);const s=await pfb('GET','siniflar');if(!s.ok)throw new AgHata('KURAL');P.siniflar=s.v||{};
+ let h=null;try{h=JSON.parse(sessionStorage.getItem(PANEL_KEY))}catch(e){}if(h&&h.k&&P.siniflar[h.k])return sinifAc(h.k,h.s);sinifListesiCiz()}
+function ogretmenDegil(uid){setWide(false);app.innerHTML=`${pUst('')}<h1 class="baslik">🔑 Son bir adım kaldı</h1><div class="card" style="text-align:left"><p>Hesabın doğru, ama henüz öğretmen listesinde değil. Bunu yalnızca sen, Firebase ekranından ekleyebilirsin:</p><ol style="padding-left:22px;line-height:1.6"><li>Firebase’de <b>Realtime Database &gt; Data</b> sekmesini aç.</li><li>En üstteki satırın yanındaki <b>+</b> işaretine bas, anahtara <b>ogretmenler</b> yaz.</li><li>O satırın yanındaki <b>+</b> işaretine bas. Anahtara aşağıdaki kodu yapıştır, değere <b>true</b> yaz, ekle.</li></ol><p style="word-break:break-all;font-family:monospace;font-size:18px;text-align:center" id="uid">${esc(uid)}</p></div><button type="button" class="big" id="kp">📋 Kodu kopyala</button><button type="button" class="big" id="td">🔄 Ekledim, tekrar dene</button><p id="msg" class="msg-err" aria-live="polite"></p>`;
+ geriKur(null);$('#kp').onclick=e=>kopyala(uid,e.target);$('#ck').onclick=ogrtCikis;$('#td').onclick=()=>{$('#msg').textContent='Bakılıyor…';ogretmenAc().then(()=>{if($('#uid'))$('#msg').textContent='Henüz listede görünmüyor. Kodu ve “ogretmenler” yazımını kontrol et.'}).catch(e=>{if($('#msg'))$('#msg').textContent=hataMetni(e)})}}
+const ogrtHata=e=>{if(!(e instanceof AgHata))console.error(e);if(e&&e.kod=='OGRETMEN_GIRISI')return bulutOgretmen(hataMetni(e));PT.not='⚠️ '+hataMetni(e);P.kod?sinifPaneli():sinifListesiCiz()};
+const sinifLinki=k=>`${location.origin}${location.pathname}?sinif=${k}`,yolP=(t,n)=>`${t}/${P.kod}/${n}`;
+/* Yeni sınıf kodu: 3 ünsüz harf + 3 rakam (KTB 482). Okuması ve yazması kolaydır; sözcük oluşmaz, 0-O ve 1-I karışmaz.
+   Kısaltma olarak bilinen üçlüler kullanılmaz. Eski biçimdeki kodlar geçerliliğini korur. */
+const KOD_OLMAZ=/PYD|YPG|CHP|MHP|HDP|DSP|BDP|DBP|TKP|DTP|SHP|HKP/;
+const kodUret=()=>{for(;;){const s=[...crypto.getRandomValues(new Uint32Array(6))],h=[...'BCDFGHJKLMNPRSTVYZ'];let k='';for(let i=0;i<3;i++)k+=h.splice(s[i]%h.length,1)[0];if(KOD_OLMAZ.test(k))continue;for(let i=3;i<6;i++)k+='23456789'[s[i]%8];if(!P.siniflar[k])return k}};
+function sinifListesiCiz(){setWide(true);AVIEW.screen='panel';P.kod='';panelHatirla();const L=Object.entries(P.siniflar).sort((a,b)=>String(a[1].ad).localeCompare(String(b[1].ad),'tr',{numeric:true}));
+ app.innerHTML=`${pUst('')}<h1 class="baslik">🏫 Sınıflarım</h1>${pNot()}<div id="sl">${L.length?L.map(([k,s])=>`<div class="card sinif-k"><b class="s-ad">${esc(s.ad)}</b><p class="sub">Kod: <b>${kodYaz(esc(k))}</b> · <span data-say="${esc(k)}">…</span>${s.acik===false?' · 🔒 yeni kayıt kapalı':''}</p><div class="t-row orta"><button type="button" class="chip-btn sel" data-ac="${esc(k)}">👥 Öğrenciler</button><button type="button" class="chip-btn" data-rap="${esc(k)}">📊 Rapor</button><button type="button" class="chip-btn" data-tah="${esc(k)}">📺 Kodu göster</button></div></div>`).join(''):'<div class="empty-box">👋 Henüz sınıfın yok. Aşağıya bir ad yaz, ilk sınıfını aç.</div>'}</div><div class="card"><h3 style="margin:0 0 4px">➕ Yeni sınıf aç</h3><div class="t-row orta"><input id="ya" maxlength="40" placeholder="Ör. 3-A ya da Cumartesi Sabah" aria-label="Yeni sınıfın adı" style="flex:1;min-width:170px"><button type="button" id="ye">Sınıfı aç</button></div><p id="msg" class="msg-err" aria-live="polite"></p></div><button type="button" class="yazi-b" id="kr">🔌 Bağlantı denetimi</button>`;
+ const git=(a,f)=>app.querySelectorAll(`[data-${a}]`).forEach(b=>b.onclick=()=>f(b.dataset[a],b)),ac=s=>(k,b)=>{b.disabled=true;sinifAc(k,s).catch(ogrtHata)};
+ git('ac',ac('ogr'));git('rap',ac('rapor'));git('tah',k=>tahta(k,P.siniflar[k].ad,sinifListesiCiz));geriKur(null);
+ const yeni=async()=>{const ad=$('#ya').value.trim().replace(/\s+/g,' '),b=$('#ye');if(b.disabled)return;if(!ad)return $('#msg').textContent='Sınıfa bir ad yaz.';b.disabled=true;$('#msg').textContent='Açılıyor…';
+  try{const k=kodUret();await pYaz('PUT','siniflar/'+k,{ad,acik:true,olus:SUNUCU});P.siniflar[k]={ad,acik:true};P.kod=k;P.users={};ptSifirla('kod');PT.not=`✅ ${ad} açıldı. Şimdi kodu öğrencilere göster.`;sinifPaneli()}catch(e){ogrtHata(e)}};
+ $('#ye').onclick=yeni;$('#ya').onkeydown=e=>{if(e.key==='Enter')yeni()};$('#kr').onclick=()=>kurulum(sinifListesiCiz);$('#ck').onclick=ogrtCikis;ekranDegisti();
+ /* Öğrenci sayıları arkadan gelir, sayfayı bekletmez */
+ for(const[k]of L)pfb('GET','liste/'+k).then(r=>{const s=app.querySelector(`[data-say="${k}"]`);if(s)s.textContent=r.ok?`${Object.keys(r.v||{}).length} öğrenci`:''}).catch(()=>{const s=app.querySelector(`[data-say="${k}"]`);if(s)s.textContent=''})}
+async function sinifYukle(k){const[v,s]=await Promise.all([pfb('GET','veri/'+k),pfb('GET','sifre/'+k)]);if(!v.ok||!s.ok)throw new AgHata('KURAL');const U_={};
+ for(const n in v.v||{})if(oyuncuAdi(n))try{const u=temizOyuncu(n,JSON.parse(v.v[n].j));u.ph=String((s.v||{})[n]||'');U_[n]=u}catch(e){console.error('Kayıt okunamadı:',n,e)}
+ P.users=U_}
+async function sinifAc(k,sekme='ogr'){await sinifYukle(k);P.kod=k;ptSifirla(sekme);sinifPaneli();scrollTo(0,0)}
 async function ogrtGuncelle(n,fn){for(let i=0;i<5;i++){const r=await pfb('GET',yolP('veri',n));if(!r.ok||!r.v)return false;const ham=JSON.parse(r.v.j),u=temizOyuncu(n,ham);u.yzh=gecmis(ham);fn(u);const y=await pfb('PATCH','',{[yolP('veri',n)]:{j:paket(u),v:r.v.v+1,t:SUNUCU},[yolP('liste',n)]:ozet(u)});if(y.ok)return true}return false}
-const yolP=(t,n)=>`${t}/${P.kod}/${n}`,sinifLinki=k=>`${location.origin}${location.pathname}?sinif=${k}`;
-function sinifPaneli(){setWide(true);AVIEW.screen='panel';const k=P.kod,s=P.siniflar[k]||{ad:k},N=Object.keys(P.users).length;
- /* yerel verilirse bütün sınıf yeniden indirilmez, yalnızca değişen öğrenci güncellenir */
- const yap=(f,m,yerel)=>async()=>{app.querySelectorAll('button').forEach(b=>b.disabled=true);try{const r=await f();if(r===false)throw new AgHata('KURAL');P.not=typeof r=='string'?r:m;if(yerel){yerel();if(P.kod===k)sinifPaneli()}else await sinifAc(k)}catch(e){ogrtHata(e)}};
- app.innerHTML=`<div class="top-bar"><button type="button" class="nav-btn" id="gr">← Sınıflar</button><h2>${esc(s.ad)}</h2><button type="button" class="nav-btn" id="tz" aria-label="Yenile">🔄</button></div>${pNot()}<div class="card"><p class="sub" style="margin:0">Sınıf kodu</p><p style="font-size:40px;font-weight:900;letter-spacing:8px;margin:2px 0 8px" id="kd">${esc(k)}</p><div class="t-row" style="justify-content:center"><button type="button" id="bk">🔗 Bağlantıyı kopyala</button><button type="button" id="by">📺 Tahtada göster</button><button type="button" id="ak">${s.acik===false?'🔓 Yeni kaydı aç':'🔒 Yeni kaydı kapat'}</button></div><p class="sub" style="margin:8px 0 0">${s.acik===false?'Yeni öğrenci eklenemiyor; kayıtlı olanlar girebilir.':'Kodu bilen herkes yeni oyuncu açabilir. Herkes kaydolunca kapat.'}</p></div>
- <div class="card"><h3 style="margin:0 0 4px">💾 Yedek</h3><p class="sub">Kayıtlar Firebase’de durur. Yine de ayda bir yedek indir.</p><div class="t-row" style="justify-content:center"><button type="button" id="yi">⬇️ Yedek indir</button><button type="button" id="yy">⬆️ Yedek yükle</button><input type="file" id="yf" accept=".json,application/json" hidden></div><div id="ym" aria-live="polite"></div></div>
- <div class="auth-card"><div class="srch-wrap" style="margin:0"><span class="srch-ico" aria-hidden="true">🔍</span><input id="tsrch" class="srch-inp" type="search" placeholder="Öğrenci ara..." value="${esc(P.q)}" autocomplete="off"></div><p class="sub" id="tmeta" style="margin:8px 0 0"></p><button type="button" class="chip-btn sel" id="srp" style="margin-top:8px">📊 Sınıf raporu</button></div><div id="tlist"></div>
- <button class="big" id="rs">Puanları sıfırla</button><button class="big" id="ss">🗑 Sınıfı sil</button>`;
- $('#gr').onclick=()=>sinifListesi().catch(ogrtHata);$('#tz').onclick=()=>sinifAc(k).catch(ogrtHata);$('#bk').onclick=e=>kopyala(sinifLinki(k),e.target);$('#srp').onclick=()=>sinifRaporu(P.users,s.ad||k,()=>sinifPaneli());
- $('#by').onclick=()=>{app.innerHTML=`<div style="text-align:center"><h2>${esc(s.ad)}</h2><p style="font-size:22px">Siteyi aç, sınıf kodunu yaz:</p><p style="font-size:22px;word-break:break-all"><b>${esc(location.host+location.pathname)}</b></p><p style="font-size:min(17vw,170px);font-weight:900;letter-spacing:.12em;margin:10px 0">${esc(k)}</p><button class="big" id="gr2">Geri</button></div>`;$('#gr2').onclick=sinifPaneli};
- $('#ak').onclick=yap(async()=>{const a=s.acik===false,r=await pfb('PUT',`siniflar/${k}/acik`,a);if(r.ok)s.acik=a;return r.ok},s.acik===false?'🔓 Yeni kayıt açıldı.':'🔒 Yeni kayıt kapatıldı.',()=>{});
- $('#yi').onclick=()=>{yedekDosyasi(P.users,s.ad);const m=$('#ym');m.innerHTML='<p class="sub">✅ Yedek dosyası indirildi.</p>'};$('#yy').onclick=()=>$('#yf').click();
- $('#yf').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{const t=String(r.result),g=t.length<2e7?yedekOku(t):null,y=$('#ym');if(!g)return y.innerHTML='<p class="msg-err">Bu dosyada Bilgi Adası kaydı bulunamadı.</p>';const v=Object.keys(g),es=n=>Object.keys(P.users).find(x=>trLow(x)===trLow(n)),mev=v.filter(es).length;
-  y.innerHTML=`<p class="sub" style="margin-top:8px">${esc(f.name)}: <b>${v.length}</b> oyuncu (${v.length-mev} yeni, ${mev} mevcut). Mevcut oyuncularda her seviyenin iyi olan sonucu kalır.</p><button type="button" class="chip-btn sel" id="yb">✅ Birleştir</button>`;
-  $('#yb').onclick=yap(async()=>{let ek=0,bi=0,ol=0;for(const n of v){const e=es(n);if(e){(await ogrtGuncelle(e,u=>birlestir(u,g[n])))?bi++:ol++}else{const u=g[n],r=await pfb('PATCH','',{[yolP('sifre',n)]:u.ph||sifreOz(n,'123'),[yolP('liste',n)]:ozet(u),[yolP('veri',n)]:{j:paket(u),v:1,t:SUNUCU}});r.ok?ek++:ol++}}return`✅ ${ek} oyuncu eklendi, ${bi} oyuncu birleştirildi.${ol?` ⚠️ ${ol} oyuncu yazılamadı.`:''}`})};r.readAsText(f);e.target.value=''};
- $('#rs').onclick=e=>emin(e.target,yap(async()=>{const t=Date.now();let ol=0;for(const n in P.users)if(!(await ogrtGuncelle(n,u=>{u.best={};u.gb={};u.rst=t})))ol++;return ol?`⚠️ ${ol} oyuncuda sıfırlanamadı, tekrar dene.`:'✅ Puanlar sıfırlandı.'}));
- $('#ss').onclick=e=>emin(e.target,async()=>{try{const r=await pfb('PATCH','',{['siniflar/'+k]:null,['liste/'+k]:null,['sifre/'+k]:null,['veri/'+k]:null});if(!r.ok)throw new AgHata('KURAL');P.not=`${s.ad} sınıfı silindi.`;await sinifListesi()}catch(x){ogrtHata(x)}});
- const paint=()=>{const L=filterPlayers(P.q,P.users).sort((a,b)=>a[0].localeCompare(b[0],'tr'));$('#tmeta').textContent=`${L.length} öğrenci gösteriliyor (toplam ${N})`;
-  $('#tlist').innerHTML=L.length?L.map(([id,u])=>ogrKart(id,u)).join(''):`<div class="empty-box">${N?'Eşleşen öğrenci yok.':'Bu sınıfta henüz öğrenci yok. Kodu paylaş, öğrenciler kendileri kaydolsun.'}</div>`;
-  const kim=b=>b.closest('[data-card]').dataset.card,li=$('#tlist');
-  li.querySelectorAll('.rp').forEach(b=>b.onclick=()=>{const id=kim(b);if(P.users[id])raporEkrani(id,P.users[id],()=>sinifPaneli(),s.ad)});
-  li.querySelectorAll('.sv').forEach(b=>b.onclick=()=>{const id=kim(b),v=b.closest('[data-card]').querySelector('.np').value;if(v.length<3){P.not='Şifre en az 3 karakter olmalı.';return sinifPaneli()}yap(async()=>(await pfb('PUT',yolP('sifre',id),sifreOz(id,v))).ok,`✅ ${id} için şifre değiştirildi.`,()=>P.users[id].ph=sifreOz(id,v))()});
-  li.querySelectorAll('.r1').forEach(b=>b.onclick=()=>{const id=kim(b);emin(b,yap(async()=>(await pfb('PUT',yolP('sifre',id),sifreOz(id,'123'))).ok,`✅ ${id} için şifre 123 yapıldı.`,()=>P.users[id].ph=sifreOz(id,'123')))});
-  li.querySelectorAll('.del').forEach(b=>b.onclick=()=>{const id=kim(b);emin(b,yap(async()=>(await pfb('PATCH','',{[yolP('sifre',id)]:null,[yolP('liste',id)]:null,[yolP('veri',id)]:null})).ok,`${id} silindi.`,()=>delete P.users[id]))})};
- paint();$('#tsrch').oninput=e=>{P.q=e.target.value;paint()}}
+const bulutPanel=()=>{const k=P.kod,s=P.siniflar[k]||(P.siniflar[k]={ad:kodYaz(k),acik:true});return{get ad(){return s.ad},kod:k,get acik(){return s.acik!==false},geriAd:'Sınıflarım',geri:sinifListesiCiz,cikis:ogrtCikis,sekmeler:['ogr','rapor','kod','ayar'],users:()=>P.users,hala:()=>P.kod===k&&AVIEW.screen=='panel',hata:ogrtHata,
+ async yenile(){await sinifYukle(k);return''},
+ async sifre123(id){const h=sifreOz(id,'123');await pYaz('PUT',yolP('sifre',id),h);P.users[id].ph=h;return`✅ ${id} için şifre 123 yapıldı.`},
+ async sil(id){await pYaz('PATCH','',{[yolP('sifre',id)]:null,[yolP('liste',id)]:null,[yolP('veri',id)]:null});delete P.users[id];return`✅ ${id} silindi.`},
+ async ekle(L){const g={},Y={},t=new Date().toISOString();for(const n of L){const h=sifreOz(n,'123'),u=Y[n]=Object.assign(hazirla(n,{av:mix(AV)[0],createdAt:t}),{ph:h});g[yolP('sifre',n)]=h;g[yolP('liste',n)]=ozet(u);g[yolP('veri',n)]={j:paket(u),v:1,t:SUNUCU}}await pYaz('PATCH','',g);Object.assign(P.users,Y)},
+ async puan(){const t=Date.now();let ol=0;for(const n in P.users)if(!(await ogrtGuncelle(n,u=>{u.best={};u.gb={};u.rst=t})))ol++;await sinifYukle(k);return ol?`⚠️ ${ol} oyuncuda sıfırlanamadı, tekrar dene.`:'✅ Puanlar sıfırlandı.'},
+ async kayit(){const a=s.acik===false;await pYaz('PUT',`siniflar/${k}/acik`,a);s.acik=a;return a?'🔓 Yeni kayıt açıldı.':'🔒 Yeni kayıt kapatıldı.'},
+ async adDegis(ad){await pYaz('PUT',`siniflar/${k}/ad`,ad);s.ad=ad;return'✅ Sınıfın adı değişti.'},
+ async sinifSil(){await pYaz('PATCH','',{['siniflar/'+k]:null,['liste/'+k]:null,['sifre/'+k]:null,['veri/'+k]:null});delete P.siniflar[k];sinifHatirla(k,null);PT.not=`✅ ${s.ad} sınıfı silindi.`;sinifListesiCiz()},
+ async birlestir(g){let ek=0,bi=0,ol=0;for(const n in g){const e=Object.keys(P.users).find(x=>trLow(x)===trLow(n));if(e){(await ogrtGuncelle(e,u=>birlestir(u,g[n])))?bi++:ol++}else{const u=g[n],r=await pfb('PATCH','',{[yolP('sifre',n)]:u.ph||sifreOz(n,'123'),[yolP('liste',n)]:ozet(u),[yolP('veri',n)]:{j:paket(u),v:1,t:SUNUCU}});r.ok?ek++:ol++}}await sinifYukle(k);return`✅ ${ek} oyuncu eklendi, ${bi} oyuncu birleştirildi.${ol?` ⚠️ ${ol} oyuncu yazılamadı.`:''}`},
+ yedek:()=>yedekDosyasi(P.users,s.ad)}};
+function sinifPaneli(){panelCiz(bulutPanel())}
+/* Projeksiyon ya da akıllı tahta için: site adresi, kod ve karekod büyük yazılır */
+function tahta(k,ad,don){const link=sinifLinki(k),q=kareKod(link);AVIEW.screen='tahta';setWide(true);
+ app.innerHTML=`<div class="tahta" id="tahta"><button type="button" class="nav-btn" id="gr2">✕ Kapat</button><h1>🏫 ${esc(ad)}</h1><div class="th-g"><ol><li><b>Siteyi aç</b><span class="th-site">${esc(siteAdi())}</span></li><li><b>Sınıf kodunu yaz</b><span class="th-kod">${kodYaz(esc(k))}</span></li><li><b>Adına dokun</b><span>Adın yoksa: ➕ İlk kez oynuyorum</span></li></ol>${q?`<div class="th-qr">${q}<p>📷 Tablet ya da telefonla okut</p></div>`:''}</div></div>`;
+ const kapat=()=>{removeEventListener('keydown',tus);don()},tus=e=>{if(e.key==='Escape'&&$('#tahta'))kapat()};addEventListener('keydown',tus);$('#gr2').onclick=kapat;geriKur(kapat);ekranDegisti();$('#gr2').focus()}
+
+/* ===== KAREKOD (QR) =====
+   Sınıf bağlantısını karekoda çevirir ve SVG olarak çizer. İnternet ya da hazır kütüphane kullanmaz.
+   Sürüm 1–6, hata düzeltme düzeyi M, en çok 106 bayt. Daha uzun yazıda '' döner. */
+function kareKod(yazi){
+ const veri=[...new TextEncoder().encode(yazi)],T=[[16,1,10],[28,1,16],[44,1,26],[64,2,18],[86,2,24],[108,4,16]],s=T.findIndex(t=>veri.length+2<=t[0]);if(s<0)return'';
+ const[kap,blok,ek]=T[s],N=21+4*s,bit=[],koy=(x,n)=>{for(let i=n-1;i>=0;i--)bit.push(x>>i&1)};
+ /* 1) Veri: bayt kipi, uzunluk, içerik, sonlandırıcı, dolgu */
+ koy(4,4);koy(veri.length,8);veri.forEach(x=>koy(x,8));koy(0,4);
+ const b=[];for(let i=0;i<bit.length;i+=8)b.push(parseInt(bit.slice(i,i+8).join(''),2));for(let i=0;b.length<kap;i++)b.push(i%2?17:236);
+ /* 2) Hata düzeltme (Reed–Solomon): karekodun bir kısmı kirlense de okunur */
+ const E=[],L=[];for(let i=0,x=1;i<255;i++){E[i]=x;L[x]=i;x<<=1;if(x>255)x^=285}const carp=(a,c)=>a&&c?E[(L[a]+L[c])%255]:0;
+ let g=[1];for(let i=0;i<ek;i++){const y=Array(g.length+1).fill(0);g.forEach((c,j)=>{y[j]^=c;y[j+1]^=carp(c,E[i])});g=y}
+ const kalan=d=>{const r=[...d,...Array(ek).fill(0)];for(let i=0;i<d.length;i++){const k=r[i];if(k)g.forEach((c,j)=>{r[i+j]^=carp(c,k)})}return r.slice(d.length)};
+ const n=kap/blok,B=[...Array(blok)].map((_,i)=>b.slice(i*n,(i+1)*n)),H=B.map(kalan),D_=[];for(let i=0;i<n;i++)B.forEach(x=>D_.push(x[i]));for(let i=0;i<ek;i++)H.forEach(x=>D_.push(x[i]));
+ /* 3) Sabit desenler: köşe kareleri, hizalama karesi, kesikli çizgiler */
+ const M=[...Array(N)].map(()=>Array(N).fill(0)),F=[...Array(N)].map(()=>Array(N).fill(false)),sab=(y,x,v)=>{if(y>=0&&x>=0&&y<N&&x<N){M[y][x]=v?1:0;F[y][x]=true}};
+ for(let i=0;i<N;i++){sab(6,i,i%2==0);sab(i,6,i%2==0)}
+ for(const[y,x]of[[3,3],[3,N-4],[N-4,3]])for(let a=-4;a<=4;a++)for(let c=-4;c<=4;c++){const u=Math.max(Math.abs(a),Math.abs(c));sab(y+a,x+c,u!=2&&u!=4)}
+ if(s)for(let a=-2;a<=2;a++)for(let c=-2;c<=2;c++)sab(N-7+a,N-7+c,Math.max(Math.abs(a),Math.abs(c))!=1);
+ const bicim=m=>{let r=m;for(let i=0;i<10;i++)r=r<<1^(r>>9)*0x537;const f=(m<<10|r)^0x5412,k=i=>f>>i&1;
+  for(let i=0;i<6;i++)sab(i,8,k(i));sab(7,8,k(6));sab(8,8,k(7));sab(8,7,k(8));for(let i=9;i<15;i++)sab(8,14-i,k(i));for(let i=0;i<8;i++)sab(8,N-1-i,k(i));for(let i=8;i<15;i++)sab(N-15+i,8,k(i));sab(N-8,8,1)};bicim(0);
+ /* 4) Veri sağdan sola, bir yukarı bir aşağı yerleşir */
+ let i=0,yukari=true;for(let x=N-1;x>0;x-=2){if(x==6)x--;for(let k=0;k<N;k++){const y=yukari?N-1-k:k;for(const c of[x,x-1])if(!F[y][c]){M[y][c]=i<D_.length*8?D_[i>>3]>>7-i%8&1:0;i++}}yukari=!yukari}
+ /* 5) Sekiz maskeden en kolay okunanı seçilir */
+ const MS=[(y,x)=>(y+x)%2,(y,x)=>y%2,(y,x)=>x%3,(y,x)=>(y+x)%3,(y,x)=>((y>>1)+Math.floor(x/3))%2,(y,x)=>y*x%2+y*x%3,(y,x)=>(y*x%2+y*x%3)%2,(y,x)=>((y+x)%2+y*x%3)%2],maske=m=>{for(let y=0;y<N;y++)for(let x=0;x<N;x++)if(!F[y][x]&&!MS[m](y,x))M[y][x]^=1};
+ const ceza=()=>{let p=0,k=0;for(let y=0;y<N;y++)for(let x=0;x<N;x++){k+=M[y][x];if(y&&x&&M[y][x]==M[y-1][x]&&M[y][x]==M[y][x-1]&&M[y][x]==M[y-1][x-1])p+=3}
+  for(const z of[M,M[0].map((_,x)=>M.map(r=>r[x]))])for(const r of z){const t=r.join('');for(const u of t.match(/0+|1+/g))if(u.length>4)p+=u.length-2;for(let x=0;x+11<=N;x++){const u=t.slice(x,x+11);if(u=='10111010000'||u=='00001011101')p+=40}}
+  return p+10*Math.floor(Math.abs(k*20/(N*N)-10))};
+ let iyi=0,en=Infinity;for(let m=0;m<8;m++){bicim(m);maske(m);const p=ceza();if(p<en){en=p;iyi=m}maske(m)}bicim(iyi);maske(iyi);
+ let yol='';M.forEach((r,y)=>r.forEach((v,x)=>{if(v)yol+=`M${x+4} ${y+4}h1v1h-1z`}));
+ return`<svg class="qr" viewBox="0 0 ${N+8} ${N+8}" role="img" aria-label="Sınıfın karekodu" shape-rendering="crispEdges"><path fill="#fff" d="M0 0h${N+8}v${N+8}H0z"/><path fill="#000" d="${yol}"/></svg>`}
 
 /* ===== BAĞLANTI DENETİMİ (#kurulum) ===== */
-async function kurulum(){setWide(false);AVIEW.screen='kurulum';me=null;const S_=[];
- const ciz=(bitti)=>{app.innerHTML=`<h2>🔌 Bağlantı denetimi</h2><div id="kl">${S_.map(x=>`<div class="card" style="text-align:left;border-color:${x.d=='ok'?'#2ab866':x.d=='uyari'?'#ffc933':'#d9534f'}"><b>${x.d=='ok'?'✅':x.d=='uyari'?'⚠️':'❌'} ${esc(x.a)}</b>${x.m?`<br><span class="muted">${esc(x.m)}</span>`:''}</div>`).join('')}${bitti?'':'<p class="sub">Denetleniyor…</p>'}</div>${bitti?`<p class="card ${S_.some(x=>x.d=='hata')?'no':'sel'}" id="ks" style="font-weight:700">${S_.some(x=>x.d=='hata')?'Önce ilk kırmızı satırı düzelt, sonra yeniden denetle.':'Bağlantı hazır. Şimdi öğretmen girişi yapıp ilk sınıfını aç.'}</p><button class="big" id="kt">🔄 Yeniden denetle</button><button class="big" id="ko">👩‍🏫 Öğretmen girişi</button>`:''}<button class="big" id="back">Geri</button>`;
-  $('#back').onclick=leave;if(bitti){$('#kt').onclick=()=>kurulum();$('#ko').onclick=ogretmeneGit}};
+async function kurulum(don=leave){setWide(false);AVIEW.screen='kurulum';me=null;const S_=[];
+ const ciz=(bitti)=>{app.innerHTML=`${ust('Geri',0)}<h1 class="baslik">🔌 Bağlantı denetimi</h1><div id="kl">${S_.map(x=>`<div class="card" style="text-align:left;border-color:${x.d=='ok'?'#2ab866':x.d=='uyari'?'#ffc933':'#d9534f'}"><b>${x.d=='ok'?'✅':x.d=='uyari'?'⚠️':'❌'} ${esc(x.a)}</b>${x.m?`<br><span class="muted">${esc(x.m)}</span>`:''}</div>`).join('')}${bitti?'':'<p class="sub">Denetleniyor…</p>'}</div>${bitti?`<p class="card ${S_.some(x=>x.d=='hata')?'no':'sel'}" id="ks" style="font-weight:700">${S_.some(x=>x.d=='hata')?'Önce ilk kırmızı satırı düzelt, sonra yeniden denetle.':'Bağlantı hazır. Şimdi öğretmen girişi yapıp ilk sınıfını aç.'}</p><button class="big" id="kt">🔄 Yeniden denetle</button><button class="big" id="ko">👩‍🏫 Öğretmen paneli</button>`:''}`;
+  ustBagla(don);if(bitti){$('#kt').onclick=()=>kurulum(don);$('#ko').onclick=ogretmeneGit}};
  const ek=(d,a,m='')=>{S_.push({d,a,m});if(AVIEW.screen=='kurulum')ciz(false);return d=='ok'};const son=()=>{if(AVIEW.screen=='kurulum')ciz(true)};ciz(false);
  if(!SITEDE){ek('hata','Sayfa web sitesinden açılmamış','Firebase yalnızca GitHub sitesinde çalışır. Dosyaya çift tıklayınca kayıtlar bu cihazda kalır.');return son()}
  if(!window.FIREBASE_AYAR){ek('hata','firebase_ayar.js okunamadı','Dosya index.html ile aynı klasörde değil ya da içinde tırnak veya virgül silinmiş (rehber 6. ve 7. adım).');return son()}
@@ -3159,12 +3258,18 @@ function board(){yenile();drawBoard();if(BULUT){const c=()=>{if($('#lb'))drawBoa
 function drawBoard(){
  setWide(false);
  const list=Object.entries(db.users).sort(([,a],[,b])=>score(b)-score(a)||b.gem-a.gem),dup=buildDupMap();
- app.innerHTML=bar()+`<h2>🏆 Sıralama</h2><p class="st-pill">${st()}</p><div class="card" id="lb">${list.map(([n,u],i)=>{const nm=uName(n,u);return`<div class="row ${n==me?'sel':''}"><span>${['🥇','🥈','🥉'][i]||i+1+'.'} ${esc(u.av)} ${esc(nm)}${dup[n]?` <span class="badge dup">#${dup[n].idx}</span>`:''}</span><span>⭐${score(u)}${BULUT?'':` 💎${u.gem}`}</span></div>`}).join('')}</div>`;
- wire()}
+ app.innerHTML=bar('s')+`<h2>🏆 Sıralama</h2><p class="st-pill">${st()}</p><div class="card" id="lb">${list.map(([n,u],i)=>{const nm=uName(n,u);return`<div class="row ${n==me?'sel':''}"><span>${['🥇','🥈','🥉'][i]||i+1+'.'} ${esc(u.av)} ${esc(nm)}${dup[n]?` <span class="badge dup">#${dup[n].idx}</span>`:''}</span><span>⭐${score(u)}${BULUT?'':` 💎${u.gem}`}</span></div>`}).join('')}</div>`;
+ wire();geriKur(home)}
 /* Aynı tarayıcıda başka sekmede oynanırsa sıralama ve giriş listesi güncel kalsın */
-addEventListener('storage',e=>{if(!e.key||e.key!==KEY&&!e.key.startsWith(KEY+'|'))return;yenile();if($('#lb'))drawBoard();else if(AVIEW.screen==='login'&&$('#recent-grid')&&!me&&document.activeElement!==$('#srch'))login(true)});
-const yonlen=ilk=>{if(location.hash=='#ogretmen')teacher();else if(location.hash=='#kurulum')kurulum();else if(ilk)login()};
-addEventListener('hashchange',()=>yonlen(false));
+addEventListener('storage',e=>{if(!e.key||e.key!==KEY&&!e.key.startsWith(KEY+'|'))return;yenile();if($('#lb'))drawBoard();else if(AVIEW.screen==='login'&&!me&&AVIEW.ciz)AVIEW.ciz(true)});
+/* Yenilenen sayfa: oyuncu hemen ekranına döner. Bulutta şifre değiştiyse ya da oyuncu silindiyse arkadan anlaşılır ve giriş ekranı açılır. */
+function devamEt(){const o=oturumOku();if(!o)return false;const n=me=o.n;setWide(false);
+ const ac=()=>{if(me!==n)return;const y=Array.isArray(o.y)?o.y:[],d=Object.prototype.hasOwnProperty.call(D,y[0])&&D[y[0]];d&&d.T[y[1]]&&tOpen(y[0],y[1])?path(y[0],y[1]):home();if(!BULUT)return;
+  const imza=()=>{const u=db.users[n];return u?`${u.gem}|${Object.keys(u.done).length}|${u.av}|${score(u)}`:''},i0=imza();if(!db.sinif)listeTazele();
+  bulutGiris(n,'',db.users[n].ph).then(h=>{if(me!==n)return;if(/^Şifre yanlış/.test(h))return void reddedildi(n).catch(()=>{});if(imza()!==i0)ekranTazele()})};
+ document.readyState=='loading'?addEventListener('DOMContentLoaded',ac,{once:true}):ac();return true}
+const yonlen=ilk=>{if(location.hash=='#ogretmen')teacher();else if(location.hash=='#kurulum')kurulum();else if(ilk&&!devamEt())login()};
+addEventListener('hashchange',()=>{SONHASH=location.hash;yonlen(false)});
 if(BULUT){addEventListener('online',()=>{planla(500);if(B.ldene&&!me&&AVIEW.screen=='login'){B.liste=0;login(true)}});const hemen=()=>{if(bekleyen().length)gonderHepsi()};addEventListener('pagehide',hemen);document.addEventListener('visibilitychange',()=>{if(document.visibilityState=='hidden')hemen()})}
 yonlen(true);
 </script>
