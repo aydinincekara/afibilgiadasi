@@ -97,3 +97,7 @@ Türkçe ses olunca **Dinlediğini anlama** soruları da çıkar. Ses hiç yoksa
 - Temel alınan proje: https://github.com/aydinzeren/bilgiadasi (25 Aralık 2026 tarihli son hâli). Depoda lisans yok; yayımlamak için depo sahibinden yazılı izin al.
 - Konular, sıra, sayı sınırları ve İngilizce sözcükler MEB 2. sınıf öğretim programından ve ders kitaplarından alındı (ayrıntı: `MEB_KAPSAM.md`). MEB kitaplarından metin veya soru kopyalanmadı.
 - Bu bir eğitim projesidir. MEB'in resmî uygulaması değildir, MEB onayı yoktur.
+
+## afi adı hakkında
+
+afi, bu eğitim projelerinin ve maskot robotunun adıdır. Bu proje ücretsiz bir eğitim çalışmasıdır, ticari amaç taşımaz. Benzer adlı firma ve markalarla bağlantısı yoktur.
