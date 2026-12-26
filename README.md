@@ -1,6 +1,13 @@
-# afi Bilgi Adası v23
+# Bilgi Adası v24
 
-2. sınıf düzeyinde öğrenme oyunu: Türkçe, Matematik, Hayat Bilgisi, İngilizce ve Akıl-Zekâ.
+2, 3 ve 4. sınıflar için öğrenme oyunu. Her sınıf kendi derslerini görür.
+
+| Sınıf | Dersler |
+|---|---|
+| 2. sınıf | Türkçe, Matematik, Hayat Bilgisi, İngilizce |
+| 3. sınıf | Türkçe, Matematik, Hayat Bilgisi, Fen Bilimleri, İngilizce |
+| 4. sınıf | Türkçe, Matematik, Fen Bilimleri, Sosyal Bilgiler, İngilizce, İnsan Hakları, Trafik Güvenliği |
+| Hepsi | Akıl, Zeka ve Algoritma |
 
 | Kim | Adres |
 |---|---|
@@ -11,12 +18,22 @@
 ## İlk ders
 
 1. Öğretmen adresini aç, giriş yap.
-2. **➕ Yeni sınıf aç** bölümüne sınıfın adını yaz (örnek: 3-A). Sınıf kodu kendiliğinden çıkar (örnek: KTB 482).
+2. **➕ Yeni sınıf aç** bölümüne sınıfın adını yaz (örnek: 3-A) ve kaçıncı sınıf olduğunu seç. Sınıf kodu kendiliğinden çıkar (örnek: KTB 482).
 3. **📺 Tahtada göster**'e bas. Öğrenciler siteyi açıp kodu yazar ya da karekodu okutur.
 4. Öğrenciler listeye iki yoldan girer:
    - **Kendileri kaydolur:** ➕ İlk kez oynuyorum > takma ad > 4 rakamlı şifre.
    - **Sen eklersin:** Öğrenciler > ➕ Öğrenci ekle, her satıra bir ad. Öğrenci yalnız adına dokunur ve şifresini seçer. Küçük sınıflarda en kolayı budur.
 5. Herkes listeye girince **Sınıf kodu > 🔒 Yeni kaydı kapat**.
+
+## Kaçıncı sınıf?
+
+| Durum | Öğrencinin gördüğü |
+|---|---|
+| 2, 3 ya da 4 seçtin | O sınıfın dersleri. Öğrenci ana ekrandan öteki sınıfların derslerine de bakabilir; yeniden girince kendi sınıfı açılır |
+| **Karışık** seçtin | Öğrenciye bir kez "Kaçıncı sınıftasın?" diye sorulur |
+| Eskiden açılmış sınıf | Adı 3-A gibiyse sınıf adından anlaşılır. Adından anlaşılmıyorsa sen seçene kadar öğrenciye sorulur |
+
+Sonradan değiştirmek için: sınıfı aç > **⚙️ Ayarlar > 🎓 Kaçıncı sınıf?** İlerleme silinmez.
 
 ## Sonraki dersler
 
@@ -41,6 +58,7 @@ Bilgisayar sınıfı hatırlar. Öğrenci adına dokunur, şifresini girer. Bilg
 | Bir öğrencinin raporu | Raporda ada dokun ya da Öğrenciler > ad > 📊 Ayrıntılı rapor |
 | Kâğıda ya da PDF'ye alma, Excel | Raporda 🖨️ Yazdır, ⬇️ Tabloyu indir (Excel) |
 
+- Karışık grupta her sınıf düzeyinin tablosu ayrıdır.
 - Başarı yüzdesi, öğrencinin **ilk denemede** doğru yaptığı soruların oranıdır. v22 ile birikmeye başladı.
 - Zorlanılan soru türü, yeterince soru çözülünce görünür. Az soruyla çıkan yüzdeye bakıp karar verme.
 - Rapor not vermek için değil, hangi konuyu tekrar edeceğini görmek içindir.
@@ -77,7 +95,7 @@ Türkçe ses olunca **Dinlediğini anlama** soruları da çıkar. Ses hiç yoksa
 
 ## Geç kalıyorsa
 
-1. Giriş ekranının altında **v23** yazmalı. Yazmıyorsa Ctrl+F5.
+1. Giriş ekranının altında **v24** yazmalı. Yazmıyorsa Ctrl+F5.
 2. Oyunda 🔊 **Ses** düğmesiyle sesi kapatıp dene. Düzeliyorsa neden ses, yukarıdaki Türkçe sesi ekle.
 3. Bağlantı denetimini aç; satırların yeşil olması saniyeler sürüyorsa neden ağ.
 
@@ -90,14 +108,24 @@ Türkçe ses olunca **Dinlediğini anlama** soruları da çıkar. Ses hiç yoksa
 - Kayıtlar Google'ın Belçika'daki sunucusunda durur. **Gerçek ad-soyad yazdırma**, takma ad kullandır. Öğrenci bilgisi yurt dışında tutulacağı için kurumundan önceden onay al.
 - Puanlar öğrencinin bilgisayarında hesaplanır; teknik bilen biri kendi puanını değiştirebilir.
 - Ayda bir sınıf yedeği indir: Ayarlar > ⬇️ Yedek indir.
-- **Sorular yapay zekâ yardımıyla yazıldı ve programla denetlendi.** Derste kullanmadan önce bir sınıf öğretmeni, İngilizceyi de bir İngilizce öğretmeni okumalıdır.
+- **Sorular yapay zekâ yardımıyla yazıldı ve programla denetlendi; henüz bir öğretmen okumadı.** Derste kullanmadan önce bir sınıf öğretmeni, İngilizceyi de bir İngilizce öğretmeni okumalıdır.
+- Din Kültürü ve Ahlak Bilgisi eklenmedi: soruları alan öğretmeni yazmalı, dersten muaf öğrenciler de var.
 
 ## Kaynak ve izin
 
-- Temel alınan proje: https://github.com/aydinzeren/bilgiadasi (25 Aralık 2026 tarihli son hâli). Depoda lisans yok; yayımlamak için depo sahibinden yazılı izin al.
-- Konular, sıra, sayı sınırları ve İngilizce sözcükler MEB 2. sınıf öğretim programından ve ders kitaplarından alındı (ayrıntı: `MEB_KAPSAM.md`). MEB kitaplarından metin veya soru kopyalanmadı.
-- Bu bir eğitim projesidir. MEB'in resmî uygulaması değildir, MEB onayı yoktur.
+Hazırlayan: Aydın İncekara
 
-## afi adı hakkında
+| Parça | Kaynak | İzin |
+|---|---|---|
+| Oyunun ilk hâli | https://github.com/aydinzeren/bilgiadasi (25 Aralık 2026 tarihli son hâli) | Depoda lisans yok. Yayımlamak için depo sahibinden yazılı izin al |
+| Konular, sıra, sayı sınırları, İngilizce sözcükler | MEB 2, 3 ve 4. sınıf öğretim programları, 2. sınıf ders kitapları (ayrıntı: `MEB_KAPSAM.md`) | MEB kitaplarından metin veya soru kopyalanmadı |
+| Sonradan eklenen sorular, metinler, çizimler, karekod | Bu proje için yazıldı ve kodla çizildi | Hazır görsel, ses, yazı tipi ya da kod kütüphanesi yok |
+| Emojiler, yazı tipi, seslendirme | Öğrencinin bilgisayarında ne varsa o kullanılır | Dosyalara eklenmedi |
+| Bulut kaydı | Google Firebase, ücretsiz Spark planı | Kendi hesabın, Google'ın hizmet şartları |
+
+- Bu bir eğitim projesidir. MEB'in resmî uygulaması değildir, MEB onayı yoktur.
+- Değiştirilmiş sürümler "afi" adı ve bu projedeki afi çizimleriyle dağıtılamaz.
+
+---
 
 afi, bu eğitim projelerinin ve maskot robotunun adıdır. Bu proje ücretsiz bir eğitim çalışmasıdır, ticari amaç taşımaz. Benzer adlı firma ve markalarla bağlantısı yoktur.

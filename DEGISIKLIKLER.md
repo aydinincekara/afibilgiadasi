@@ -1,3 +1,53 @@
+# Sürüm 24 değişiklikleri (3 ve 4. sınıf soruları, ad kuralları)
+
+| Dosya | Durum |
+|---|---|
+| `index.html` | Değişti |
+| `README.md`, `MEB_KAPSAM.md`, `DEGISIKLIKLER.md` | Güncellendi |
+| `FIREBASE_KURULUM.md` | 9. adıma sınıf düzeyi eklendi |
+| `firebase_ayar.js` | Yalnız ilk satırdaki açıklama; ayarlar aynı |
+| `firebase_kurallari.json` | Aynı. Firebase'de yapılacak bir şey yok |
+
+Seviyeler, elmaslar ve şifreler korunur. 2. sınıfın konuları ve seviyeleri aynı kaldı.
+
+## Yeni dersler
+
+- **3. sınıf:** Türkçe, Matematik, Hayat Bilgisi, Fen Bilimleri, İngilizce (34 konu, 340 seviye).
+- **4. sınıf:** Türkçe, Matematik, Fen Bilimleri, Sosyal Bilgiler, İngilizce, İnsan Hakları, Trafik Güvenliği (46 konu, 460 seviye).
+- Her konunun konu kartı ve öğretmen için MEB kodu var. Hangi konu MEB'de nereye denk geliyor, ne eksik: `MEB_KAPSAM.md`.
+- 3. sınıf Maarif Modeli'ne, 4. sınıf 2026-2027'de hâlâ kullanılan önceki programa göre yazıldı.
+
+## Kaçıncı sınıf?
+
+- Öğretmen sınıf açarken 2, 3, 4 ya da Karışık seçer. Sonradan Ayarlar'dan değiştirir.
+- Öğrenci kendi sınıfının derslerini görür. Karışık grupta ve kodsuz oyunda bir kez sorulur.
+- Eskiden kaydolan öğrenciye, sınıfın düzeyi belli değilse bir kez sorulur. 2. sınıf derslerindeki ilerlemesi durur.
+- Rapor, liste ve Excel tablosu düzeye göre ayrılır. Karışık grupta her düzeyin tablosu ayrıdır.
+
+## Ad kuralları
+
+- Başlıklarda projenin kendi adı önde: **Bilgi Adası**, yanında küçük "afi".
+- Standart afi notu ve hazırlayan bilgisi giriş ve ana ekranın en altında, küçük yazıyla ve ayrı satırlarda.
+- İndirilen yedek ve rapor dosyalarının adı artık `bilgi_adasi_…` ile başlar. Eski yedekler de yüklenir.
+- Site adresi, Firebase proje adı ve kayıt anahtarları değişmedi; paylaşılmış bağlantılar ve karekodlar çalışır.
+- "BİLSEM tarzı" ifadesi kaldırıldı, bir kurumun onayı varmış gibi görünmesin diye.
+
+## Düzeltilen hatalar
+
+- Seviye geçilemeyince "en az 7 doğru" yerine `${esik} doğru` yazıyordu.
+- Bir eş anlam sorusunda aynı yanlış şık iki kez çıkabiliyordu.
+- Dar telefonda (320 piksel) bazı tablo ve resimler ekrandan taşıyordu.
+- Eski Windows'ta görünmeyen birkaç emoji değiştirildi. Pusula resminde yazı ibreye değiyordu.
+
+## Denetim
+
+- Matematikte 156.780 soru üretildi, işlem soruları ayrıca yeniden hesaplandı. Öteki derslerde 80.040 soru iki doğru şık, tekrar eden şık ve boş metin için tarandı. Hata çıkmadı.
+- Öğretmen ve öğrenci akışı sahte Firebase ile 155 maddede, oturum ve menüler 79, raporlar 46, cihazdaki oyun 44 maddede denendi; hepsi geçti.
+- v20, v21, v21.1, v22.1 ve v23 kayıtları kayıpsız geçti. Bir bilgisayarda eski, birinde yeni sürüm açıkken de ilerleme kaybolmadı.
+- 15 öğrencinin aynı anda kaydı, kopan internet, rastgele tıklama ve 58 güvenlik kuralı denemesi yeniden geçti.
+- Her konudaki bütün soru türleri telefon (320 ve 390 piksel) ve bilgisayar boyunda ölçüldü; taşma yok. Safari'nin motorunda (WebKit) da denendi.
+- **Denenmedi:** gerçek iPhone, gerçek sınıf bilgisayarı, gerçek seslendirme, Firefox ve kurum ağı. Soruları henüz bir öğretmen okumadı.
+
 # Sürüm 23 değişiklikleri (sade menüler, sınıf koduyla kolay giriş)
 
 | Dosya | Durum |

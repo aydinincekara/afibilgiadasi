@@ -60,7 +60,7 @@ Bu iki bilgi gizli değildir; korumayı 5. adımdaki kurallar yapar. GitHub "API
 Başka öğretmen eklemek için 4. ve 8. adımı onun için tekrarla. Eklediğin öğretmen bütün sınıfları görür.
 
 ## 9. Sınıf aç, kodu dağıt
-1. Sınıf adını yaz, **Sınıfı aç**. Kod çıkar (örnek: KTB 482).
+1. Sınıf adını yaz, kaçıncı sınıf olduğunu seç, **Sınıfı aç**. Kod çıkar (örnek: KTB 482).
 2. **📺 Tahtada göster** ya da **🔗 Öğrenci bağlantısını kopyala** ile öğrencilere ver. Adları sen yazmak istersen: **Öğrenciler > ➕ Öğrenci ekle**.
 3. Herkes listeye girince **Sınıf kodu > 🔒 Yeni kaydı kapat**.
 
