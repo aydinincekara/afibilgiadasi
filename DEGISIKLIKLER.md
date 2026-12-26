@@ -271,7 +271,7 @@ Pakete konmayanlar: `index_19.html` (`index.html` ile birebir aynıydı), `kelim
 - Kayıt cihazda tutuluyor; yedek indirme, yedek yükleme ve birleştirme eklendi.
 - Öğrenci şifreleri açık yazı olarak saklanmıyor. Öğretmen şifresi koddan çıkarıldı, ilk girişte belirleniyor.
 - Öğretmen paneli konsoldan şifresiz açılamıyor. 5 yanlış denemede 30 saniye bekletiyor.
-- Hazır oyuncu adları (Aybüke, Akif, İkra) çıkarıldı. Yalnızca Misafir var.
+- Hazır oyuncu adları çıkarıldı. Yalnızca Misafir var.
 - Yedekten gelen veriler temizleniyor; içine kod gizlenmiş dosya zarar veremiyor.
 - Tarayıcı deposu dolarsa ilerleme korunuyor, yalnızca eski tekrar soruları siliniyor.
 
